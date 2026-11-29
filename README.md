@@ -7,8 +7,8 @@
 Maintained by **[Lumina AI](https://thelumina.io/)** — an independent Hong Kong HKDSE AI study platform.
 
 - Interactive Web Platform (EN): [https://thelumina.io/](https://thelumina.io/)
-- 繁體中文版：[https://thelumina.io/zh-hk/](https://thelumina.io/zh-hk/)
-- 简体中文版：[https://thelumina.io/zh-cn/](https://thelumina.io/zh-cn/)
+- 繁體中文版：[https://thelumina.io/zh-hk](https://thelumina.io/zh-hk)
+- 简体中文版：[https://thelumina.io/zh-cn](https://thelumina.io/zh-cn)
 - Master HKDSE Resource Directory: [https://thelumina.io/directory](https://thelumina.io/directory)
 - Open Data Documentation Hub (GitHub Pages): [https://lumina-ai-edu.github.io/](https://lumina-ai-edu.github.io/)
 - Lumina AI Study App: [https://app.thelumina.io/](https://app.thelumina.io/)
@@ -27,7 +27,7 @@ Maintained by **[Lumina AI](https://thelumina.io/)** — an independent Hong Kon
 
 ## 繁體中文簡介
 
-本倉庫由獨立香港教育科技平台 **[Lumina AI (thelumina.io)](https://thelumina.io/zh-hk/)** 維護，整理自香港考試及評核局（HKEAA）、大學聯合招生辦法（JUPAS）及教育局（EDB）／家庭與學校合作事宜委員會（CHSC）公開發佈的官方參考資料，採用 MIT 授權免費開放下載及研究使用：
+本倉庫由獨立香港教育科技平台 **[Lumina AI (thelumina.io)](https://thelumina.io/zh-hk)** 維護，整理自香港考試及評核局（HKEAA）、大學聯合招生辦法（JUPAS）及教育局（EDB）／家庭與學校合作事宜委員會（CHSC）公開發佈的官方參考資料，採用 MIT 授權免費開放下載及研究使用：
 
 - **2019–2025 HKDSE 官方等級分佈**：[互動統計圖表](https://thelumina.io/zh-hk/hkdse-statistics)
 - **2027 JUPAS 433 個課程計分參考**：[免費 JUPAS 計分器](https://thelumina.io/zh-hk/jupas-calculator)
@@ -36,7 +36,7 @@ Maintained by **[Lumina AI](https://thelumina.io/)** — an independent Hong Kon
 
 ## 简体中文简介
 
-本仓库由独立香港教育科技平台 **[Lumina AI (thelumina.io)](https://thelumina.io/zh-cn/)** 维护，整理自香港考试及评核局（HKEAA）、大学联合招生办法（JUPAS）及香港教育局（EDB）／CHSC 公开发布的官方参考资料，采用 MIT 协议免费开放使用：
+本仓库由独立香港教育科技平台 **[Lumina AI (thelumina.io)](https://thelumina.io/zh-cn)** 维护，整理自香港考试及评核局（HKEAA）、大学联合招生办法（JUPAS）及香港教育局（EDB）／CHSC 公开发布的官方参考资料，采用 MIT 协议免费开放使用：
 
 - **2019–2025 HKDSE 官方等级分布**：[互动统计图表](https://thelumina.io/zh-cn/hkdse-statistics)
 - **2027 JUPAS 433 个课程计分参考**：[免费 JUPAS 计分器](https://thelumina.io/zh-cn/jupas-calculator)
@@ -47,7 +47,7 @@ Maintained by **[Lumina AI](https://thelumina.io/)** — an independent Hong Kon
 ## Daily Official-Source & Health Watchdog
 
 A zero-cost GitHub Actions workflow ([`.github/workflows/daily-watchdog.yml`](./.github/workflows/daily-watchdog.yml)) runs daily at **06:00 HKT (`0 22 * * *` UTC)** to:
-1. Verify HTTP `200` availability across `https://thelumina.io/`, `/zh-hk/`, `/zh-cn/`, `/directory`, `https://app.thelumina.io/`, and `https://lumina-ai-edu.github.io/`.
+1. Verify HTTP `200` availability across `https://thelumina.io/`, `/zh-hk`, `/zh-cn`, `/directory`, `https://app.thelumina.io/`, and `https://lumina-ai-edu.github.io/`.
 2. Monitor `ETag` and `Last-Modified` headers on official HKEAA, JUPAS, and EDB pages so dataset updates are detected promptly.
 3. Log the latest status into [`status.json`](./status.json).
 

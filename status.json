@@ -1,5 +1,5 @@
 {
-  "checkedAtUtc": "2026-11-29T09:21:11.080Z",
+  "checkedAtUtc": "2026-11-29T09:24:15.481Z",
   "luminaAllHealthy": true,
   "changedSources": [],
   "luminaHealth": [
@@ -11,13 +11,13 @@
     },
     {
       "id": "thelumina-zh-hk",
-      "url": "https://thelumina.io/zh-hk/",
+      "url": "https://thelumina.io/zh-hk",
       "status": 200,
       "ok": true
     },
     {
       "id": "thelumina-zh-cn",
-      "url": "https://thelumina.io/zh-cn/",
+      "url": "https://thelumina.io/zh-cn",
       "status": 200,
       "ok": true
     },

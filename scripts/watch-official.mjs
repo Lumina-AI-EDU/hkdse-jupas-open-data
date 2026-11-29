@@ -13,8 +13,8 @@ const TIMEOUT_MS = 15000;
 
 const LUMINA_TARGETS = [
   { id: "thelumina-en", url: "https://thelumina.io/" },
-  { id: "thelumina-zh-hk", url: "https://thelumina.io/zh-hk/" },
-  { id: "thelumina-zh-cn", url: "https://thelumina.io/zh-cn/" },
+  { id: "thelumina-zh-hk", url: "https://thelumina.io/zh-hk" },
+  { id: "thelumina-zh-cn", url: "https://thelumina.io/zh-cn" },
   { id: "thelumina-directory", url: "https://thelumina.io/directory" },
   { id: "app-thelumina", url: "https://app.thelumina.io/" },
   { id: "github-pages", url: "https://lumina-ai-edu.github.io/" }
