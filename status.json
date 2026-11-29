@@ -1,0 +1,99 @@
+{
+  "checkedAtUtc": "2026-11-29T06:32:36.076Z",
+  "luminaAllHealthy": false,
+  "changedSources": [],
+  "luminaHealth": [
+    {
+      "id": "thelumina-en",
+      "url": "https://thelumina.io/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "id": "thelumina-zh-hk",
+      "url": "https://thelumina.io/zh-hk/",
+      "status": 404,
+      "ok": false
+    },
+    {
+      "id": "thelumina-zh-cn",
+      "url": "https://thelumina.io/zh-cn/",
+      "status": 404,
+      "ok": false
+    },
+    {
+      "id": "thelumina-directory",
+      "url": "https://thelumina.io/directory",
+      "status": 404,
+      "ok": false
+    },
+    {
+      "id": "app-thelumina",
+      "url": "https://app.thelumina.io/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "id": "github-pages",
+      "url": "https://lumina-ai-edu.github.io/",
+      "status": 200,
+      "ok": true
+    }
+  ],
+  "officialSources": [
+    {
+      "id": "hkeaa-exam-stats",
+      "url": "https://www.hkeaa.edu.hk/en/hkdse/assessment/exam_reports/examination_statistics/",
+      "status": 200,
+      "ok": true,
+      "etag": null,
+      "lastModified": null,
+      "changed": null
+    },
+    {
+      "id": "hkeaa-timetable",
+      "url": "https://www.hkeaa.edu.hk/en/hkdse/hkdse_timetable.html",
+      "status": 200,
+      "ok": true,
+      "etag": null,
+      "lastModified": null,
+      "changed": null
+    },
+    {
+      "id": "jupas-home",
+      "url": "https://www.jupas.edu.hk/en/",
+      "status": 200,
+      "ok": true,
+      "etag": null,
+      "lastModified": null,
+      "changed": false
+    },
+    {
+      "id": "edb-sspa",
+      "url": "https://www.edb.gov.hk/en/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/index.html",
+      "status": 200,
+      "ok": true,
+      "etag": "\"80787bd02070dd1:0\"",
+      "lastModified": "Mon, 09 Nov 2026 08:03:33 GMT",
+      "changed": false
+    },
+    {
+      "id": "edb-postsecondary",
+      "url": "https://www.edb.gov.hk/en/edu-system/postsecondary/policy-doc/index.html",
+      "status": 200,
+      "ok": true,
+      "etag": "\"08d8a57246dd1:0\"",
+      "lastModified": "Thu, 17 Sep 2026 07:03:30 GMT",
+      "changed": false
+    },
+    {
+      "id": "chsc-schools",
+      "url": "https://www.chsc.hk/ssp2025/sch_list.php?lang_id=1",
+      "status": 200,
+      "ok": true,
+      "etag": null,
+      "lastModified": null,
+      "changed": false
+    }
+  ]
+}
