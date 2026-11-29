@@ -1,5 +1,5 @@
 {
-  "checkedAtUtc": "2026-11-29T06:32:36.076Z",
+  "checkedAtUtc": "2026-11-29T06:33:24.594Z",
   "luminaAllHealthy": false,
   "changedSources": [],
   "luminaHealth": [
@@ -66,7 +66,7 @@
       "ok": true,
       "etag": null,
       "lastModified": null,
-      "changed": false
+      "changed": null
     },
     {
       "id": "edb-sspa",
@@ -93,7 +93,7 @@
       "ok": true,
       "etag": null,
       "lastModified": null,
-      "changed": false
+      "changed": null
     }
   ]
 }
