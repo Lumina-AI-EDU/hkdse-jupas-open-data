@@ -1,6 +1,6 @@
 {
-  "checkedAtUtc": "2026-11-29T06:33:24.594Z",
-  "luminaAllHealthy": false,
+  "checkedAtUtc": "2026-11-29T09:21:11.080Z",
+  "luminaAllHealthy": true,
   "changedSources": [],
   "luminaHealth": [
     {
@@ -12,20 +12,20 @@
     {
       "id": "thelumina-zh-hk",
       "url": "https://thelumina.io/zh-hk/",
-      "status": 404,
-      "ok": false
+      "status": 200,
+      "ok": true
     },
     {
       "id": "thelumina-zh-cn",
       "url": "https://thelumina.io/zh-cn/",
-      "status": 404,
-      "ok": false
+      "status": 200,
+      "ok": true
     },
     {
       "id": "thelumina-directory",
       "url": "https://thelumina.io/directory",
-      "status": 404,
-      "ok": false
+      "status": 200,
+      "ok": true
     },
     {
       "id": "app-thelumina",
