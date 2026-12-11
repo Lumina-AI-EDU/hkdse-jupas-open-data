@@ -1,518 +1,512 @@
-id,name_en,name_zh_hant,name_zh_hans,district_en,district_zh_hant,district_zh_hans,district_slug,region,abbreviations
-german-swiss-international-school,German Swiss International School,德瑞國際學校,德瑞国际学校,Central and Western,中西區,中西区,central-and-western,hk-island,
-island-waldorf-school,Island Waldorf School,香島華德福學校,香岛华德福学校,Central and Western,中西區,中西区,central-and-western,hk-island,
-kings-college,King's College,英皇書院,英皇书院,Central and Western,中西區,中西区,central-and-western,hk-island,
-lok-sin-tong-leung-kau-kui-college,Lok Sin Tong Leung Kau Kui College,樂善堂梁銶琚書院,乐善堂梁𨱇琚书院,Central and Western,中西區,中西区,central-and-western,hk-island,
-raimondi-college,Raimondi College,高主教書院,高主教书院,Central and Western,中西區,中西区,central-and-western,hk-island,
-st-clares-girls-school,St Clare's Girls' School,聖嘉勒女書院,圣嘉勒女书院,Central and Western,中西區,中西区,central-and-western,hk-island,
-st-josephs-college,St Joseph's College,聖若瑟書院,圣若瑟书院,Central and Western,中西區,中西区,central-and-western,hk-island,
-st-louis-school,St Louis School,聖類斯中學,圣类斯中学,Central and Western,中西區,中西区,central-and-western,hk-island,
-st-pauls-co-educational-college,St Paul's Co-Educational College,聖保羅男女中學,圣保罗男女中学,Central and Western,中西區,中西区,central-and-western,hk-island,SPCC
-st-pauls-college,St Paul's College,聖保羅書院,圣保罗书院,Central and Western,中西區,中西区,central-and-western,hk-island,
-st-stephens-church-college,St Stephen's Church College,聖士提反堂中學,圣士提反堂中学,Central and Western,中西區,中西区,central-and-western,hk-island,
-st-stephens-girls-college,St Stephen's Girls' College,聖士提反女子中學,圣士提反女子中学,Central and Western,中西區,中西区,central-and-western,hk-island,
-ying-wa-girls-school,Ying Wa Girls' School,英華女學校,英华女学校,Central and Western,中西區,中西区,central-and-western,hk-island,
-academy-of-innovation-confucius-hall,Academy Of Innovation (Confucius Hall),孔聖堂禮仁書院,孔圣堂礼仁书院,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,AICH
-buddhist-wong-fung-ling-college,Buddhist Wong Fung Ling College,佛教黃鳳翎中學,佛教黄凤翎中学,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,
-ccc-kung-lee-college,Ccc Kung Lee College,中華基督教會公理書院,中华基督教会公理书院,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,
-concordia-lutheran-school-north-point,Concordia Lutheran School - North Point,北角協同中學,北角协同中学,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,
-dalton-school-hong-kong,Dalton School Hong Kong,香港道爾頓學校,香港道尔顿学校,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,
-hong-kong-tang-king-po-college,Hong Kong Tang King Po College,香港鄧鏡波書院,香港邓镜波书院,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,
-hongkong-japanese-school,Hongkong Japanese School,HONGKONG JAPANESE SCHOOL,HONGKONG JAPANESE SCHOOL,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,
-hotung-secondary-school,Hotung Secondary School,何東中學,何东中学,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,
-lycee-francais-intl-french-intl-sch,Lyc'Ee Francais Intl (French Intl Sch),LYC'EE FRANCAIS INTL (FRENCH INTL SCH),LYC'EE FRANCAIS INTL (FRENCH INTL SCH),Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,
-marymount-secondary-school,Marymount Secondary School,瑪利曼中學,玛利曼中学,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,
-queens-college,Queen's College,皇仁書院,皇仁书院,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,
-rudolf-steiner-edu-fdn-hk-maria-college,Rudolf Steiner Edu Fdn HK Maria College,香港華德福教育基金會瑪利亞書院,香港华德福教育基金会玛利亚书院,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,
-skh-tang-shiu-kin-secondary-school,Skh Tang Shiu Kin Secondary School,聖公會鄧肇堅中學,圣公会邓肇坚中学,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,
-st-francis-canossian-college,St Francis' Canossian College,嘉諾撒聖方濟各書院,嘉诺撒圣方济各书院,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,
-st-pauls-convent-school,St Paul's Convent School,聖保祿學校,圣保禄学校,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,
-st-pauls-secondary-school,St Paul's Secondary School,聖保祿中學,圣保禄中学,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,
-tang-shiu-kin-victoria-govt-sec-sch,Tang Shiu Kin Victoria Govt Sec Sch,鄧肇堅維多利亞官立中學,邓肇坚维多利亚官立中学,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,
-the-true-light-school-of-hong-kong,The True Light School Of Hong Kong,香港真光中學,香港真光中学,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,TLSHK
-twgh-lee-ching-dea-memorial-college,Twgh Lee Ching Dea Memorial College,東華三院李潤田紀念中學,东华三院李润田纪念中学,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,
-wah-yan-college-hong-kong,"Wah Yan College, Hong Kong",香港華仁書院,香港华仁书院,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,WYHK|WYCHK|WYC
-belilios-public-school,Belilios Public School,庇理羅士女子中學,庇理罗士女子中学,Eastern,東區,东区,eastern,hk-island,
-canossa-college,Canossa College,嘉諾撒書院,嘉诺撒书院,Eastern,東區,东区,eastern,hk-island,
-caritas-chai-wan-marden-fdn-sec-sch,Caritas Chai Wan Marden Fdn Sec Sch,明愛柴灣馬登基金中學,明爱柴湾马登基金中学,Eastern,東區,东区,eastern,hk-island,
-carmel-school,Carmel School,迦密學校,迦密学校,Eastern,東區,东区,eastern,hk-island,
-ccc-kwei-wah-shan-college,Ccc Kwei Wah Shan College,中華基督教會桂華山中學,中华基督教会桂华山中学,Eastern,東區,东区,eastern,hk-island,
-cheung-chuk-shan-college,Cheung Chuk Shan College,張祝珊英文中學,张祝珊英文中学,Eastern,東區,东区,eastern,hk-island,
-chinese-international-school,Chinese International School,漢基國際學校,汉基国际学校,Eastern,東區,东区,eastern,hk-island,
-chong-gene-hang-college,Chong Gene Hang College,張振興伉儷書院,张振兴伉俪书院,Eastern,東區,东区,eastern,hk-island,
-clementi-secondary-school,Clementi Secondary School,金文泰中學,金文泰中学,Eastern,東區,东区,eastern,hk-island,
-cnec-lau-wing-sang-secondary-sch,Cnec Lau Wing Sang Secondary Sch,中華傳道會劉永生中學,中华传道会刘永生中学,Eastern,東區,东区,eastern,hk-island,
-cognitio-college-hong-kong,Cognitio College (Hong Kong),文理書院（香港）,文理书院（香港）,Eastern,東區,东区,eastern,hk-island,
-dsc-international-school,Dsc International School,德思齊加拿大國際學校,德思齐加拿大国际学校,Eastern,東區,东区,eastern,hk-island,
-fortress-hill-methodist-secondary-school,Fortress Hill Methodist Secondary School,炮台山循道衛理中學,炮台山循道卫理中学,Eastern,東區,东区,eastern,hk-island,
-fukien-secondary-school-siu-sai-wan,Fukien Secondary School (Siu Sai Wan),福建中學（小西灣）,福建中学（小西湾）,Eastern,東區,东区,eastern,hk-island,
-grace-christian-academy,Grace Christian Academy,培生學校,培生学校,Eastern,東區,东区,eastern,hk-island,
-henrietta-secondary-school,Henrietta Secondary School,顯理中學,显理中学,Eastern,東區,东区,eastern,hk-island,
-hon-wah-college,Hon Wah College,漢華中學,汉华中学,Eastern,東區,东区,eastern,hk-island,
-hong-kong-chinese-womens-club-college,Hong Kong Chinese Women's Club College,香港中國婦女會中學,香港中国妇女会中学,Eastern,東區,东区,eastern,hk-island,
-invictus-secondary-school,Invictus Secondary School,茵維特學校（香港）,茵维特学校（香港）,Eastern,東區,东区,eastern,hk-island,
-islamic-kasim-tuet-memorial-college,Islamic Kasim Tuet Memorial College,伊斯蘭脫維善紀念中學,伊斯兰脱维善纪念中学,Eastern,東區,东区,eastern,hk-island,
-kiangsu-chekiang-college,Kiangsu-Chekiang College,蘇浙公學,苏浙公学,Eastern,東區,东区,eastern,hk-island,
-korean-international-school,Korean International School,KOREAN INTERNATIONAL SCHOOL,KOREAN INTERNATIONAL SCHOOL,Eastern,東區,东区,eastern,hk-island,
-lingnan-hang-yee-memorial-secondary-sch,Lingnan Hang Yee Memorial Secondary Sch,嶺南衡怡紀念中學,岭南衡怡纪念中学,Eastern,東區,东区,eastern,hk-island,
-lingnan-secondary-school,Lingnan Secondary School,嶺南中學,岭南中学,Eastern,東區,东区,eastern,hk-island,
-man-kiu-college,Man Kiu College,閩僑中學,闽侨中学,Eastern,東區,东区,eastern,hk-island,
-munsang-college-hong-kong-island,Munsang College (Hong Kong Island),港島民生書院,港岛民生书院,Eastern,東區,东区,eastern,hk-island,
-precious-blood-secondary-school,Precious Blood Secondary School,寶血女子中學,宝血女子中学,Eastern,東區,东区,eastern,hk-island,
-pui-kiu-middle-school,Pui Kiu Middle School,培僑中學,培侨中学,Eastern,東區,东区,eastern,hk-island,
-salesian-english-school,Salesian English School,慈幼英文學校,慈幼英文学校,Eastern,東區,东区,eastern,hk-island,
-shau-kei-wan-east-government-sec-sch,Shau Kei Wan East Government Sec Sch,筲箕灣東官立中學,筲箕湾东官立中学,Eastern,東區,东区,eastern,hk-island,
-shau-kei-wan-government-secondary-school,Shau Kei Wan Government Secondary School,筲箕灣官立中學,筲箕湾官立中学,Eastern,東區,东区,eastern,hk-island,
-skh-li-fook-hing-secondary-school,Skh Li Fook Hing Secondary School,聖公會李福慶中學,圣公会李福庆中学,Eastern,東區,东区,eastern,hk-island,
-st-joan-of-arc-secondary-school,St Joan Of Arc Secondary School,聖貞德中學,圣贞德中学,Eastern,東區,东区,eastern,hk-island,
-st-marks-school,St Mark's School,聖馬可中學,圣马可中学,Eastern,東區,东区,eastern,hk-island,
-the-chinese-foundation-secondary-school,The Chinese Foundation Secondary School,中華基金中學,中华基金中学,Eastern,東區,东区,eastern,hk-island,
-the-methodist-church-hk-wesley-college,The Methodist Church HK Wesley College,衞理中學,衞理中学,Eastern,東區,东区,eastern,hk-island,
-aberdeen-baptist-lui-ming-choi-college,Aberdeen Baptist Lui Ming Choi College,香港仔浸信會呂明才書院,香港仔浸信会吕明才书院,Southern,南區,南区,southern,hk-island,
-aberdeen-technical-school,Aberdeen Technical School,香港仔工業學校,香港仔工业学校,Southern,南區,南区,southern,hk-island,
-canadian-international-school,Canadian International School,加拿大國際學校,加拿大国际学校,Southern,南區,南区,southern,hk-island,
-caritas-chong-yuet-ming-sec-sch,Caritas Chong Yuet Ming Sec Sch,明愛莊月明中學,明爱庄月明中学,Southern,南區,南区,southern,hk-island,
-han-academy,Han Academy,漢鼎書院,汉鼎书院,Southern,南區,南区,southern,hk-island,
-hkuga-college,Hkuga College,港大同學會書院,港大同学会书院,Southern,南區,南区,southern,hk-island,
-hong-kong-international-school,Hong Kong International School,HONG KONG INTERNATIONAL SCHOOL,HONG KONG INTERNATIONAL SCHOOL,Southern,南區,南区,southern,hk-island,
-hong-kong-sea-school,Hong Kong Sea School,香港航海學校,香港航海学校,Southern,南區,南区,southern,hk-island,
-hong-kong-true-light-college,Hong Kong True Light College,香港真光書院,香港真光书院,Southern,南區,南区,southern,hk-island,
-international-montessori-sch-an-imef,International Montessori Sch - An Imef,蒙特梭利國際學校,蒙特梭利国际学校,Southern,南區,南区,southern,hk-island,
-pui-tak-canossian-college,Pui Tak Canossian College,嘉諾撒培德書院,嘉诺撒培德书院,Southern,南區,南区,southern,hk-island,
-pui-ying-secondary-school,Pui Ying Secondary School,培英中學,培英中学,Southern,南區,南区,southern,hk-island,
-sacred-heart-canossian-college,Sacred Heart Canossian College,嘉諾撒聖心書院,嘉诺撒圣心书院,Southern,南區,南区,southern,hk-island,
-san-wui-commercial-soc-chan-pak-sha-sch,San Wui Commercial Soc Chan Pak Sha Sch,新會商會陳白沙紀念中學,新会商会陈白沙纪念中学,Southern,南區,南区,southern,hk-island,
-singapore-international-sch-hong-kong,Singapore International Sch (Hong Kong),新加坡國際學校,新加坡国际学校,Southern,南區,南区,southern,hk-island,
-skh-lui-ming-choi-secondary-school,Skh Lui Ming Choi Secondary School,聖公會呂明才中學,圣公会吕明才中学,Southern,南區,南区,southern,hk-island,
-st-peters-secondary-school,St Peter's Secondary School,聖伯多祿中學,圣伯多禄中学,Southern,南區,南区,southern,hk-island,
-st-stephens-college,St Stephen's College,聖士提反書院,圣士提反书院,Southern,南區,南区,southern,hk-island,
-the-harbour-school,The Harbour School,港灣學校,港湾学校,Southern,南區,南区,southern,hk-island,
-the-independent-sch-foundation-academy,The Independent Sch Foundation Academy,弘立書院,弘立书院,Southern,南區,南区,southern,hk-island,
-victoria-shanghai-academy,Victoria Shanghai Academy,滬江維多利亞學校,沪江维多利亚学校,Southern,南區,南区,southern,hk-island,
-wycombe-abbey-school-hong-kong,Wycombe Abbey School Hong Kong,香港威雅學校,香港威雅学校,Southern,南區,南区,southern,hk-island,
-yu-chun-keung-memorial-college-no-2,Yu Chun Keung Memorial College No.2,余振強紀念第二中學,余振强纪念第二中学,Southern,南區,南区,southern,hk-island,
-beacon-college-mong-kok,Beacon College (Mong Kok),遵理學校（旺角）,遵理学校（旺角）,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,
-california-school,California School,CALIFORNIA SCHOOL,CALIFORNIA SCHOOL,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,
-ccc-ming-kei-college,Ccc Ming Kei College,中華基督教會銘基書院,中华基督教会铭基书院,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,
-diocesan-girls-school,Diocesan Girls' School,拔萃女書院,拔萃女书院,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,DGS
-elchk-lutheran-secondary-school,Elchk Lutheran Secondary School,基督教香港信義會信義中學,基督教香港信义会信义中学,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,
-excel-london-college-tsim-sha-tsui,Excel London College (Tsim Sha Tsui),倫敦卓越書院（尖沙咀）,伦敦卓越书院（尖沙咀）,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,
-hk-and-kln-chiu-chow-pub-assn-sec-school,HK & Kln Chiu Chow Pub Assn Sec School,港九潮州公會中學,港九潮州公会中学,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,
-hkma-david-li-kwok-po-college,Hkma David Li Kwok Po College,香港管理專業協會李國寶中學,香港管理专业协会李国宝中学,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,
-hongkong-limai-school,Hongkong Limai School,香港力邁學校,香港力迈学校,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,
-kowloon-sam-yuk-secondary-school,Kowloon Sam Yuk Secondary School,九龍三育中學,九龙三育中学,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,
-lai-chack-middle-school,Lai Chack Middle School,麗澤中學,丽泽中学,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,
-lkwfsl-lau-wong-fat-secondary-school,Lkwfsl Lau Wong Fat Secondary School,世界龍岡學校劉皇發中學,世界龙冈学校刘皇发中学,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,
-methodist-college,Methodist College,循道中學,循道中学,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,
-newman-catholic-college,Newman Catholic College,天主教新民書院,天主教新民书院,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,
-plk-vicwood-kt-chong-sixth-form-college,Plk Vicwood Kt Chong Sixth Form College,保良局莊啓程預科書院,保良局庄启程预科书院,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,
-queen-elizabeth-school,Queen Elizabeth School,伊利沙伯中學,伊利沙伯中学,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,
-rudolf-steiner-edu-fdn-hk-maria-college-2,Rudolf Steiner Edu Fdn HK Maria College,香港華德福教育基金會瑪利亞書院,香港华德福教育基金会玛利亚书院,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,
-sir-ellis-kadoorie-sec-sch-west-kln,Sir Ellis Kadoorie Sec Sch (West Kln),官立嘉道理爵士中學（西九龍）,官立嘉道理爵士中学（西九龙）,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,
-skh-all-saints-middle-school,Skh All Saints' Middle School,聖公會諸聖中學,圣公会诸圣中学,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,
-st-francis-xaviers-college,St Francis Xavier's College,聖芳濟書院,圣芳济书院,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,
-st-marys-canossian-college,St Mary's Canossian College,嘉諾撒聖瑪利書院,嘉诺撒圣玛利书院,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,
-stamford-american-sch-hk-west-kowloon,Stamford American Sch HK (West Kowloon),STAMFORD AMERICAN SCH HK (WEST KOWLOON),STAMFORD AMERICAN SCH HK (WEST KOWLOON),Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,
-true-light-girls-college,True Light Girls' College,真光女書院,真光女书院,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,
-wah-yan-college-kowloon,"Wah Yan College, Kowloon",華仁書院（九龍）,华仁书院（九龙）,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,WYK|WYCK|WYC
-wahhar-college-hong-kong,Wahhar College Hong Kong,華夏書院,华夏书院,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,
-buddhist-tai-hung-college,Buddhist Tai Hung College,佛教大雄中學,佛教大雄中学,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,
-ccc-ming-yin-college,Ccc Ming Yin College,中華基督教會銘賢書院,中华基督教会铭贤书院,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,
-cheung-sha-wan-catholic-secondary-school,Cheung Sha Wan Catholic Secondary School,長沙灣天主教英文中學,长沙湾天主教英文中学,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,
-china-holiness-college,China Holiness College,中聖書院,中圣书院,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,
-christian-alliance-international-school,Christian Alliance International School,宣道國際學校,宣道国际学校,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,
-cma-secondary-school,Cma Secondary School,廠商會中學,厂商会中学,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,
-concordia-international-school,Concordia International School,協同國際學校,协同国际学校,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,
-concordia-lutheran-school,Concordia Lutheran School,路德會協同中學,路德会协同中学,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,
-delia-memorial-school-broadway,Delia Memorial School (Broadway),地利亞修女紀念學校﹝百老匯﹞,地利亚修女纪念学校﹝百老汇﹞,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,
-delia-memorial-school-glee-path,Delia Memorial School (Glee Path),地利亞修女紀念學校（吉利徑）,地利亚修女纪念学校（吉利径）,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,
-heung-to-middle-school,Heung To Middle School,香島中學,香岛中学,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,
-hksyc-and-ia-wong-tai-shan-mem-coll,Hksyc&Ia Wong Tai Shan Mem Coll,香港四邑商工總會黃棣珊紀念中學,香港四邑商工总会黄棣珊纪念中学,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,
-holy-trinity-college,Holy Trinity College,寶血會上智英文書院,宝血会上智英文书院,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,
-kowloon-technical-school,Kowloon Technical School,九龍工業學校,九龙工业学校,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,
-lui-cheung-kwong-lutheran-evening-coll,Lui Cheung Kwong Lutheran Evening Coll,路德會呂祥光夜中學,路德会吕祥光夜中学,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,
-maryknoll-fathers-school,Maryknoll Fathers' School,瑪利諾神父教會學校,玛利诺神父教会学校,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,
-nam-wah-catholic-secondary-school,Nam Wah Catholic Secondary School,天主教南華中學,天主教南华中学,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,
-our-lady-of-the-rosary-college,Our Lady Of The Rosary College,聖母玫瑰書院,圣母玫瑰书院,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,
-plk-tong-nai-kan-junior-sec-college,Plk Tong Nai Kan Junior Sec College,保良局唐乃勤初中書院,保良局唐乃勤初中书院,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,
-po-leung-kuk-choi-kai-yau-school,Po Leung Kuk Choi Kai Yau School,保良局蔡繼有學校,保良局蔡继有学校,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,
-saint-too-bloom-academy,Saint Too Bloom Academy,聖道百卉書院,圣道百卉书院,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,
-skh-st-marys-church-mok-hing-yiu-col,Skh St Mary's Church Mok Hing Yiu Col,聖公會聖馬利亞堂莫慶堯中學,圣公会圣马利亚堂莫庆尧中学,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,
-st-margarets-co-edu-eng-sec-and-pri-sch,St Margaret's Co-Edu Eng Sec & Pri Sch,聖瑪加利男女英文中小學,圣玛加利男女英文中小学,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,
-tack-ching-girls-secondary-school,Tack Ching Girls' Secondary School,德貞女子中學,德贞女子中学,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,
-tak-nga-secondary-school,Tak Nga Secondary School,德雅中學,德雅中学,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,
-tsung-tsin-christian-academy,Tsung Tsin Christian Academy,基督教崇真中學,基督教崇真中学,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,
-twgh-chang-ming-thien-college,Twgh Chang Ming Thien College,東華三院張明添中學,东华三院张明添中学,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,
-united-christian-college,United Christian College,滙基書院,汇基书院,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,
-wai-kiu-college,Wai Kiu College,惠僑英文中學,惠侨英文中学,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,
-ying-wa-college,Ying Wa College,英華書院,英华书院,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,
-american-international-school,American International School,美國國際學校,美国国际学校,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-anantara-college,Anantara College,泰來書院,泰来书院,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-arts-and-technology-education-centre,Arts & Technology Education Centre,藝術與科技教育中心,艺术与科技教育中心,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-australian-international-sch-hk,Australian International Sch Hk,香港澳洲國際學校,香港澳洲国际学校,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-bishop-hall-jubilee-school,Bishop Hall Jubilee School,何明華會督銀禧中學,何明华会督银禧中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-carmel-secondary-school,Carmel Secondary School,迦密中學,迦密中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-ccc-kei-to-sec-sch,Ccc Kei To Sec Sch,中華基督教會基道中學,中华基督教会基道中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-chan-sui-ki-la-salle-college,Chan Sui Ki (La Salle) College,陳瑞祺（喇沙）書院,陈瑞祺（喇沙）书院,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-cognitio-college-kowloon,Cognitio College (Kowloon),文理書院（九龍）,文理书院（九龙）,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-diocesan-boys-school,Diocesan Boys' School,拔萃男書院,拔萃男书院,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,DBS
-heep-yunn-school,Heep Yunn School,協恩中學,协恩中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-hkicc-lee-shau-kee-sch-of-creativity,Hkicc Lee Shau Kee Sch Of Creativity,香港兆基創意書院（李兆基基金會贊助、香港當代文化中心主辦）,香港兆基创意书院（李兆基基金会赞助、香港当代文化中心主办）,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-hoi-ping-chamber-of-commerce-sec-sch,Hoi Ping Chamber Of Commerce Sec Sch,旅港開平商會中學,旅港开平商会中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-holy-family-canossian-college,Holy Family Canossian College,嘉諾撒聖家書院,嘉诺撒圣家书院,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-homantin-government-secondary-school,Homantin Government Secondary School,何文田官立中學,何文田官立中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-jockey-club-government-sec-sch,Jockey Club Government Sec Sch,賽馬會官立中學,赛马会官立中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-kowloon-tong-school-secondary-section,Kowloon Tong School (Secondary Section),九龍塘學校（中學部）,九龙塘学校（中学部）,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-kowloon-true-light-school,Kowloon True Light School,九龍真光中學,九龙真光中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-la-salle-college,La Salle College,喇沙書院,喇沙书院,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,LSC
-maryknoll-convent-sch-sec-section,Maryknoll Convent Sch (Sec Section),瑪利諾修院學校（中學部）,玛利诺修院学校（中学部）,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-munsang-college,Munsang College,民生書院,民生书院,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-new-asia-middle-school,New Asia Middle School,新亞中學,新亚中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-notre-dame-college,Notre Dame College,獻主會聖母院書院,献主会圣母院书院,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-oxbridge-british-school,Oxbridge British School,劍津英國學校,剑津英国学校,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-pentecostal-school,Pentecostal School,五旬節中學,五旬节中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-po-leung-kuk-ngan-po-ling-college,Po Leung Kuk Ngan Po Ling College,保良局顏寶鈴書院,保良局颜宝铃书院,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-pooi-to-middle-school,Pooi To Middle School,香港培道中學,香港培道中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-pui-ching-middle-school,Pui Ching Middle School,香港培正中學,香港培正中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-rhenish-church-pang-hok-ko-memorial-coll,Rhenish Church Pang Hok-Ko Memorial Coll,禮賢會彭學高紀念中學,礼贤会彭学高纪念中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-rudolf-steiner-edu-fdn-hk-maria-college-3,Rudolf Steiner Edu Fdn HK Maria College,香港華德福教育基金會瑪利亞書院,香港华德福教育基金会玛利亚书院,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-scientia-secondary-school,Scientia Secondary School,創知中學,创知中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-skh-holy-carpenter-secondary-school,Skh Holy Carpenter Secondary School,聖公會聖匠中學,圣公会圣匠中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-skh-holy-trinity-church-secondary-school,Skh Holy Trinity Church Secondary School,聖公會聖三一堂中學,圣公会圣三一堂中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-skh-tsoi-kung-po-secondary-school,Skh Tsoi Kung Po Secondary School,聖公會蔡功譜中學,圣公会蔡功谱中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-st-teresa-secondary-school,St. Teresa Secondary School,德蘭中學,德兰中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-stamford-american-school-hong-kong,Stamford American School Hong Kong,斯坦福美國學校,斯坦福美国学校,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-stfa-seaward-woo-college,Stfa Seaward Woo College,順德聯誼總會胡兆熾中學,顺德联谊总会胡兆炽中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-tang-king-po-school,Tang King Po School,鄧鏡波學校,邓镜波学校,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-twgh-wong-fut-nam-college,Twgh Wong Fut Nam College,東華三院黃笏南中學,东华三院黄笏南中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-wa-ying-college,Wa Ying College,華英中學,华英中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-yew-chung-intl-sch-secondary,Yew Chung Intl Sch - Secondary,耀中國際學校（中學）,耀中国际学校（中学）,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-yu-chun-keung-memorial-college,Yu Chun Keung Memorial College,余振強紀念中學,余振强纪念中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-ywca-hioe-tjo-yoeng-college,Ywca Hioe Tjo Yoeng College,基督教女青年會丘佐榮中學,基督教女青年会丘佐荣中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,
-buddhist-hung-sean-chau-memorial-college,Buddhist Hung Sean Chau Memorial College,佛教孔仙洲紀念中學,佛教孔仙洲纪念中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,
-ccc-heep-woh-college,Ccc Heep Woh College,中華基督教會協和書院,中华基督教会协和书院,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,
-ccc-kei-heep-secondary-school,Ccc Kei Heep Secondary School,中華基督教會基協中學,中华基督教会基协中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,
-ccc-rotary-secondary-school,Ccc Rotary Secondary School,中華基督教會扶輪中學,中华基督教会扶轮中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,
-chi-lin-buddhist-secondary-school,Chi Lin Buddhist Secondary School,佛教志蓮中學,佛教志莲中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,
-choi-hung-estate-catholic-sec-sch,Choi Hung Estate Catholic Sec Sch,彩虹邨天主教英文中學,彩虹邨天主教英文中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,
-good-hope-school,Good Hope School,德望學校,德望学校,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,
-ho-lap-coll-spsd-by-the-sik-sik-yuen,Ho Lap Coll (Spsd By The Sik Sik Yuen),可立中學（嗇色園主辦）,可立中学（啬色园主办）,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,
-intl-chr-quality-music-sec-and-pri-school,Intl Chr Quality Music Sec & Pri School,國際基督教優質音樂中學暨小學,国际基督教优质音乐中学暨小学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,
-kit-sam-lam-bing-yim-secondary-school,Kit Sam Lam Bing Yim Secondary School,潔心林炳炎中學,洁心林炳炎中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,
-lee-kau-yan-memorial-school,Lee Kau Yan Memorial School,李求恩紀念中學,李求恩纪念中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,
-lok-sin-tong-wong-chung-ming-sec-sch,Lok Sin Tong Wong Chung Ming Sec Sch,樂善堂王仲銘中學,乐善堂王仲铭中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,
-lok-sin-tong-yu-kan-hing-sec-school,Lok Sin Tong Yu Kan Hing Sec School,樂善堂余近卿中學,乐善堂余近卿中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,
-ng-wah-catholic-secondary-school,Ng Wah Catholic Secondary School,天主教伍華中學,天主教伍华中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,
-our-ladys-college,Our Lady's College,聖母書院,圣母书院,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,
-phc-wing-kwong-college,Phc Wing Kwong College,五旬節聖潔會永光書院,五旬节圣洁会永光书院,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,
-plk-celine-ho-yam-tong-college,Plk Celine Ho Yam Tong College,保良局何蔭棠中學,保良局何荫棠中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,
-plk-no-1-wh-cheung-college,Plk No.1 Wh Cheung College,保良局第一張永慶中學,保良局第一张永庆中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,
-salvation-army-william-booth-sec-sch,Salvation Army William Booth Sec Sch,救世軍卜維廉中學,救世军卜维廉中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,
-sheng-kung-hui-st-benedicts-school,Sheng Kung Hui St Benedict's School,聖公會聖本德中學,圣公会圣本德中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,
-st-bonaventure-college-and-high-school,St Bonaventure College & High School,聖文德書院,圣文德书院,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,
-stewards-pooi-tun-secondary-school,Stewards Pooi Tun Secondary School,香港神託會培敦中學,香港神托会培敦中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,
-tak-oi-secondary-school,Tak Oi Secondary School,德愛中學,德爱中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,
-wycombe-abbey-school-hong-kong-kowloon,Wycombe Abbey School Hong Kong (Kowloon),香港威雅學校（九龍）,香港威雅学校（九龙）,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,
-buddhist-ho-nam-kam-college,Buddhist Ho Nam Kam College,佛教何南金中學,佛教何南金中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-ccc-kei-chi-secondary-school,Ccc Kei Chi Secondary School,中華基督教會基智中學,中华基督教会基智中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-ccc-mong-man-wai-college,Ccc Mong Man Wai College,中華基督教會蒙民偉書院,中华基督教会蒙民伟书院,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-delia-memorial-sch-hip-wo-no-2-college,Delia Memorial Sch (Hip Wo No.2 College),地利亞修女紀念學校（協和二中）,地利亚修女纪念学校（协和二中）,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-delia-memorial-school-hip-wo,Delia Memorial School (Hip Wo),地利亞修女紀念學校（協和）,地利亚修女纪念学校（协和）,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-ecf-saint-too-canaan-college,Ecf Saint Too Canaan College,基督教中國佈道會聖道迦南書院,基督教中国布道会圣道迦南书院,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-fdbwa-szeto-ho-secondary-school,Fdbwa Szeto Ho Secondary School,五邑司徒浩中學,五邑司徒浩中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-fukien-secondary-school,Fukien Secondary School,福建中學,福建中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-hk-skh-bishop-hall-secondary-school,HK Skh Bishop Hall Secondary School,香港聖公會何明華會督中學,香港圣公会何明华会督中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-hkta-ching-chung-secondary-school,Hkta Ching Chung Secondary School,香港道教聯合會青松中學,香港道教联合会青松中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-hkwma-chu-shek-lun-secondary-school,Hkwma Chu Shek Lun Secondary School,香港布廠商會朱石麟中學,香港布厂商会朱石麟中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-hong-kong-bluebell-college,Hong Kong Bluebell College,香港紫荊書院,香港紫荆书院,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-kellett-school,Kellett School,KELLETT SCHOOL,KELLETT SCHOOL,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-ko-lui-secondary-school,Ko Lui Secondary School,高雷中學,高雷中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-kwun-tong-government-secondary-school,Kwun Tong Government Secondary School,觀塘官立中學,观塘官立中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-kwun-tong-kung-lok-government-sec-sch,Kwun Tong Kung Lok Government Sec Sch,觀塘功樂官立中學,观塘功乐官立中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-kwun-tong-maryknoll-college,Kwun Tong Maryknoll College,觀塘瑪利諾書院,观塘玛利诺书院,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-leung-shek-chee-college,Leung Shek Chee College,梁式芝書院,梁式芝书院,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-maryknoll-secondary-school,Maryknoll Secondary School,瑪利諾中學,玛利诺中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-mission-covenant-church-holm-glad-coll,Mission Covenant Church Holm Glad Coll,基督教聖約教會堅樂中學,基督教圣约教会坚乐中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-mu-kuang-english-school,Mu Kuang English School,慕光英文書院,慕光英文书院,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-ning-po-college,Ning Po College,寧波公學,宁波公学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-ning-po-no-2-college,Ning Po No.2 College,寧波第二中學,宁波第二中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-nlsi-lui-kwok-pat-fong-college,Nlsi Lui Kwok Pat Fong College,新生命教育協會呂郭碧鳳中學,新生命教育协会吕郭碧凤中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-nord-anglia-international-school-hk,"Nord Anglia International School, Hk","NORD ANGLIA INTERNATIONAL SCHOOL, HK","NORD ANGLIA INTERNATIONAL SCHOOL, HK",Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-po-chiu-catholic-secondary-school,Po Chiu Catholic Secondary School,天主教普照中學,天主教普照中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-shema-academy,Shema Academy,示昕學校,示昕学校,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-shun-lee-catholic-secondary-school,Shun Lee Catholic Secondary School,順利天主教中學,顺利天主教中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-sing-yin-secondary-school,Sing Yin Secondary School,聖言中學,圣言中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-skh-kei-hau-secondary-school,Skh Kei Hau Secondary School,聖公會基孝中學,圣公会基孝中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-skh-leung-kwai-yee-secondary-school,Skh Leung Kwai Yee Secondary School,聖公會梁季彜中學,圣公会梁季彜中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-st-antonius-girls-college,St Antonius Girls' College,聖安當女書院,圣安当女书院,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-st-catharines-sch-for-girls,St Catharine's Sch For Girls,聖傑靈女子中學,圣杰灵女子中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-st-josephs-anglo-chinese-school,St Joseph's Anglo-Chinese School,聖若瑟英文中學,圣若瑟英文中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-st-pauls-school-lam-tin,St Paul's School (Lam Tin),藍田聖保祿中學,蓝田圣保禄中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-united-christian-college-kowloon-east,United Christian College (Kowloon East),滙基書院（東九龍）,汇基书院（东九龙）,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-yan-chai-hospital-law-chan-chor-si-coll,Yan Chai Hospital Law Chan Chor Si Coll,仁濟醫院羅陳楚思中學,仁济医院罗陈楚思中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,
-buddhist-sin-tak-college,Buddhist Sin Tak College,佛教善德英文中學,佛教善德英文中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,
-buddhist-yip-kei-nam-memorial-college,Buddhist Yip Kei Nam Memorial College,佛教葉紀南紀念中學,佛教叶纪南纪念中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,
-caritas-st-joseph-sec-sch,Caritas St Joseph Sec Sch,明愛聖若瑟中學,明爱圣若瑟中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,
-carmel-alison-lam-foundation-sec-sch,Carmel Alison Lam Foundation Sec Sch,迦密愛禮信中學,迦密爱礼信中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,
-ccc-chuen-yuen-college,Ccc Chuen Yuen College,中華基督教會全完中學,中华基督教会全完中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,
-ccc-yenching-college,Ccc Yenching College,中華基督教會燕京書院,中华基督教会燕京书院,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,
-cnec-christian-college,Cnec Christian College,中華傳道會安柱中學,中华传道会安柱中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,
-cnec-lee-i-yao-memorial-secondary-school,Cnec Lee I Yao Memorial Secondary School,中華傳道會李賢堯紀念中學,中华传道会李贤尧纪念中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,
-cotton-spinners-association-sec-school,Cotton Spinners Association Sec School,棉紡會中學,棉纺会中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,
-dmhc-siu-ming-catholic-sec-sch,Dmhc Siu Ming Catholic Sec Sch,天主教母佑會蕭明中學,天主教母佑会萧明中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,
-hksyc-and-ia-chan-nam-chong-memorial-coll,Hksyc&Ia Chan Nam Chong Memorial Coll,香港四邑商工總會陳南昌紀念中學,香港四邑商工总会陈南昌纪念中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,
-hkta-the-yuen-yuen-int-no-1-sec-sch,Hkta The Yuen Yuen Int No.1 Sec Sch,香港道教聯合會圓玄學院第一中學,香港道教联合会圆玄学院第一中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,
-ju-ching-chu-sec-sch-kwai-chung,Ju Ching Chu Sec Sch (Kwai Chung),裘錦秋中學（葵涌）,裘锦秋中学（葵涌）,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,
-kiangsu-chekiang-college-kwai-chung,Kiangsu-Chekiang College (Kwai Chung),葵涌蘇浙公學,葵涌苏浙公学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,
-kwai-chung-methodist-college,Kwai Chung Methodist College,葵涌循道中學,葵涌循道中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,
-lai-king-catholic-secondary-school,Lai King Catholic Secondary School,荔景天主教中學,荔景天主教中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,
-lingnan-dr-chung-wing-kwong-mem-sec-sch,Lingnan Dr Chung Wing Kwong Mem Sec Sch,嶺南鍾榮光博士紀念中學,岭南钟荣光博士纪念中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,
-lions-clubs-int-tseung-chui-king-college,Lions Clubs Int Tseung Chui King College,獅子會蔣翠琼中學,狮子会蒋翠琼中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,
-lok-sin-tong-ku-chiu-man-sec-sch,Lok Sin Tong Ku Chiu Man Sec Sch,樂善堂顧超文中學,乐善堂顾超文中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,
-lok-sin-tong-leung-chik-wai-memorial-sch,Lok Sin Tong Leung Chik Wai Memorial Sch,樂善堂梁植偉紀念中學,乐善堂梁植伟纪念中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,
-methodist-lee-wai-lee-college,Methodist Lee Wai Lee College,李惠利中學,李惠利中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,
-po-leung-kuk-lo-kit-sing-1983-college,Po Leung Kuk Lo Kit Sing (1983) College,保良局羅傑承（一九八三）中學,保良局罗杰承（一九八三）中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,
-pope-paul-vi-college,Pope Paul Vi College,保祿六世書院,保禄六世书院,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,
-queens-coll-old-boys-assn-sec-sch,Queen's Coll Old Boys' Assn Sec Sch,皇仁舊生會中學,皇仁旧生会中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,
-salesians-of-don-bosco-ng-siu-mui-sec-sc,Salesians Of Don Bosco Ng Siu Mui Sec Sc,天主教慈幼會伍少梅中學,天主教慈幼会伍少梅中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,
-shek-lei-catholic-secondary-school,Shek Lei Catholic Secondary School,石籬天主教中學,石篱天主教中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,
-skh-lam-woo-memorial-secondary-school,Skh Lam Woo Memorial Secondary School,聖公會林護紀念中學,圣公会林护纪念中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,
-stfa-lee-shau-kee-college,Stfa Lee Shau Kee College,順德聯誼總會李兆基中學,顺德联谊总会李兆基中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,
-twgh-chen-zao-men-college,Twgh Chen Zao Men College,東華三院陳兆民中學,东华三院陈兆民中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,
-twgh-mrs-wu-york-yu-memorial-college,Twgh Mrs Wu York Yu Memorial College,東華三院伍若瑜夫人紀念中學,东华三院伍若瑜夫人纪念中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,
-twgh-sc-gaw-memorial-college,Twgh Sc Gaw Memorial College,東華三院吳祥川紀念中學,东华三院吴祥川纪念中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,
-ad-and-fdpohl-leung-sing-tak-college,Ad&Fdpohl Leung Sing Tak College,博愛醫院歷屆總理聯誼會梁省德中學,博爱医院历届总理联谊会梁省德中学,Tsuen Wan,荃灣區,荃湾区,tsuen-wan,new-territories,
-ho-fung-coll-sponsored-by-sik-sik-yuen,Ho Fung Coll (Sponsored By Sik Sik Yuen),可風中學（嗇色園主辦）,可风中学（啬色园主办）,Tsuen Wan,荃灣區,荃湾区,tsuen-wan,new-territories,
-ho-koon-nature-edu-cum-astronomical-ctr,Ho Koon Nature Edu Cum Astronomical Ctr,可觀自然教育中心暨天文館,可观自然教育中心暨天文馆,Tsuen Wan,荃灣區,荃湾区,tsuen-wan,new-territories,
-liu-po-shan-memorial-college,Liu Po Shan Memorial College,廖寶珊紀念書院,廖宝珊纪念书院,Tsuen Wan,荃灣區,荃湾区,tsuen-wan,new-territories,
-lui-ming-choi-lutheran-college,Lui Ming Choi Lutheran College,路德會呂明才中學,路德会吕明才中学,Tsuen Wan,荃灣區,荃湾区,tsuen-wan,new-territories,
-plk-lee-shing-pik-college,Plk Lee Shing Pik College,保良局李城璧中學,保良局李城璧中学,Tsuen Wan,荃灣區,荃湾区,tsuen-wan,new-territories,
-plk-yao-ling-sun-college,Plk Yao Ling Sun College,保良局姚連生中學,保良局姚连生中学,Tsuen Wan,荃灣區,荃湾区,tsuen-wan,new-territories,
-po-on-comm-assn-wong-siu-ching-sec-sch,Po On Comm Assn Wong Siu Ching Sec Sch,寶安商會王少清中學,宝安商会王少清中学,Tsuen Wan,荃灣區,荃湾区,tsuen-wan,new-territories,
-sear-rogers-international-sch,Sear Rogers International Sch,弘爵國際學校,弘爵国际学校,Tsuen Wan,荃灣區,荃湾区,tsuen-wan,new-territories,
-skh-li-ping-secondary-school,Skh Li Ping Secondary School,聖公會李炳中學,圣公会李炳中学,Tsuen Wan,荃灣區,荃湾区,tsuen-wan,new-territories,
-st-francis-xaviers-school-tsuen-wan,"St Francis Xavier's School, Tsuen Wan",荃灣聖芳濟中學,荃湾圣芳济中学,Tsuen Wan,荃灣區,荃湾区,tsuen-wan,new-territories,
-textile-int-acc-woo-hon-fai-sec-sch,Textile Int Acc Woo Hon Fai Sec Sch,紡織學會美國商會胡漢輝中學,纺织学会美国商会胡汉辉中学,Tsuen Wan,荃灣區,荃湾区,tsuen-wan,new-territories,
-tsuen-wan-government-secondary-school,Tsuen Wan Government Secondary School,荃灣官立中學,荃湾官立中学,Tsuen Wan,荃灣區,荃湾区,tsuen-wan,new-territories,
-tsuen-wan-pub-ho-chuen-yiu-memorial-coll,Tsuen Wan Pub Ho Chuen Yiu Memorial Coll,荃灣公立何傳耀紀念中學,荃湾公立何传耀纪念中学,Tsuen Wan,荃灣區,荃湾区,tsuen-wan,new-territories,
-ych-lim-por-yen-secondary-school,Ych Lim Por Yen Secondary School,仁濟醫院林百欣中學,仁济医院林百欣中学,Tsuen Wan,荃灣區,荃湾区,tsuen-wan,new-territories,
-baptist-wing-lung-secondary-school,Baptist Wing Lung Secondary School,浸信會永隆中學,浸信会永隆中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-buddhist-sum-heung-lam-memorial-college,Buddhist Sum Heung Lam Memorial College,佛教沈香林紀念中學,佛教沈香林纪念中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-caritas-tuen-mun-marden-fdn-sec-sch,Caritas Tuen Mun Marden Fdn Sec Sch,明愛屯門馬登基金中學,明爱屯门马登基金中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-carmel-bunnan-tong-memorial-sec-sch,Carmel Bunnan Tong Memorial Sec Sch,迦密唐賓南紀念中學,迦密唐宾南纪念中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-ccc-hoh-fuk-tong-college,Ccc Hoh Fuk Tong College,中華基督教會何福堂書院,中华基督教会何福堂书院,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-ccc-tam-lee-lai-fun-memorial-sec-sch,Ccc Tam Lee Lai Fun Memorial Sec Sch,中華基督教會譚李麗芬紀念中學,中华基督教会谭李丽芬纪念中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-ching-chung-hau-po-woon-sec-sch,Ching Chung Hau Po Woon Sec Sch,青松侯寶垣中學,青松侯宝垣中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-christian-alliance-college,Christian Alliance College,宣道中學,宣道中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-christian-alliance-s-c-chan-mem-coll,Christian Alliance S C Chan Mem Coll,香港九龍塘基督教中華宣道會陳瑞芝紀念中學,香港九龙塘基督教中华宣道会陈瑞芝纪念中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-cma-choi-cheung-kok-secondary-school,Cma Choi Cheung Kok Secondary School,廠商會蔡章閣中學,厂商会蔡章阁中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-csbs-mrs-aw-boon-haw-sec-sch,Csbs Mrs Aw Boon Haw Sec Sch,鐘聲慈善社胡陳金枝中學,钟声慈善社胡陈金枝中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-harrow-international-school-hong-kong,Harrow International School Hong Kong,哈羅香港國際學校,哈罗香港国际学校,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-hhckla-buddhist-leung-chik-wai-college,Hhckla Buddhist Leung Chik Wai College,香海正覺蓮社佛教梁植偉中學,香海正觉莲社佛教梁植伟中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-ho-ngai-coll-sponsored-by-sik-sik-yuen,Ho Ngai Coll (Sponsored By Sik Sik Yuen),嗇色園主辦可藝中學,啬色园主办可艺中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-ju-ching-chu-secondary-school-tuen-mun,Ju Ching Chu Secondary School (Tuen Mun),裘錦秋中學﹝屯門﹞,裘锦秋中学﹝屯门﹞,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-lui-cheung-kwong-lutheran-college,Lui Cheung Kwong Lutheran College,路德會呂祥光中學,路德会吕祥光中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-madam-lau-kam-lung-sec-sch-of-mfbm,Madam Lau Kam Lung Sec Sch Of Mfbm,妙法寺劉金龍中學,妙法寺刘金龙中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-nlsi-peace-evangelical-secondary-school,Nlsi Peace Evangelical Secondary School,新生命教育協會平安福音中學,新生命教育协会平安福音中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-paoc-ka-chi-secondary-school,Paoc Ka Chi Secondary School,加拿大神召會嘉智中學,加拿大神召会嘉智中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-plk-centenary-li-shiu-chung-mem-coll,Plk Centenary Li Shiu Chung Mem Coll,保良局百周年李兆忠紀念中學,保良局百周年李兆忠纪念中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-plk-tang-yuk-tien-college,Plk Tang Yuk Tien College,保良局董玉娣中學,保良局董玉娣中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-san-wui-commercial-society-sec-sch,San Wui Commercial Society Sec Sch,新會商會中學,新会商会中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-semple-memorial-secondary-school,Semple Memorial Secondary School,深培中學,深培中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-skh-st-simons-lui-ming-choi-sec-sch,Skh St Simon's Lui Ming Choi Sec Sch,聖公會聖西門呂明才中學,圣公会圣西门吕明才中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-smkmcf-ma-ko-pan-mem-college,Smkmcf Ma Ko Pan Mem College,馬錦明慈善基金馬可賓紀念中學,马锦明慈善基金马可宾纪念中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-south-tuen-mun-government-sec-sch,South Tuen Mun Government Sec Sch,南屯門官立中學,南屯门官立中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-stfa-leung-kau-kui-college,Stfa Leung Kau Kui College,順德聯誼總會梁銶琚中學,顺德联谊总会梁𨱇琚中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-stfa-tam-pak-yu-college,Stfa Tam Pak Yu College,順德聯誼總會譚伯羽中學,顺德联谊总会谭伯羽中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-tsung-tsin-college,Tsung Tsin College,崇真書院,崇真书院,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-tuen-mun-catholic-secondary-school,Tuen Mun Catholic Secondary School,屯門天主教中學,屯门天主教中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-tuen-mun-government-secondary-school,Tuen Mun Government Secondary School,屯門官立中學,屯门官立中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-twgh-sun-hoi-directors-college,Twgh Sun Hoi Directors' College,東華三院辛亥年總理中學,东华三院辛亥年总理中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-twgh-yau-tze-tin-mem-college,Twgh Yau Tze Tin Mem College,東華三院邱子田紀念中學,东华三院邱子田纪念中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-twghs-mr-and-mrs-kwong-sik-kwan-college,Twghs Mr & Mrs Kwong Sik Kwan College,東華三院鄺錫坤伉儷中學,东华三院邝锡坤伉俪中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-yan-chai-hospital-no-2-secondary-school,Yan Chai Hospital No. 2 Secondary School,仁濟醫院第二中學,仁济医院第二中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-yan-oi-tong-tin-ka-ping-secondary-school,Yan Oi Tong Tin Ka Ping Secondary School,仁愛堂田家炳中學,仁爱堂田家炳中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-yot-chan-wong-suk-fong-mem-sec-sch,Yot Chan Wong Suk Fong Mem Sec Sch,仁愛堂陳黃淑芳紀念中學,仁爱堂陈黄淑芳纪念中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-ypi-and-ca-lee-lim-ming-college,Ypi&Ca Lee Lim Ming College,恩平工商會李琳明中學,恩平工商会李琳明中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,
-beacon-college,Beacon College,遵理學校,遵理学校,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-bethel-high-school,Bethel High School,伯特利中學,伯特利中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-buddhist-mau-fung-memorial-college,Buddhist Mau Fung Memorial College,佛教茂峰法師紀念中學,佛教茂峰法师纪念中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-caritas-yl-chan-chun-ha-sec-sch,Caritas Yl Chan Chun Ha Sec Sch,明愛元朗陳震夏中學,明爱元朗陈震夏中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-ccc-fong-yun-wah-secondary-school,Ccc Fong Yun Wah Secondary School,中華基督教會方潤華中學,中华基督教会方润华中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-ccc-kei-long-college,Ccc Kei Long College,中華基督教會基朗中學,中华基督教会基朗中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-ccc-kei-yuen-college,Ccc Kei Yuen College,中華基督教會基元中學,中华基督教会基元中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-chinese-ymca-secondary-school,Chinese Ymca Secondary School,中華基督教青年會中學,中华基督教青年会中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-chiu-lut-sau-memorial-secondary-school,Chiu Lut Sau Memorial Secondary School,趙聿修紀念中學,赵聿修纪念中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-cuhkfaa-thomas-cheung-secondary-school,Cuhkfaa Thomas Cheung Secondary School,香港中文大學校友會聯會張煊昌中學,香港中文大学校友会联会张煊昌中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-cumberland-presbytn-ch-yao-dao-sec-sch,Cumberland Presbytn Ch Yao Dao Sec Sch,金巴崙長老會耀道中學,金巴仑长老会耀道中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-elchk-lutheran-academy,Elchk Lutheran Academy,基督教香港信義會宏信書院,基督教香港信义会宏信书院,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-elchk-yl-lutheran-secondary-school,Elchk Yl Lutheran Secondary School,基督教香港信義會元朗信義中學,基督教香港信义会元朗信义中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-gertrude-simon-lutheran-college,Gertrude Simon Lutheran College,路德會西門英才中學,路德会西门英才中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-gertrude-simon-lutheran-evening-college,Gertrude Simon Lutheran Evening College,路德會西門英才夜校,路德会西门英才夜校,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-heung-to-middle-school-tin-shui-wai,Heung To Middle School (Tin Shui Wai),天水圍香島中學,天水围香岛中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-hkfyg-lee-shau-kee-college,Hkfyg Lee Shau Kee College,香港青年協會李兆基書院,香港青年协会李兆基书院,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-hkma-k-s-lo-college,Hkma K S Lo College,香港管理專業協會羅桂祥中學,香港管理专业协会罗桂祥中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-ho-dao-coll-sponsored-by-sik-sik-yuen,Ho Dao Coll (Sponsored By Sik Sik Yuen),可道中學（嗇色園主辦）,可道中学（啬色园主办）,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-jockey-club-man-kwan-eduyoung-college,Jockey Club Man Kwan Eduyoung College,賽馬會萬鈞毅智書院,赛马会万钧毅智书院,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-ju-ching-chu-sec-sch-yuen-long,Ju Ching Chu Sec Sch (Yuen Long),裘錦秋中學（元朗）,裘锦秋中学（元朗）,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-man-kwan-pak-kau-college,Man Kwan Pak Kau College,萬鈞伯裘書院,万钧伯裘书院,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-nthyk-yuen-long-district-secondary-sch,Nthyk Yuen Long District Secondary Sch,新界鄉議局元朗區中學,新界乡议局元朗区中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-poh-tang-pui-king-memorial-college,Poh Tang Pui King Memorial College,博愛醫院鄧佩瓊紀念中學,博爱医院邓佩琼纪念中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-pui-shing-catholic-secondary-school,Pui Shing Catholic Secondary School,天主教培聖中學,天主教培圣中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-qes-old-students-association-sec-sch,Qes Old Students' Association Sec Sch,伊利沙伯中學舊生會中學,伊利沙伯中学旧生会中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-qesosa-tong-kwok-wah-secondary-school,Qesosa Tong Kwok Wah Secondary School,伊利沙伯中學舊生會湯國華中學,伊利沙伯中学旧生会汤国华中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-rudolf-steiner-edu-fdn-hk-maria-college-4,Rudolf Steiner Edu Fdn HK Maria College,香港華德福教育基金會瑪利亞書院,香港华德福教育基金会玛利亚书院,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-shung-tak-catholic-english-college,Shung Tak Catholic English College,天主教崇德英文書院,天主教崇德英文书院,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-skh-bishop-baker-secondary-school,Skh Bishop Baker Secondary School,聖公會白約翰會督中學,圣公会白约翰会督中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-sphrc-kung-yik-she-secondary-school,Sphrc Kung Yik She Secondary School,十八鄉鄉事委員會公益社中學,十八乡乡事委员会公益社中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-stfa-yung-yau-college,Stfa Yung Yau College,順德聯誼總會翁祐中學,顺德联谊总会翁祐中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-tin-shui-wai-government-secondary-school,Tin Shui Wai Government Secondary School,天水圍官立中學,天水围官立中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-tin-shui-wai-methodist-college,Tin Shui Wai Methodist College,天水圍循道衞理中學,天水围循道衞理中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-twgh-cy-ma-memorial-college,Twgh Cy Ma Memorial College,東華三院馬振玉紀念中學,东华三院马振玉纪念中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-twgh-kwok-yat-wai-college,Twgh Kwok Yat Wai College,東華三院郭一葦中學,东华三院郭一苇中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-twgh-lo-kon-ting-memorial-college,Twgh Lo Kon Ting Memorial College,東華三院盧幹庭紀念中學,东华三院卢干庭纪念中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-tyyi-mfbm-nei-ming-chan-lct-mem-college,Tyyi Mfbm Nei Ming Chan Lct Mem College,圓玄學院妙法寺內明陳呂重德紀念中學,圆玄学院妙法寺内明陈吕重德纪念中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-ylpmsaa-tang-siu-tong-secondary-school,Ylpmsaa Tang Siu Tong Secondary School,元朗公立中學校友會鄧兆棠中學,元朗公立中学校友会邓兆棠中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-yuen-long-catholic-secondary-school,Yuen Long Catholic Secondary School,元朗天主教中學,元朗天主教中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-yuen-long-merchants-association-sec-sch,Yuen Long Merchants Association Sec Sch,元朗商會中學,元朗商会中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-yuen-long-public-secondary-school,Yuen Long Public Secondary School,元朗公立中學,元朗公立中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,
-caritas-fanling-chan-chun-ha-sec-sch,Caritas Fanling Chan Chun Ha Sec Sch,明愛粉嶺陳震夏中學,明爱粉岭陈震夏中学,North,北區,北区,north,new-territories,
-ccc-kei-san-secondary-school,Ccc Kei San Secondary School,中華基督教會基新中學,中华基督教会基新中学,North,北區,北区,north,new-territories,
-christian-alliance-s-w-chan-mem-coll,Christian Alliance S W Chan Mem Coll,宣道會陳朱素華紀念中學,宣道会陈朱素华纪念中学,North,北區,北区,north,new-territories,
-de-la-salle-secondary-school-n-t,De La Salle Secondary School N T,新界喇沙中學,新界喇沙中学,North,北區,北区,north,new-territories,
-elegantia-college-sponsored-by-ed-conv,Elegantia College (Sponsored By Ed Conv),風采中學（教育評議會主辦）,风采中学（教育评议会主办）,North,北區,北区,north,new-territories,
-fanling-government-secondary-school,Fanling Government Secondary School,粉嶺官立中學,粉岭官立中学,North,北區,北区,north,new-territories,
-fanling-kau-yan-college,Fanling Kau Yan College,粉嶺救恩書院,粉岭救恩书院,North,北區,北区,north,new-territories,
-fanling-lutheran-secondary-school,Fanling Lutheran Secondary School,基督教香港信義會心誠中學,基督教香港信义会心诚中学,North,北區,北区,north,new-territories,
-fanling-rhenish-church-secondary-school,Fanling Rhenish Church Secondary School,粉嶺禮賢會中學,粉岭礼贤会中学,North,北區,北区,north,new-territories,
-fung-kai-liu-man-shek-tong-sec-sch,Fung Kai Liu Man Shek Tong Sec Sch,鳳溪廖萬石堂中學,凤溪廖万石堂中学,North,北區,北区,north,new-territories,
-fung-kai-no-1-secondary-school,Fung Kai No.1 Secondary School,鳳溪第一中學,凤溪第一中学,North,北區,北区,north,new-territories,
-hhckla-buddhist-ma-kam-chan-mem-eng-se-s,Hhckla Buddhist Ma Kam Chan Mem Eng Se S,香海正覺蓮社佛教馬錦燦紀念英文中學,香海正觉莲社佛教马锦灿纪念英文中学,North,北區,北区,north,new-territories,
-hkta-tang-hin-memorial-secondary-school,Hkta Tang Hin Memorial Secondary School,香港道教聯合會鄧顯紀念中學,香港道教联合会邓显纪念中学,North,北區,北区,north,new-territories,
-international-college-hong-kong-nt,International College Hong Kong (Nt),國際書院,国际书院,North,北區,北区,north,new-territories,
-plk-ma-kam-ming-college,Plk Ma Kam Ming College,保良局馬錦明中學,保良局马锦明中学,North,北區,北区,north,new-territories,
-rudolf-steiner-edu-fdn-hk-maria-college-5,Rudolf Steiner Edu Fdn HK Maria College,香港華德福教育基金會瑪利亞書院,香港华德福教育基金会玛利亚书院,North,北區,北区,north,new-territories,
-sheung-shui-government-secondary-school,Sheung Shui Government Secondary School,上水官立中學,上水官立中学,North,北區,北区,north,new-territories,
-skh-chan-young-secondary-school,Skh Chan Young Secondary School,聖公會陳融中學,圣公会陈融中学,North,北區,北区,north,new-territories,
-st-francis-of-assisis-college,St Francis Of Assisi's College,聖芳濟各書院,圣芳济各书院,North,北區,北区,north,new-territories,
-tin-ka-ping-secondary-school,Tin Ka Ping Secondary School,田家炳中學,田家炳中学,North,北區,北区,north,new-territories,
-twgh-kap-yan-directors-college,Twgh Kap Yan Directors' College,東華三院甲寅年總理中學,东华三院甲寅年总理中学,North,北區,北区,north,new-territories,
-twgh-li-ka-shing-college,Twgh Li Ka Shing College,東華三院李嘉誠中學,东华三院李嘉诚中学,North,北區,北区,north,new-territories,
-american-school-hong-kong,American School Hong Kong,美國學校,美国学校,Tai Po,大埔區,大埔区,tai-po,new-territories,
-aog-hebron-evening-school,Aog Hebron Evening School,神召會康樂夜中學,神召会康乐夜中学,Tai Po,大埔區,大埔区,tai-po,new-territories,
-aog-hebron-secondary-school,Aog Hebron Secondary School,神召會康樂中學,神召会康乐中学,Tai Po,大埔區,大埔区,tai-po,new-territories,
-buddhist-tai-kwong-chi-hong-college,Buddhist Tai Kwong Chi Hong College,佛教大光慈航中學,佛教大光慈航中学,Tai Po,大埔區,大埔区,tai-po,new-territories,
-carmel-holy-word-secondary-school,Carmel Holy Word Secondary School,迦密聖道中學,迦密圣道中学,Tai Po,大埔區,大埔区,tai-po,new-territories,
-carmel-pak-u-secondary-school,Carmel Pak U Secondary School,迦密柏雨中學,迦密柏雨中学,Tai Po,大埔區,大埔区,tai-po,new-territories,
-ccc-fung-leung-kit-memorial-sec-sch,Ccc Fung Leung Kit Memorial Sec Sch,中華基督教會馮梁結紀念中學,中华基督教会冯梁结纪念中学,Tai Po,大埔區,大埔区,tai-po,new-territories,
-china-holiness-church-living-spirit-coll,China Holiness Church Living Spirit Coll,中華聖潔會靈風中學,中华圣洁会灵风中学,Tai Po,大埔區,大埔区,tai-po,new-territories,
-confucian-tai-shing-ho-kwok-pui-chun-col,Confucian Tai Shing Ho Kwok Pui Chun Col,孔教學院大成何郭佩珍中學,孔教学院大成何郭佩珍中学,Tai Po,大埔區,大埔区,tai-po,new-territories,
-hk-and-kln-kfwa-sun-fong-chung-college,HK & Kln Kfwa Sun Fong Chung College,港九街坊婦女會孫方中書院,港九街坊妇女会孙方中书院,Tai Po,大埔區,大埔区,tai-po,new-territories,
-hk-teacher-association-evening-sec-sch,HK Teacher Association Evening Sec Sch,香港教師會夜中學,香港教师会夜中学,Tai Po,大埔區,大埔区,tai-po,new-territories,
-hk-teachers-assn-lee-heng-kwei-sec-sch,HK Teachers' Assn Lee Heng Kwei Sec Sch,香港教師會李興貴中學,香港教师会李兴贵中学,Tai Po,大埔區,大埔区,tai-po,new-territories,
-hkrss-tai-po-secondary-school,Hkrss Tai Po Secondary School,香港紅卍字會大埔卍慈中學,香港红卍字会大埔卍慈中学,Tai Po,大埔區,大埔区,tai-po,new-territories,
-hkta-the-yuen-yuen-int-no-2-sec-sch,Hkta The Yuen Yuen Int No.2 Sec Sch,香港道教聯合會圓玄學院第二中學,香港道教联合会圆玄学院第二中学,Tai Po,大埔區,大埔区,tai-po,new-territories,
-kau-yan-college,Kau Yan College,救恩書院,救恩书院,Tai Po,大埔區,大埔区,tai-po,new-territories,
-law-ting-pong-secondary-school,Law Ting Pong Secondary School,羅定邦中學,罗定邦中学,Tai Po,大埔區,大埔区,tai-po,new-territories,
-ling-liang-church-m-h-lau-secondary-sch,Ling Liang Church M H Lau Secondary Sch,靈糧堂劉梅軒中學,灵粮堂刘梅轩中学,Tai Po,大埔區,大埔区,tai-po,new-territories,
-malvern-college-hong-kong,Malvern College Hong Kong,香港墨爾文國際學校,香港墨尔文国际学校,Tai Po,大埔區,大埔区,tai-po,new-territories,
-nthyk-tai-po-district-secondary-school,Nthyk Tai Po District Secondary School,新界鄉議局大埔區中學,新界乡议局大埔区中学,Tai Po,大埔區,大埔区,tai-po,new-territories,
-salem-immanuel-lutheran-college,Salem-Immanuel Lutheran College,南亞路德會沐恩中學,南亚路德会沐恩中学,Tai Po,大埔區,大埔区,tai-po,new-territories,
-skh-bishop-mok-sau-tseng-sec-sch,Skh Bishop Mok Sau Tseng Sec Sch,聖公會莫壽增會督中學,圣公会莫寿增会督中学,Tai Po,大埔區,大埔区,tai-po,new-territories,
-spanish-school-of-hong-kong,Spanish School Of Hong Kong,香港西班牙學校,香港西班牙学校,Tai Po,大埔區,大埔区,tai-po,new-territories,
-tai-kwong-hilary-college,Tai Kwong Hilary College,大光德萃書院,大光德萃书院,Tai Po,大埔區,大埔区,tai-po,new-territories,
-tai-po-sam-yuk-secondary-school,Tai Po Sam Yuk Secondary School,大埔三育中學,大埔三育中学,Tai Po,大埔區,大埔区,tai-po,new-territories,
-valtorta-college,Valtorta College,恩主教書院,恩主教书院,Tai Po,大埔區,大埔区,tai-po,new-territories,
-wong-shiu-chi-secondary-school,Wong Shiu Chi Secondary School,王肇枝中學,王肇枝中学,Tai Po,大埔區,大埔区,tai-po,new-territories,
-baptist-lui-ming-choi-secondary-school,Baptist Lui Ming Choi Secondary School,浸信會呂明才中學,浸信会吕明才中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-buddhist-kok-kwong-secondary-school,Buddhist Kok Kwong Secondary School,佛教覺光法師中學,佛教觉光法师中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-buddhist-wong-wan-tin-college,Buddhist Wong Wan Tin College,佛教黃允畋中學,佛教黄允畋中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-caritas-ma-on-shan-secondary-school,Caritas Ma On Shan Secondary School,明愛馬鞍山中學,明爱马鞍山中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-chinese-ymca-college,Chinese Ymca College,青年會書院,青年会书院,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-chiu-chow-association-secondary-school,Chiu Chow Association Secondary School,潮州會館中學,潮州会馆中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-christ-college,Christ College,基督書院,基督书院,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-christian-alliance-cheng-wing-gee-coll,Christian Alliance Cheng Wing Gee Coll,香港九龍塘基督教中華宣道會鄭榮之中學,香港九龙塘基督教中华宣道会郑荣之中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-cuhkfaa-chan-chun-ha-secondary-school,Cuhkfaa Chan Chun Ha Secondary School,香港中文大學校友會聯會陳震夏中學,香港中文大学校友会联会陈震夏中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-gcc-and-itkd-lau-pak-lok-sec-sch,Gcc&Itkd Lau Pak Lok Sec Sch,東莞工商總會劉百樂中學,东莞工商总会刘百乐中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-helen-liang-memorial-sec-sch-shatin,Helen Liang Memorial Sec Sch (Shatin),梁文燕紀念中學（沙田）,梁文燕纪念中学（沙田）,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-hkbuas-wong-kam-fai-sec-and-pri-sch,Hkbuas Wong Kam Fai Sec & Pri Sch,香港浸會大學附屬學校王錦輝中小學,香港浸会大学附属学校王锦辉中小学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-hkcwc-fung-yiu-king-mem-sec-sch,Hkcwc Fung Yiu King Mem Sec Sch,香港中國婦女會馮堯敬紀念中學,香港中国妇女会冯尧敬纪念中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-immaculate-heart-of-mary-college,Immaculate Heart Of Mary College,聖母無玷聖心書院,圣母无玷圣心书院,Sha Tin,沙田區,沙田区,sha-tin,new-territories,IHMC
-international-christian-school,International Christian School,基督教國際學校,基督教国际学校,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-jockey-club-ti-i-college,Jockey Club Ti-I College,賽馬會體藝中學,赛马会体艺中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-kiangsu-chekiang-college-shatin,Kiangsu-Chekiang College (Shatin),沙田蘇浙公學,沙田苏浙公学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-kwok-tak-seng-catholic-secondary-school,Kwok Tak Seng Catholic Secondary School,天主教郭得勝中學,天主教郭得胜中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-lam-tai-fai-college,Lam Tai Fai College,林大輝中學,林大辉中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-li-po-chun-united-world-college-of-hk,Li Po Chun United World College Of Hk,李寶椿聯合世界書院,李宝椿联合世界书院,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-lock-tao-secondary-school,Lock Tao Secondary School,樂道中學,乐道中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-lok-sin-tong-young-ko-hsiao-lin-sec-sch,Lok Sin Tong Young Ko Hsiao Lin Sec Sch,樂善堂楊葛小琳中學,乐善堂杨葛小琳中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-ma-on-shan-st-josephs-secondary-school,Ma On Shan St Joseph's Secondary School,馬鞍山聖若瑟中學,马鞍山圣若瑟中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-ma-on-shan-tsung-tsin-secondary-school,Ma On Shan Tsung Tsin Secondary School,馬鞍山崇真中學,马鞍山崇真中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-ng-yuk-secondary-school,Ng Yuk Secondary School,五育中學,五育中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-pentecostal-lam-hon-kwong-school,Pentecostal Lam Hon Kwong School,五旬節林漢光中學,五旬节林汉光中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-plk-c-w-chu-college,Plk C W Chu College,保良局朱敬文中學,保良局朱敬文中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-plk-wu-chung-college,Plk Wu Chung College,保良局胡忠中學,保良局胡忠中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-plk-and-sprouts-foundation-sec-ed-serv-ctr,Plk&Sprouts Foundation Sec Ed Serv Ctr,保良局思培基金中學教育服務中心,保良局思培基金中学教育服务中心,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-pok-oi-hospital-chan-kai-memorial-coll,Pok Oi Hospital Chan Kai Memorial Coll,博愛醫院陳楷紀念中學,博爱医院陈楷纪念中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-pui-kiu-college,Pui Kiu College,培僑書院,培侨书院,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-renaissance-college,Renaissance College,啓新書院,启新书院,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-sha-tin-government-secondary-school,Sha Tin Government Secondary School,沙田官立中學,沙田官立中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-sha-tin-methodist-college,Sha Tin Methodist College,沙田循道衞理中學,沙田循道衞理中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-shatin-lutheran-evening-school,Shatin Lutheran Evening School,路德會沙田夜校,路德会沙田夜校,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-shatin-pui-ying-college,Shatin Pui Ying College,沙田培英中學,沙田培英中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-shatin-tsung-tsin-secondary-school,Shatin Tsung Tsin Secondary School,沙田崇真中學,沙田崇真中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-skh-lam-kau-mow-secondary-school,Skh Lam Kau Mow Secondary School,聖公會林裘謀中學,圣公会林裘谋中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-skh-tsang-shiu-tim-secondary-school,Skh Tsang Shiu Tim Secondary School,聖公會曾肇添中學,圣公会曾肇添中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-st-rose-of-limas-college,St Rose Of Lima's College,聖羅撒書院,圣罗撒书院,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-stewards-pooi-kei-college,Stewards Pooi Kei College,香港神託會培基書院,香港神托会培基书院,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-tak-sun-secondary-school,Tak Sun Secondary School,德信中學,德信中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-toi-shan-association-college,Toi Shan Association College,台山商會中學,台山商会中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-tsang-pik-shan-sung-lan-secondary-scho,Tsang Pik Shan (Sung Lan) Secondary Scho,曾璧山（崇蘭）中學,曾璧山（崇兰）中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-twgh-mrs-fung-wong-fung-ting-college,Twgh Mrs Fung Wong Fung Ting College,東華三院馮黃鳳亭中學,东华三院冯黄凤亭中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-twgh-wong-fung-ling-college,Twgh Wong Fung Ling College,東華三院黃鳳翎中學,东华三院黄凤翎中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-twgh-yow-kam-yuen-college,Twgh Yow Kam Yuen College,東華三院邱金元中學,东华三院邱金元中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-ych-tung-chi-ying-mem-sec-school,Ych Tung Chi Ying Mem Sec School,仁濟醫院董之英紀念中學,仁济医院董之英纪念中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,
-c-and-ma-sun-kei-secondary-school,C&Ma Sun Kei Secondary School,基督教宣道會宣基中學,基督教宣道会宣基中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-carmel-divine-grace-foundation-sec-sch,Carmel Divine Grace Foundation Sec Sch,迦密主恩中學,迦密主恩中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-catholic-ming-yuen-secondary-school,Catholic Ming Yuen Secondary School,天主教鳴遠中學,天主教鸣远中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-cheng-chek-chee-sec-sch-of-sk-and-hh-dist-nt,Cheng Chek Chee Sec Sch Of Sk&Hh Dist Nt,新界西貢坑口區鄭植之中學,新界西贡坑口区郑植之中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-creative-secondary-school,Creative Secondary School,啓思中學,启思中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-evangel-college,Evangel College,播道書院,播道书院,Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-forest-house-waldorf-school,Forest House Waldorf School,樹宏學校,树宏学校,Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-g-t-ellen-yeung-college,G. T. (Ellen Yeung) College,優才（楊殷有娣）書院,优才（杨殷有娣）书院,Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-heung-to-sec-school-tseung-kwan-o,Heung To Sec School (Tseung Kwan O),將軍澳香島中學,将军澳香岛中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-hhckla-buddhist-ching-kok-sec-sch,Hhckla Buddhist Ching Kok Sec Sch,香海正覺蓮社佛教正覺中學,香海正觉莲社佛教正觉中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-hk-and-macau-lu-ch-queen-maud-sec-sch,HK And Macau Lu Ch Queen Maud Sec Sch,港澳信義會慕德中學,港澳信义会慕德中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-hkccc-union-logos-academy,Hkccc Union Logos Academy,香港華人基督教聯會真道書院,香港华人基督教联会真道书院,Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-hkta-the-yuen-yuen-int-no-3-sec-sch,Hkta The Yuen Yuen Int No 3 Sec Sch,香港道教聯合會圓玄學院第三中學,香港道教联合会圆玄学院第三中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-hong-kong-academy,Hong Kong Academy,香港學堂國際學校,香港学堂国际学校,Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-hong-kong-adventist-academy,Hong Kong Adventist Academy,香港復臨學校,香港复临学校,Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-king-ling-college,King Ling College,景嶺書院,景岭书院,Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-lycee-francais-intl-french-intl-sch-2,Lyc'Ee Francais Intl (French Intl Sch),LYC'EE FRANCAIS INTL (FRENCH INTL SCH),LYC'EE FRANCAIS INTL (FRENCH INTL SCH),Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-man-kwan-qualied-college,Man Kwan Qualied College,萬鈞匯知中學,万钧汇知中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-mkmcf-ma-chan-duen-hey-mem-college,Mkmcf Ma Chan Duen Hey Mem College,馬錦明慈善基金馬陳端喜紀念中學,马锦明慈善基金马陈端喜纪念中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-mkmcf-ma-chan-duen-hey-mem-ev-college,Mkmcf Ma Chan Duen Hey Mem Ev College,馬錦明慈善基金馬陳端喜紀念夜校,马锦明慈善基金马陈端喜纪念夜校,Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-plk-ho-yuk-ching-1984-college,Plk Ho Yuk Ching (1984) College,保良局甲子何玉清中學,保良局甲子何玉清中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-po-kok-secondary-school,Po Kok Secondary School,寶覺中學,宝觉中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-po-leung-kuk-laws-foundation-college,Po Leung Kuk Laws Foundation College,保良局羅氏基金中學,保良局罗氏基金中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-poh-80th-anniversary-tang-ying-hei-coll,Poh 80Th Anniversary Tang Ying Hei Coll,博愛醫院八十週年鄧英喜中學,博爱医院八十周年邓英喜中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-rudolf-steiner-edu-fdn-hk-maria-college-6,Rudolf Steiner Edu Fdn HK Maria College,香港華德福教育基金會瑪利亞書院,香港华德福教育基金会玛利亚书院,Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-sai-kung-sung-tsun-cath-sch-sec-sect,Sai Kung Sung Tsun Cath Sch (Sec Sect),西貢崇真天主教學校（中學部）,西贡崇真天主教学校（中学部）,Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-stfa-cheng-yu-tung-secondary-school,Stfa Cheng Yu Tung Secondary School,順德聯誼總會鄭裕彤中學,顺德联谊总会郑裕彤中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-tseung-kwan-o-government-sec-school,Tseung Kwan O Government Sec School,將軍澳官立中學,将军澳官立中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-twgh-lui-yun-choy-memorial-college,Twgh Lui Yun Choy Memorial College,東華三院呂潤財紀念中學,东华三院吕润财纪念中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-wellington-ed-org-chang-pui-chung-mem-sc,Wellington Ed Org Chang Pui Chung Mem Sc,威靈頓教育機構張沛松紀念中學,威灵顿教育机构张沛松纪念中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-ych-lan-chi-pat-memorial-secondary-sch,Ych Lan Chi Pat Memorial Secondary Sch,仁濟醫院靚次伯紀念中學,仁济医院靓次伯纪念中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-ych-wong-wha-san-secondary-school,Ych Wong Wha San Secondary School,仁濟醫院王華湘中學,仁济医院王华湘中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,
-buddhist-fat-ho-memorial-college,Buddhist Fat Ho Memorial College,佛教筏可紀念中學,佛教筏可纪念中学,Islands,離島區,离岛区,islands,new-territories,
-caritas-chan-chun-ha-field-studies-ctr,Caritas Chan Chun Ha Field Studies Ctr,明愛陳震夏郊野學園,明爱陈震夏郊野学园,Islands,離島區,离岛区,islands,new-territories,
-caritas-wu-cheng-chung-college,Caritas Wu Cheng-Chung College,明愛胡振中書院,明爱胡振中书院,Islands,離島區,离岛区,islands,new-territories,
-cheung-chau-government-secondary-school,Cheung Chau Government Secondary School,長洲官立中學,长洲官立中学,Islands,離島區,离岛区,islands,new-territories,
-discovery-bay-international-school,Discovery Bay International School,DISCOVERY BAY INTERNATIONAL SCHOOL,DISCOVERY BAY INTERNATIONAL SCHOOL,Islands,離島區,离岛区,islands,new-territories,
-discovery-college,Discovery College,智新書院,智新书院,Islands,離島區,离岛区,islands,new-territories,
-hkfew-wong-cho-bau-secondary-school,Hkfew Wong Cho Bau Secondary School,香港教育工作者聯會黃楚標中學,香港教育工作者联会黄楚标中学,Islands,離島區,离岛区,islands,new-territories,
-ho-yu-coll-and-pri-spon-by-sik-sik-yuen,Ho Yu Coll & Pri (Spon By Sik Sik Yuen),嗇色園主辦可譽中學暨可譽小學,啬色园主办可誉中学暨可誉小学,Islands,離島區,离岛区,islands,new-territories,
-ling-liang-church-e-wun-sec-sch,Ling Liang Church E Wun Sec Sch,靈糧堂怡文中學,灵粮堂怡文中学,Islands,離島區,离岛区,islands,new-territories,
-plk-mrs-ma-kam-ming-cheung-fook-sien-col,Plk Mrs Ma Kam Ming Cheung Fook Sien Col,保良局馬錦明夫人章馥仙中學,保良局马锦明夫人章馥仙中学,Islands,離島區,离岛区,islands,new-territories,
-tung-chung-catholic-school,Tung Chung Catholic School,東涌天主教學校,东涌天主教学校,Islands,離島區,离岛区,islands,new-territories,
-ymca-of-hong-kong-christian-college,Ymca Of Hong Kong Christian College,港青基信書院,港青基信书院,Islands,離島區,离岛区,islands,new-territories,YHKCC
+id,name_en,name_zh_hant,name_zh_hans,district_en,district_zh_hant,district_zh_hans,district_slug,region,abbreviations,financeType,gender,religion,tel,website
+german-swiss-international-school,German Swiss International School,德瑞國際學校,德瑞国际学校,Central and Western,中西區,中西区,central-and-western,hk-island,,private,coed,Not Applicable,2849 6216,http://www.gsis.edu.hk
+island-waldorf-school,Island Waldorf School,香島華德福學校,香岛华德福学校,Central and Western,中西區,中西区,central-and-western,hk-island,,private,coed,Not Applicable,5114 1451,
+kings-college,King's College,英皇書院,英皇书院,Central and Western,中西區,中西区,central-and-western,hk-island,KC|英皇,gov,boys,Not Applicable,25470310,https://www.kings.edu.hk
+lok-sin-tong-leung-kau-kui-college,Lok Sin Tong Leung Kau Kui College,樂善堂梁銶琚書院,乐善堂梁𨱇琚书院,Central and Western,中西區,中西区,central-and-western,hk-island,,aided,coed,Not Applicable,28587002,http://www.lstlkkc.edu.hk
+raimondi-college,Raimondi College,高主教書院,高主教书院,Central and Western,中西區,中西区,central-and-western,hk-island,RC|高主教,aided,coed,Catholicism,25222159,http://www.raimondi.edu.hk
+st-clares-girls-school,St. Clare's Girls' School,聖嘉勒女書院,圣嘉勒女书院,Central and Western,中西區,中西区,central-and-western,hk-island,,aided,girls,Catholicism,28171764,http://www.stclare.edu.hk
+st-josephs-college,St. Joseph's College,聖若瑟書院,圣若瑟书院,Central and Western,中西區,中西区,central-and-western,hk-island,SJC|聖若瑟,aided,boys,Catholicism,36524888,http://www.sjc.edu.hk
+st-louis-school,St. Louis School,聖類斯中學,圣类斯中学,Central and Western,中西區,中西区,central-and-western,hk-island,SLS|聖類斯,aided,boys,Catholicism,25460117,https://www.stlouis.edu.hk
+st-pauls-co-educational-college,St. Paul's Co-educational College,聖保羅男女中學,圣保罗男女中学,Central and Western,中西區,中西区,central-and-western,hk-island,SPCC|聖保羅男女,dss,coed,Protestantism / Christianity,25231187,http://www.spcc.edu.hk
+st-pauls-college,St. Paul's College,聖保羅書院,圣保罗书院,Central and Western,中西區,中西区,central-and-western,hk-island,SPC|聖保羅書院,dss,boys,Protestantism / Christianity,25462241,http://www.spc.edu.hk
+st-stephens-church-college,St. Stephen's Church College,聖士提反堂中學,圣士提反堂中学,Central and Western,中西區,中西区,central-and-western,hk-island,,aided,coed,Protestantism / Christianity,25466111,http://www.sscc.edu.hk
+st-stephens-girls-college,St. Stephen's Girls' College,聖士提反女子中學,圣士提反女子中学,Central and Western,中西區,中西区,central-and-western,hk-island,SSGC|聖士提反女中,aided,girls,Protestantism / Christianity,25492521,http://www.ssgc.edu.hk
+ying-wa-girls-school,Ying Wa Girls' School,英華女學校,英华女学校,Central and Western,中西區,中西区,central-and-western,hk-island,YWG|YWGS|英華女校,aided,girls,Protestantism / Christianity,25463151,http://www.ywgs.edu.hk
+academy-of-innovation-confucius-hall,Academy of Innovation (Confucius Hall),孔聖堂禮仁書院,孔圣堂礼仁书院,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,AICH,dss,coed,Not Applicable,25763415,https://www.aich.edu.hk
+buddhist-wong-fung-ling-college,Buddhist Wong Fung Ling College,佛教黃鳳翎中學,佛教黄凤翎中学,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,,aided,coed,Buddhism,25779485,http://www.bwflc.edu.hk
+ccc-kung-lee-college,CCC Kung Lee College,中華基督教會公理書院,中华基督教会公理书院,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,,dss,coed,Protestantism / Christianity,25775778,https://www.cccklc.edu.hk
+concordia-lutheran-school-north-point,Concordia Lutheran School - North Point,北角協同中學,北角协同中学,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,,aided,coed,Protestantism / Christianity,25700331,http://www.clsnp.edu.hk
+dalton-school-hong-kong,Dalton School Hong Kong,香港道爾頓學校,香港道尔顿学校,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,,private,coed,Not Applicable,3612 4660,https://dshk.edu.hk
+hong-kong-tang-king-po-college,Hong Kong Tang King Po College,香港鄧鏡波書院,香港邓镜波书院,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,,aided,boys,Catholicism,25272427,http://www.hktkpc.edu.hk/
+hongkong-japanese-school,Hongkong Japanese School,香港日本人學校,香港日本人学校,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,,private,coed,Not Applicable,,
+hotung-secondary-school,Hotung Secondary School,何東中學,何东中学,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,,gov,girls,Not Applicable,25775433,https://hotungss.edu.hk/
+lycee-francais-intl-french-intl-sch,Lyc'Ee Francais Intl (French Intl Sch),LYC'EE FRANCAIS INTL (FRENCH INTL SCH),LYC'EE FRANCAIS INTL (FRENCH INTL SCH),Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,,private,coed,Not Applicable,2577 6217,http://www.fis.edu.hk
+marymount-secondary-school,Marymount Secondary School,瑪利曼中學,玛利曼中学,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,,aided,girls,Catholicism,25728221,http://www.mss.edu.hk
+queens-college,Queen's College,皇仁書院,皇仁书院,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,QC|皇仁,gov,boys,Not Applicable,25761992,https://www.qc.edu.hk
+rudolf-steiner-edu-fdn-hk-maria-college,Rudolf Steiner Edu Fdn HK Maria College,香港華德福教育基金會瑪利亞書院,香港华德福教育基金会玛利亚书院,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,,private,coed,Not Applicable,2361 5147,https://rsefhkmaria.edu.hk
+skh-tang-shiu-kin-secondary-school,S.K.H. Tang Shiu Kin Secondary School,聖公會鄧肇堅中學,圣公会邓肇坚中学,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,,aided,coed,Protestantism / Christianity,25742326,http://www.tsk.edu.hk
+st-francis-canossian-college,St. Francis' Canossian College,嘉諾撒聖方濟各書院,嘉诺撒圣方济各书院,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,SFCC|嘉諾撒聖方濟各,aided,girls,Catholicism,25872700,http://www.sfcc.edu.hk
+st-pauls-convent-school,St. Paul's Convent School,聖保祿學校,圣保禄学校,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,SPCS|聖保祿學校,dss,girls,Others,25761692,http://www.spcs.edu.hk
+st-pauls-secondary-school,St. Paul's Secondary School,聖保祿中學,圣保禄中学,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,,aided,girls,Catholicism,25773836,http://www.spss.edu.hk
+tang-shiu-kin-victoria-govt-sec-sch,Tang Shiu Kin Victoria Government Secondary School,鄧肇堅維多利亞官立中學,邓肇坚维多利亚官立中学,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,,gov,coed,Not Applicable,25736962,https://www.tskvgss.edu.hk
+the-true-light-school-of-hong-kong,The True Light School of Hong Kong,香港真光中學,香港真光中学,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,TLSHK|TLMSHK|香港真光,aided,girls,Protestantism / Christianity,25760703,http://www.tlmshk.edu.hk
+twgh-lee-ching-dea-memorial-college,TWGHs Lee Ching Dea Memorial College,東華三院李潤田紀念中學,东华三院李润田纪念中学,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,,aided,coed,Not Applicable,25715422,http://www.lcdmc.edu.hk
+wah-yan-college-hong-kong,Wah Yan College Hong Kong,香港華仁書院,香港华仁书院,Wan Chai,灣仔區,湾仔区,wan-chai,hk-island,WYHK|WYCHK|WYC|港華,aided,boys,Catholicism,25722251,http://www.wahyan.edu.hk
+belilios-public-school,Belilios Public School,庇理羅士女子中學,庇理罗士女子中学,Eastern,東區,东区,eastern,hk-island,BPS|庇理羅士,gov,girls,Not Applicable,25718018,https://www.bps.hk
+canossa-college,Canossa College,嘉諾撒書院,嘉诺撒书院,Eastern,東區,东区,eastern,hk-island,,aided,girls,Catholicism,25630272,http://www.canossa.edu.hk
+caritas-chai-wan-marden-fdn-sec-sch,Caritas Chai Wan Marden Foundation Secondary School,明愛柴灣馬登基金中學,明爱柴湾马登基金中学,Eastern,東區,东区,eastern,hk-island,,aided,coed,Catholicism,25584133,http://ccm.edu.hk
+carmel-school,Carmel School,迦密學校,迦密学校,Eastern,東區,东区,eastern,hk-island,,private,coed,Others,3665 5388,https://www.carmel.edu.hk
+ccc-kwei-wah-shan-college,CCC Kwei Wah Shan College,中華基督教會桂華山中學,中华基督教会桂华山中学,Eastern,東區,东区,eastern,hk-island,,aided,coed,Protestantism / Christianity,25711285,http://www.ccckws.edu.hk
+cheung-chuk-shan-college,Cheung Chuk Shan College,張祝珊英文中學,张祝珊英文中学,Eastern,東區,东区,eastern,hk-island,CCSC|張祝珊,aided,coed,Not Applicable,25706665,http://www.ccsc.edu.hk
+chinese-international-school,Chinese International School,漢基國際學校,汉基国际学校,Eastern,東區,东区,eastern,hk-island,,private,coed,Not Applicable,2510 7288,http://www.cis.edu.hk
+chong-gene-hang-college,Chong Gene Hang College,張振興伉儷書院,张振兴伉俪书院,Eastern,東區,东区,eastern,hk-island,,aided,coed,Catholicism,25566081,http://www.cghc.edu.hk
+clementi-secondary-school,Clementi Secondary School,金文泰中學,金文泰中学,Eastern,東區,东区,eastern,hk-island,CSS|金文泰,gov,coed,Not Applicable,25706411,http://www.clementi.edu.hk
+cnec-lau-wing-sang-secondary-sch,CNEC Lau Wing Sang Secondary School,中華傳道會劉永生中學,中华传道会刘永生中学,Eastern,東區,东区,eastern,hk-island,,aided,coed,Protestantism / Christianity,27156333,http://www.lws.edu.hk
+cognitio-college-hong-kong,Cognitio College (HK),文理書院（香港）,文理书院（香港）,Eastern,東區,东区,eastern,hk-island,,aided,coed,Not Applicable,25567413,http://www.cognitiohk.edu.hk/
+dsc-international-school,Dsc International School,德思齊加拿大國際學校,德思齐加拿大国际学校,Eastern,東區,东区,eastern,hk-island,,private,coed,Not Applicable,3658 0388,https://www.dsc.edu.hk
+fortress-hill-methodist-secondary-school,Fortress Hill Methodist Secondary School,炮台山循道衛理中學,炮台山循道卫理中学,Eastern,東區,东区,eastern,hk-island,,aided,coed,Protestantism / Christianity,25107688,https://www.fhms.edu.hk
+fukien-secondary-school-siu-sai-wan,Fukien Secondary School (Siu Sai Wan),福建中學（小西灣）,福建中学（小西湾）,Eastern,東區,东区,eastern,hk-island,,aided,coed,Not Applicable,25669223,http://www.fss.edu.hk
+grace-christian-academy,Grace Christian Academy,培生學校,培生学校,Eastern,東區,东区,eastern,hk-island,,private,coed,Christianity,2561 3900,http://www.gca.edu.hk
+henrietta-secondary-school,Henrietta Secondary School,顯理中學,显理中学,Eastern,東區,东区,eastern,hk-island,,aided,coed,Protestantism / Christianity,25701466,http://www.henrietta.edu.hk
+hon-wah-college,Hon Wah College,漢華中學,汉华中学,Eastern,東區,东区,eastern,hk-island,,dss,coed,Not Applicable,28171746,http://www.honwah.edu.hk
+hong-kong-chinese-womens-club-college,Hong Kong Chinese Women's Club College,香港中國婦女會中學,香港中国妇女会中学,Eastern,東區,东区,eastern,hk-island,,aided,coed,Not Applicable,25684817,http://www.hkcwcc.edu.hk
+invictus-secondary-school,Invictus Secondary School,茵維特學校（香港）,茵维特学校（香港）,Eastern,東區,东区,eastern,hk-island,,private,coed,Not Applicable,3852 7200,https://www.invictus.edu.hk
+islamic-kasim-tuet-memorial-college,Islamic Kasim Tuet Memorial College,伊斯蘭脫維善紀念中學,伊斯兰脱维善纪念中学,Eastern,東區,东区,eastern,hk-island,,aided,coed,Islam,25709066,http://www.iktmc.edu.hk
+kiangsu-chekiang-college,Kiangsu-Chekiang College,蘇浙公學,苏浙公学,Eastern,東區,东区,eastern,hk-island,,dss,coed,Not Applicable,25702261,http://www.kcc.edu.hk
+korean-international-school,Korean International School,KOREAN INTERNATIONAL SCHOOL,KOREAN INTERNATIONAL SCHOOL,Eastern,東區,东区,eastern,hk-island,,private,coed,Not Applicable,2569 5500,http://www.kis.edu.hk
+lingnan-hang-yee-memorial-secondary-sch,Lingnan Hang Yee Memorial Secondary School,嶺南衡怡紀念中學,岭南衡怡纪念中学,Eastern,東區,东区,eastern,hk-island,,aided,coed,Protestantism / Christianity,25764852,http://www.lhymss.edu.hk
+lingnan-secondary-school,Lingnan Secondary School,嶺南中學,岭南中学,Eastern,東區,东区,eastern,hk-island,,aided,coed,Protestantism / Christianity,28916966,http://www.lingnan.edu.hk
+man-kiu-college,Man Kiu College,閩僑中學,闽侨中学,Eastern,東區,东区,eastern,hk-island,,aided,coed,Not Applicable,25784523,http://www.mkc.edu.hk
+munsang-college-hong-kong-island,Munsang College (Hong Kong Island),港島民生書院,港岛民生书院,Eastern,東區,东区,eastern,hk-island,MSCHKI|港島民生,aided,coed,Protestantism / Christianity,25671666,http://www.imsc.edu.hk
+precious-blood-secondary-school,Precious Blood Secondary School,寶血女子中學,宝血女子中学,Eastern,東區,东区,eastern,hk-island,,aided,girls,Catholicism,25704172,http://www.pbss.edu.hk
+pui-kiu-middle-school,Pui Kiu Middle School,培僑中學,培侨中学,Eastern,東區,东区,eastern,hk-island,,dss,coed,Not Applicable,25662317,http://www.pkms.edu.hk
+salesian-english-school,Salesian English School,慈幼英文學校,慈幼英文学校,Eastern,東區,东区,eastern,hk-island,,aided,boys,Catholicism,28843581,http://www.ssshk.edu.hk
+shau-kei-wan-east-government-sec-sch,Shau Kei Wan East Government Secondary School,筲箕灣東官立中學,筲箕湾东官立中学,Eastern,東區,东区,eastern,hk-island,,gov,coed,Not Applicable,25602677,https://www.skwegss.edu.hk
+shau-kei-wan-government-secondary-school,Shau Kei Wan Government Secondary School,筲箕灣官立中學,筲箕湾官立中学,Eastern,東區,东区,eastern,hk-island,,gov,coed,Not Applicable,25603544,http://www.sgss.edu.hk/
+skh-li-fook-hing-secondary-school,SKH Li Fook Hing Secondary School,聖公會李福慶中學,圣公会李福庆中学,Eastern,東區,东区,eastern,hk-island,,aided,coed,Protestantism / Christianity,25605678,http://www.lfh.edu.hk
+st-joan-of-arc-secondary-school,St. Joan of Arc Secondary School,聖貞德中學,圣贞德中学,Eastern,東區,东区,eastern,hk-island,,aided,coed,Catholicism,25785984,http://www.sja.edu.hk
+st-marks-school,St. Mark's School,聖馬可中學,圣马可中学,Eastern,東區,东区,eastern,hk-island,SMS|聖馬可,aided,coed,Protestantism / Christianity,25601262,http://www.stmarks.edu.hk
+the-chinese-foundation-secondary-school,The Chinese Foundation Secondary School,中華基金中學,中华基金中学,Eastern,東區,东区,eastern,hk-island,,dss,coed,Not Applicable,29047322,http://www.cfss.edu.hk
+the-methodist-church-hk-wesley-college,The Methodist Church HK Wesley College,衞理中學,衞理中学,Eastern,東區,东区,eastern,hk-island,,aided,coed,Protestantism / Christianity,28967705,http://www.mcw.edu.hk
+aberdeen-baptist-lui-ming-choi-college,Aberdeen Baptist Lui Ming Choi College,香港仔浸信會呂明才書院,香港仔浸信会吕明才书院,Southern,南區,南区,southern,hk-island,,aided,coed,Protestantism / Christianity,25526875,http://www.ablmcc.edu.hk
+aberdeen-technical-school,Aberdeen Technical School,香港仔工業學校,香港仔工业学校,Southern,南區,南区,southern,hk-island,,aided,boys,Catholicism,25524141,http://www.ats.edu.hk
+canadian-international-school,Canadian International School,加拿大國際學校,加拿大国际学校,Southern,南區,南区,southern,hk-island,,private,coed,Not Applicable,2525 7088,http://www.cdnis.edu.hk
+caritas-chong-yuet-ming-sec-sch,Caritas Chong Yuet Ming Secondary School,明愛莊月明中學,明爱庄月明中学,Southern,南區,南区,southern,hk-island,,aided,coed,Catholicism,25510200,http://www.ccym.edu.hk
+han-academy,Han Academy,漢鼎書院,汉鼎书院,Southern,南區,南区,southern,hk-island,,private,coed,Not Applicable,3998 6300,http://www.hanacademy.edu.hk
+hkuga-college,HKUGA College,港大同學會書院,港大同学会书院,Southern,南區,南区,southern,hk-island,HKUGA|港大同學會,dss,coed,Not Applicable,28708815,http://www.hkugac.edu.hk
+hong-kong-international-school,Hong Kong International School,HONG KONG INTERNATIONAL SCHOOL,HONG KONG INTERNATIONAL SCHOOL,Southern,南區,南区,southern,hk-island,,private,coed,Christianity,3149 7000,http://www.hkis.edu.hk
+hong-kong-sea-school,Hong Kong Sea School,香港航海學校,香港航海学校,Southern,南區,南区,southern,hk-island,,aided,boys,Not Applicable,28131561,http://www.hkss.edu.hk
+hong-kong-true-light-college,Hong Kong True Light College,香港真光書院,香港真光书院,Southern,南區,南区,southern,hk-island,,aided,girls,Protestantism / Christianity,28711214,http://www.hktlc.edu.hk
+international-montessori-sch-an-imef,International Montessori Sch - An Imef,蒙特梭利國際學校,蒙特梭利国际学校,Southern,南區,南区,southern,hk-island,,private,coed,Not Applicable,,
+pui-tak-canossian-college,Pui Tak Canossian College,嘉諾撒培德書院,嘉诺撒培德书院,Southern,南區,南区,southern,hk-island,,aided,girls,Catholicism,25540780,http://www.ptcc.edu.hk
+pui-ying-secondary-school,Pui Ying Secondary School,培英中學,培英中学,Southern,南區,南区,southern,hk-island,,aided,coed,Protestantism / Christianity,25503632,http://www.puiying.edu.hk
+sacred-heart-canossian-college,Sacred Heart Canossian College,嘉諾撒聖心書院,嘉诺撒圣心书院,Southern,南區,南区,southern,hk-island,SHCC|嘉諾撒聖心,aided,girls,Catholicism,25506111,http://www.shcc.edu.hk
+san-wui-commercial-soc-chan-pak-sha-sch,San Wui Commercial Soc. Chan Pak Sha School,新會商會陳白沙紀念中學,新会商会陈白沙纪念中学,Southern,南區,南区,southern,hk-island,,aided,coed,Not Applicable,25535324,http://www.cpss.edu.hk
+singapore-international-sch-hong-kong,Singapore International Sch (Hong Kong),新加坡國際學校,新加坡国际学校,Southern,南區,南区,southern,hk-island,,private,coed,Not Applicable,2919 6966,http://www.singapore.edu.hk
+skh-lui-ming-choi-secondary-school,S.K.H. Lui Ming Choi Secondary School,聖公會呂明才中學,圣公会吕明才中学,Southern,南區,南区,southern,hk-island,,aided,coed,Protestantism / Christianity,25514121,http://www.skhlmc.edu.hk
+st-peters-secondary-school,St. Peter's Secondary School,聖伯多祿中學,圣伯多禄中学,Southern,南區,南区,southern,hk-island,,aided,coed,Catholicism,25520080,http://www.stpeter.edu.hk
+st-stephens-college,St. Stephen's College,聖士提反書院,圣士提反书院,Southern,南區,南区,southern,hk-island,SSC|聖士提反書院,dss,coed,Protestantism / Christianity,28130360,http://www.ssc.edu.hk
+the-harbour-school,The Harbour School,港灣學校,港湾学校,Southern,南區,南区,southern,hk-island,,private,coed,Not Applicable,2816 5222,https://www.ths.edu.hk
+the-independent-sch-foundation-academy,The Independent Sch Foundation Academy,弘立書院,弘立书院,Southern,南區,南区,southern,hk-island,,private,coed,Not Applicable,2202 2000,http://www.isf.edu.hk
+victoria-shanghai-academy,Victoria Shanghai Academy,滬江維多利亞學校,沪江维多利亚学校,Southern,南區,南区,southern,hk-island,,private,coed,Not Applicable,3402 1200,http://www.vsa.edu.hk
+wycombe-abbey-school-hong-kong,Wycombe Abbey School Hong Kong,香港威雅學校,香港威雅学校,Southern,南區,南区,southern,hk-island,,private,coed,Not Applicable,2129 7100,http://www.was.edu.hk
+yu-chun-keung-memorial-college-no-2,Yu Chun Keung Memorial College No. 2,余振強紀念第二中學,余振强纪念第二中学,Southern,南區,南区,southern,hk-island,,aided,coed,Catholicism,25518285,http://www.yck2.edu.hk
+beacon-college-mong-kok,Beacon College (Mong Kok),遵理學校（旺角）,遵理学校（旺角）,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,,private,coed,Not Applicable,2374 4099,https://www.beacon.com.hk/campuses/mk
+california-school,California School,CALIFORNIA SCHOOL,CALIFORNIA SCHOOL,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,,private,coed,Not Applicable,2388 9844,https://www.californiaschool.edu.hk
+ccc-ming-kei-college,CCC Ming Kei College,中華基督教會銘基書院,中华基督教会铭基书院,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,,aided,coed,Protestantism / Christianity,23923963,http://www.cccmkc.edu.hk
+diocesan-girls-school,Diocesan Girls' School,拔萃女書院,拔萃女书院,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,DGS|拔萃女|女拔,dss,girls,Protestantism / Christianity,22779100,http://www.dgs.edu.hk
+elchk-lutheran-secondary-school,ELCHK Lutheran Secondary School,基督教香港信義會信義中學,基督教香港信义会信义中学,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,,aided,coed,Protestantism / Christianity,27802291,http://www.lss.edu.hk
+excel-london-college-tsim-sha-tsui,Excel London College (Tsim Sha Tsui),倫敦卓越書院（尖沙咀）,伦敦卓越书院（尖沙咀）,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,,private,coed,Not Applicable,2365 6093,https://www.excellondoncollege.edu.hk/en/index.html
+hk-and-kln-chiu-chow-pub-assn-sec-school,HK & KLN Chiu Chow Public Assn. Sec. School,港九潮州公會中學,港九潮州公会中学,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,,aided,coed,Not Applicable,23964187,http://www.ccpass.edu.hk
+hkma-david-li-kwok-po-college,HKMA David Li Kwok Po College,香港管理專業協會李國寶中學,香港管理专业协会李国宝中学,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,,dss,coed,Not Applicable,26269100,http://www.hkmadavidli.edu.hk
+hongkong-limai-school,Hongkong Limai School,香港力邁學校,香港力迈学校,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,,private,coed,Christianity,2955 2468,http://limai.com.hk
+kowloon-sam-yuk-secondary-school,Kowloon Sam Yuk Secondary School,九龍三育中學,九龙三育中学,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,,dss,coed,Protestantism / Christianity,23944081,https://www.ksyss.edu.hk
+lai-chack-middle-school,Lai Chack Middle School,麗澤中學,丽泽中学,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,,aided,coed,Protestantism / Christianity,27213086,https://www.laichack.edu.hk
+lkwfsl-lau-wong-fat-secondary-school,Lung Kong WFSL Lau Wong Fat Secondary School,世界龍岡學校劉皇發中學,世界龙冈学校刘皇发中学,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,,aided,coed,Not Applicable,23944186,https://www.lwfss.edu.hk
+methodist-college,Methodist College,循道中學,循道中学,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,,aided,coed,Protestantism / Christianity,23843543,http://www.mckln.edu.hk
+newman-catholic-college,Newman Catholic College,天主教新民書院,天主教新民书院,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,,aided,coed,Catholicism,23857812,http://www.newman.edu.hk
+plk-vicwood-kt-chong-sixth-form-college,Plk Vicwood Kt Chong Sixth Form College,保良局莊啓程預科書院,保良局庄启程预科书院,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,,aided,coed,Not Applicable,2390 5010,http://sfc-plk.edu.hk
+queen-elizabeth-school,Queen Elizabeth School,伊利沙伯中學,伊利沙伯中学,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,QES|伊利沙伯|伊中,gov,coed,Not Applicable,23809621,http://www.qes.edu.hk
+sir-ellis-kadoorie-sec-sch-west-kln,Sir Ellis Kadoorie Secondary School (West Kowloon),官立嘉道理爵士中學（西九龍）,官立嘉道理爵士中学（西九龙）,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,,gov,coed,Not Applicable,25761871,http://seksswk.edu.hk
+skh-all-saints-middle-school,S.K.H. All Saints' Middle School,聖公會諸聖中學,圣公会诸圣中学,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,,caput,coed,Protestantism / Christianity,27800147,http://www.skhasms.edu.hk
+st-francis-xaviers-college,St. Francis Xavier's College,聖芳濟書院,圣芳济书院,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,,aided,boys,Catholicism,23932271,http://www.sfxc.edu.hk
+st-marys-canossian-college,St. Mary's Canossian College,嘉諾撒聖瑪利書院,嘉诺撒圣玛利书院,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,SMCC|嘉諾撒聖瑪利,aided,girls,Catholicism,27242771,http://www.smcc.hk
+stamford-american-sch-hk-west-kowloon,Stamford American Sch HK (West Kowloon),STAMFORD AMERICAN SCH HK (WEST KOWLOON),STAMFORD AMERICAN SCH HK (WEST KOWLOON),Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,,private,coed,Not Applicable,,
+true-light-girls-college,True Light Girls' College,真光女書院,真光女书院,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,,aided,girls,Protestantism / Christianity,23851491,http://www.tlgc.edu.hk
+wah-yan-college-kowloon,"Wah Yan College, Kowloon",華仁書院（九龍）,华仁书院（九龙）,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,WYK|WYCK|WYC|九華,aided,boys,Catholicism,23841038,http://www.wyk.edu.hk
+wahhar-college-hong-kong,Wahhar College Hong Kong,華夏書院,华夏书院,Yau Tsim Mong,油尖旺區,油尖旺区,yau-tsim-mong,kowloon,,private,coed,Not Applicable,2982 1622,https://www.wahhar.edu.hk
+buddhist-tai-hung-college,Buddhist Tai Hung College,佛教大雄中學,佛教大雄中学,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,,aided,coed,Buddhism,23862988,https://www.bthc.edu.hk
+ccc-ming-yin-college,CCC Ming Yin College,中華基督教會銘賢書院,中华基督教会铭贤书院,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,,aided,coed,Protestantism / Christianity,27784512,http://www.cccmyc.edu.hk
+cheung-sha-wan-catholic-secondary-school,Cheung Sha Wan Catholic Secondary School,長沙灣天主教英文中學,长沙湾天主教英文中学,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,,aided,boys,Catholicism,27415034,http://www.cswcss.edu.hk
+china-holiness-college,China Holiness College,中聖書院,中圣书院,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,,dss,coed,Protestantism / Christianity,23864734,http://www.chc.edu.hk
+christian-alliance-international-school,Christian Alliance International School,宣道國際學校,宣道国际学校,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,,private,coed,Christianity,3699 3899,https://www.caisbv.edu.hk
+cma-secondary-school,CMA Secondary School,廠商會中學,厂商会中学,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,,aided,coed,Not Applicable,27796851,http://www.cmass.edu.hk
+concordia-international-school,Concordia International School,協同國際學校,协同国际学校,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,,private,coed,Christianity,2789 9890,http://www.cihs.edu.hk
+concordia-lutheran-school,Concordia Lutheran School,路德會協同中學,路德会协同中学,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,,aided,coed,Protestantism / Christianity,23808837,http://www.cls.edu.hk/tc
+delia-memorial-school-broadway,Delia Memorial School (Broadway),地利亞修女紀念學校（百老匯）,地利亚修女纪念学校﹝百老汇﹞,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,,dss,coed,Not Applicable,27422028,http://www.deliabw.edu.hk
+delia-memorial-school-glee-path,Delia Memorial School (Glee Path),地利亞修女紀念學校（吉利徑）,地利亚修女纪念学校（吉利径）,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,,dss,coed,Not Applicable,27415239,http://www.deliagp.edu.hk/
+heung-to-middle-school,Heung To Middle School,香島中學,香岛中学,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,,dss,coed,Not Applicable,27790182,http://www.heungto.edu.hk
+hksyc-and-ia-wong-tai-shan-mem-coll,HKSYC & IA Wong Tai Shan Memorial College,香港四邑商工總會黃棣珊紀念中學,香港四邑商工总会黄棣珊纪念中学,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,,aided,coed,Not Applicable,27788982,http://www.wtsmc.edu.hk
+holy-trinity-college,Holy Trinity College,寶血會上智英文書院,宝血会上智英文书院,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,HTC|寶血會上智,aided,girls,Catholicism,27793220,http://www.htc.edu.hk
+kowloon-technical-school,Kowloon Technical School,九龍工業學校,九龙工业学校,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,,gov,coed,Not Applicable,23860737,http://www.kts.edu.hk
+lui-cheung-kwong-lutheran-evening-coll,Lui Cheung Kwong Lutheran Evening Coll,路德會呂祥光夜中學,路德会吕祥光夜中学,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,,private,coed,Christianity,2415 7666,https://www.evening-college.edu.hk
+maryknoll-fathers-school,Maryknoll Fathers' School,瑪利諾神父教會學校,玛利诺神父教会学校,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,,aided,coed,Catholicism,27775117,https://www.mfs1.edu.hk
+nam-wah-catholic-secondary-school,Nam Wah Catholic Secondary School,天主教南華中學,天主教南华中学,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,,aided,coed,Catholicism,27411174,http://www.nwcss.edu.hk
+our-lady-of-the-rosary-college,Our Lady of The Rosary College,聖母玫瑰書院,圣母玫瑰书院,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,,aided,girls,Catholicism,23806468,http://www.olr.edu.hk
+plk-tong-nai-kan-junior-sec-college,Po Leung Kuk Tong Nai Kan Junior Secondary College,保良局唐乃勤初中書院,保良局唐乃勤初中书院,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,,aided,coed,Not Applicable,21945707,https://www.plktnkjsc.edu.hk
+po-leung-kuk-choi-kai-yau-school,Po Leung Kuk Choi Kai Yau School,保良局蔡繼有學校,保良局蔡继有学校,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,,private,coed,Not Applicable,2148 2052,http://www.cky.edu.hk
+saint-too-bloom-academy,Saint Too Bloom Academy,聖道百卉書院,圣道百卉书院,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,,private,coed,Christianity,2216 5200,http://secondary.bloom.edu.hk
+skh-st-marys-church-mok-hing-yiu-col,S.K.H. St. Mary's Church Mok Hing Yiu College,聖公會聖馬利亞堂莫慶堯中學,圣公会圣马利亚堂莫庆尧中学,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,,aided,coed,Protestantism / Christianity,25775347,http://smcc.edu.hk
+st-margarets-co-edu-eng-sec-and-pri-sch,St. Margaret's Co-Educational English Secondary and Primary School,聖瑪加利男女英文中小學,圣玛加利男女英文中小学,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,,dss,coed,Catholicism,23966675,http://www.smcesps.edu.hk
+tack-ching-girls-secondary-school,Tack Ching Girls' Secondary School,德貞女子中學,德贞女子中学,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,,aided,girls,Catholicism,27293211,http://www.tackching.edu.hk
+tak-nga-secondary-school,Tak Nga Secondary School,德雅中學,德雅中学,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,,aided,girls,Catholicism,23803788,http://www.taknga.edu.hk
+tsung-tsin-christian-academy,Tsung Tsin Christian Academy,基督教崇真中學,基督教崇真中学,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,,dss,coed,Protestantism / Christianity,27288727,http://www.ttca.edu.hk
+twgh-chang-ming-thien-college,TWGHs Chang Ming Thien College,東華三院張明添中學,东华三院张明添中学,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,,aided,coed,Not Applicable,27792986,http://www.twghcmts.edu.hk
+united-christian-college,United Christian College,滙基書院,汇基书院,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,,caput,coed,Protestantism / Christianity,27778344,http://www.ucc.edu.hk
+wai-kiu-college,Wai Kiu College,惠僑英文中學,惠侨英文中学,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,,dss,coed,Not Applicable,27776289,http://www.wkc.edu.hk
+ying-wa-college,Ying Wa College,英華書院,英华书院,Sham Shui Po,深水埗區,深水埗区,sham-shui-po,kowloon,YWC|英華書院,dss,boys,Protestantism / Christianity,23368838,http://www.yingwa.edu.hk
+american-international-school,American International School,美國國際學校,美国国际学校,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,private,coed,Not Applicable,2336 3812,http://www.ais.edu.hk
+anantara-college,Anantara College,泰來書院,泰来书院,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,private,coed,Not Applicable,3957 9151,
+arts-and-technology-education-centre,Arts & Technology Education Centre,藝術與科技教育中心,艺术与科技教育中心,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,gov,coed,Not Applicable,2336 0902,http://www.atec.edu.hk
+australian-international-sch-hk,Australian International Sch Hk,香港澳洲國際學校,香港澳洲国际学校,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,private,coed,Not Applicable,2304 6078,http://www.aishk.edu.hk
+bishop-hall-jubilee-school,Bishop Hall Jubilee School,何明華會督銀禧中學,何明华会督银禧中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,BHJS|何明華會督銀禧,aided,coed,Protestantism / Christianity,23363034,http://www.bhjs.edu.hk
+carmel-secondary-school,Carmel Secondary School,迦密中學,迦密中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,aided,coed,Protestantism / Christianity,27149385,http://www.carmelss.edu.hk
+ccc-kei-to-sec-sch,CCC Kei To Secondary School,中華基督教會基道中學,中华基督教会基道中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,aided,coed,Protestantism / Christianity,26271028,http://www.ccckeito.edu.hk
+chan-sui-ki-la-salle-college,Chan Sui Ki (La Salle) College,陳瑞祺（喇沙）書院,陈瑞祺（喇沙）书院,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,aided,boys,Catholicism,27118175,http://www.csklsc.edu.hk
+cognitio-college-kowloon,Cognitio College (Kowloon),文理書院（九龍）,文理书院（九龙）,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,aided,coed,Not Applicable,23231741,http://www.cckln.edu.hk
+diocesan-boys-school,Diocesan Boys' School,拔萃男書院,拔萃男书院,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,DBS|拔萃男|男拔,dss,boys,Protestantism / Christianity,27115191,http://www.dbs.edu.hk
+heep-yunn-school,Heep Yunn School,協恩中學,协恩中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,HY|HYS|協恩,dss,girls,Protestantism / Christianity,27110862,http://www.hys.edu.hk
+hkicc-lee-shau-kee-sch-of-creativity,HKICC Lee Shau Kee School of Creativity,香港兆基創意書院 (李兆基基金會贊助、香港當代文化中心主辦),香港兆基创意书院（李兆基基金会赞助、香港当代文化中心主办）,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,dss,coed,Not Applicable,21809595,http://www.creativehk.edu.hk/
+hoi-ping-chamber-of-commerce-sec-sch,Hoi Ping Chamber of Commerce Secondary School,旅港開平商會中學,旅港开平商会中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,HPCCSS|旅港開平,aided,coed,Not Applicable,27123107,http://www.hpccss.edu.hk
+holy-family-canossian-college,Holy Family Canossian College,嘉諾撒聖家書院,嘉诺撒圣家书院,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,aided,girls,Catholicism,23379123,http://www.hfcc.edu.hk
+homantin-government-secondary-school,Homantin Government Secondary School,何文田官立中學,何文田官立中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,gov,coed,Not Applicable,27112680,http://www.hmtgss.edu.hk
+jockey-club-government-sec-sch,Jockey Club Government Secondary School,賽馬會官立中學,赛马会官立中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,gov,coed,Not Applicable,23366761,http://www.jcgss.edu.hk
+kowloon-tong-school-secondary-section,Kowloon Tong School (Secondary Section),九龍塘學校（中學部）,九龙塘学校（中学部）,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,aided,coed,Not Applicable,23370680,http://www.ktsss.edu.hk/
+kowloon-true-light-school,Kowloon True Light School,九龍真光中學,九龙真光中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,KTL|九龍真光,aided,girls,Protestantism / Christianity,36550000,http://www.ktls.edu.hk
+la-salle-college,La Salle College,喇沙書院,喇沙书院,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,LSC|喇沙,aided,boys,Catholicism,23387171,http://www.lasalle.edu.hk
+maryknoll-convent-sch-sec-section,Maryknoll Convent School (Secondary Section),瑪利諾修院學校（中學部）,玛利诺修院学校（中学部）,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,MCS|瑪利諾,aided,girls,Catholicism,23362378,https://www.mcs.edu.hk
+munsang-college,Munsang College,民生書院,民生书院,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,MSC|民生書院,aided,coed,Protestantism / Christianity,36553300,https://www.munsang.edu.hk/secondary/
+new-asia-middle-school,New Asia Middle School,新亞中學,新亚中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,aided,coed,Not Applicable,27112206,http://www.nams.edu.hk
+notre-dame-college,Notre Dame College,獻主會聖母院書院,献主会圣母院书院,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,aided,coed,Catholicism,27115291,http://www.ndc.edu.hk
+oxbridge-british-school,Oxbridge British School,劍津英國學校,剑津英国学校,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,private,coed,Not Applicable,2612 1888,https://www.oxbridgeschool.hk
+pentecostal-school,Pentecostal School,五旬節中學,五旬节中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,aided,coed,Protestantism / Christianity,27132772,http://www.pentecostalschool.edu.hk
+po-leung-kuk-ngan-po-ling-college,Po Leung Kuk Ngan Po Ling College,保良局顏寶鈴書院,保良局颜宝铃书院,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,NPL|顏寶鈴,dss,coed,Not Applicable,24623932,http://www.npl.edu.hk
+pooi-to-middle-school,Pooi To Middle School,香港培道中學,香港培道中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,aided,girls,Protestantism / Christianity,23361706,http://www.pooito.edu.hk
+pui-ching-middle-school,Pui Ching Middle School,香港培正中學,香港培正中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,PCMS|培正,aided,coed,Protestantism / Christianity,27119222,http://www.puiching.edu.hk
+rhenish-church-pang-hok-ko-memorial-coll,Rhenish Church Pang Hok Ko Memorial College,禮賢會彭學高紀念中學,礼贤会彭学高纪念中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,aided,coed,Protestantism / Christianity,23370283,http://www.rcphkmc.edu.hk
+scientia-secondary-school,Scientia Secondary School,創知中學,创知中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,dss,coed,Not Applicable,27144115,http://www.scientia.edu.hk
+skh-holy-carpenter-secondary-school,SKH Holy Carpenter Secondary School,聖公會聖匠中學,圣公会圣匠中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,aided,coed,Protestantism / Christianity,23642730,http://www.hcs.edu.hk
+skh-holy-trinity-church-secondary-school,S.K.H. Holy Trinity Church Secondary School,聖公會聖三一堂中學,圣公会圣三一堂中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,aided,coed,Protestantism / Christianity,27144137,http://www.skhhtcss.edu.hk
+skh-tsoi-kung-po-secondary-school,SKH Tsoi Kung Po Secondary School,聖公會蔡功譜中學,圣公会蔡功谱中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,aided,coed,Protestantism / Christianity,27600463,http://tkp.edu.hk
+st-teresa-secondary-school,St. Teresa Secondary School,德蘭中學,德兰中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,aided,girls,Catholicism,27115202,https://www.stteresa.edu.hk
+stamford-american-school-hong-kong,Stamford American School Hong Kong,斯坦福美國學校,斯坦福美国学校,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,private,coed,Not Applicable,2500 8688,http://www.sais.edu.hk
+stfa-seaward-woo-college,STFA Seaward Woo College,順德聯誼總會胡兆熾中學,顺德联谊总会胡兆炽中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,aided,coed,Not Applicable,27621183,http://www.stfaswc.edu.hk
+tang-king-po-school,Tang King Po School,鄧鏡波學校,邓镜波学校,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,aided,boys,Catholicism,27125171,http://www.tangkingpo.edu.hk
+twgh-wong-fut-nam-college,TWGHs Wong Fut Nam College,東華三院黃笏南中學,东华三院黄笏南中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,aided,coed,Not Applicable,23369151,https://www.twghwfns.edu.hk
+wa-ying-college,Wa Ying College,華英中學,华英中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,aided,coed,Protestantism / Christianity,27607772,http://www.waying.edu.hk
+yew-chung-intl-sch-secondary,Yew Chung Intl Sch - Secondary,耀中國際學校（中學）,耀中国际学校（中学）,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,private,coed,Christianity,2336 3443,http://www.ycis-hk.com
+yu-chun-keung-memorial-college,Yu Chun Keung Memorial College,余振強紀念中學,余振强纪念中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,aided,coed,Catholicism,27144161,https://www.yckmc.edu.hk
+ywca-hioe-tjo-yoeng-college,The Y.W.C.A. Hioe Tjo Yoeng College,基督教女青年會丘佐榮中學,基督教女青年会丘佐荣中学,Kowloon City,九龍城區,九龙城区,kowloon-city,kowloon,,aided,coed,Protestantism / Christianity,27117159,http://www.htyc.edu.hk
+buddhist-hung-sean-chau-memorial-college,Buddhist Hung Sean Chau Memorial College,佛教孔仙洲紀念中學,佛教孔仙洲纪念中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,,aided,coed,Buddhism,23226915,http://www.bhscmc.edu.hk
+ccc-heep-woh-college,CCC Heep Woh College,中華基督教會協和書院,中华基督教会协和书院,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,,aided,coed,Protestantism / Christianity,23234265,http://www.ccchwc.edu.hk
+ccc-kei-heep-secondary-school,CCC Kei Heep Secondary School,中華基督教會基協中學,中华基督教会基协中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,,aided,coed,Protestantism / Christianity,23204557,https://www.keiheep.edu.hk
+ccc-rotary-secondary-school,CCC Rotary Secondary School,中華基督教會扶輪中學,中华基督教会扶轮中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,,aided,coed,Protestantism / Christianity,23381971,http://www.rotary.edu.hk
+chi-lin-buddhist-secondary-school,Chi Lin Buddhist Secondary School,佛教志蓮中學,佛教志莲中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,,aided,coed,Buddhism,23218511,http://www.clbss.edu.hk
+choi-hung-estate-catholic-sec-sch,Choi Hung Estate Catholic Secondary School,彩虹邨天主教英文中學,彩虹邨天主教英文中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,,aided,boys,Catholicism,23203594,https://www.choihung.edu.hk
+good-hope-school,Good Hope School,德望學校,德望学校,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,GHS|德望,dss,girls,Catholicism,23210250,https://www2.ghs.edu.hk/
+ho-lap-coll-spsd-by-the-sik-sik-yuen,Ho Lap College (Sponsored by the Sik Sik Yuen),可立中學（嗇色園主辦）,可立中学（啬色园主办）,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,,aided,coed,Others,23222229,http://www.holap.edu.hk/
+intl-chr-quality-music-sec-and-pri-school,Intl Chr Quality Music Sec & Pri School,國際基督教優質音樂中學暨小學,国际基督教优质音乐中学暨小学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,,private,coed,Christianity,2777 3828,http://www.icqm.edu.hk
+kit-sam-lam-bing-yim-secondary-school,Kit Sam Lam Bing Yim Secondary School,潔心林炳炎中學,洁心林炳炎中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,,aided,girls,Catholicism,23379594,https://www.kitsam.edu.hk/
+lee-kau-yan-memorial-school,Lee Kau Yan Memorial School,李求恩紀念中學,李求恩纪念中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,,aided,coed,Protestantism / Christianity,22596000,http://www.lkyms.edu.hk
+lok-sin-tong-wong-chung-ming-sec-sch,Lok Sin Tong Wong Chung Ming Secondary School,樂善堂王仲銘中學,乐善堂王仲铭中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,,aided,coed,Not Applicable,23820002,http://www.lstwcm.edu.hk
+lok-sin-tong-yu-kan-hing-sec-school,Lok Sin Tong Yu Kan Hing Secondary School,樂善堂余近卿中學,乐善堂余近卿中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,,aided,coed,Not Applicable,23362657,http://www.ykh.edu.hk
+ng-wah-catholic-secondary-school,Ng Wah Catholic Secondary School,天主教伍華中學,天主教伍华中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,,aided,coed,Catholicism,23838077,http://www.ngwahsec.edu.hk
+our-ladys-college,Our Lady's College,聖母書院,圣母书院,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,,aided,girls,Catholicism,23275860,https://www.olc.edu.hk
+phc-wing-kwong-college,PHC Wing Kwong College,五旬節聖潔會永光書院,五旬节圣洁会永光书院,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,,aided,coed,Protestantism / Christianity,23370137,http://www.wingkwong.edu.hk
+plk-celine-ho-yam-tong-college,Po Leung Kuk Celine Ho Yam Tong College,保良局何蔭棠中學,保良局何荫棠中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,,aided,coed,Not Applicable,26269930,http://www.plkchc.edu.hk
+plk-no-1-wh-cheung-college,Po Leung Kuk No.1 W.H. Cheung College,保良局第一張永慶中學,保良局第一张永庆中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,PLK1|保良局第一張永慶,aided,coed,Not Applicable,23212167,https://www.plkno1.edu.hk
+salvation-army-william-booth-sec-sch,Salvation Army William Booth Secondary School,救世軍卜維廉中學,救世军卜维廉中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,,aided,coed,Protestantism / Christianity,23269068,http://www.wbss.edu.hk
+sheng-kung-hui-st-benedicts-school,S.K.H. St. Benedict's School,聖公會聖本德中學,圣公会圣本德中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,,aided,coed,Protestantism / Christianity,23200011,http://www.skhsbs.edu.hk
+st-bonaventure-college-and-high-school,St. Bonaventure College & High School,聖文德書院,圣文德书院,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,,aided,coed,Catholicism,23238217,http://www.sbc.edu.hk
+stewards-pooi-tun-secondary-school,Stewards Pooi Tun Secondary School,香港神託會培敦中學,香港神托会培敦中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,,aided,coed,Protestantism / Christianity,23265211,http://www.pooitun.edu.hk
+tak-oi-secondary-school,Tak Oi Secondary School,德愛中學,德爱中学,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,,aided,girls,Catholicism,23238504,http://www.takoi.edu.hk
+wycombe-abbey-school-hong-kong-kowloon,Wycombe Abbey School Hong Kong (Kowloon),香港威雅學校（九龍）,香港威雅学校（九龙）,Wong Tai Sin,黃大仙區,黄大仙区,wong-tai-sin,kowloon,,private,coed,Not Applicable,,http://was.edu.hk
+buddhist-ho-nam-kam-college,Buddhist Ho Nam Kam College,佛教何南金中學,佛教何南金中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,aided,coed,Buddhism,23400871,https://www.bhnkc.edu.hk
+ccc-kei-chi-secondary-school,CCC Kei Chi Secondary School,中華基督教會基智中學,中华基督教会基智中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,aided,coed,Protestantism / Christianity,23422954,http://www.keichi.edu.hk
+ccc-mong-man-wai-college,CCC Mong Man Wai College,中華基督教會蒙民偉書院,中华基督教会蒙民伟书院,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,aided,coed,Protestantism / Christianity,27276372,http://www.cccmmwc.edu.hk
+delia-memorial-sch-hip-wo-no-2-college,Delia Memorial School (Hip Wo No.2 College),地利亞修女紀念學校（協和二中）,地利亚修女纪念学校（协和二中）,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,dss,coed,Not Applicable,23896299,http://www.deliahw2.edu.hk
+delia-memorial-school-hip-wo,Delia Memorial School (Hip Wo),地利亞修女紀念學校（協和）,地利亚修女纪念学校（协和）,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,dss,coed,Not Applicable,23423198,https://www.deliahw.edu.hk
+ecf-saint-too-canaan-college,ECF Saint Too Canaan College,基督教中國佈道會聖道迦南書院,基督教中国布道会圣道迦南书院,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,dss,coed,Protestantism / Christianity,23720033,http://www.stcc.edu.hk
+fdbwa-szeto-ho-secondary-school,FDBWA Szeto Ho Secondary School,五邑司徒浩中學,五邑司徒浩中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,aided,coed,Not Applicable,23405916,http://www.szetoho.edu.hk
+fukien-secondary-school,Fukien Secondary School,福建中學,福建中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,dss,coed,Not Applicable,25781745,http://www.fms.edu.hk
+hk-skh-bishop-hall-secondary-school,HKSKH Bishop Hall Secondary School,香港聖公會何明華會督中學,香港圣公会何明华会督中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,aided,coed,Protestantism / Christianity,23479224,http://www.bhss.edu.hk
+hkta-ching-chung-secondary-school,The Hong Kong Taoist Association Ching Chung Secondary School,香港道教聯合會青松中學,香港道教联合会青松中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,aided,coed,Taoism,27274315,http://www.ccss.edu.hk
+hkwma-chu-shek-lun-secondary-school,HKWMA Chu Shek Lun Secondary School,香港布廠商會朱石麟中學,香港布厂商会朱石麟中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,aided,coed,Not Applicable,27968323,http://www.hkwmacsl.edu.hk
+hong-kong-bluebell-college,Hong Kong Bluebell College,香港紫荊書院,香港紫荆书院,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,private,coed,Not Applicable,,https://www.hkbc.edu.hk
+kellett-school,Kellett School,KELLETT SCHOOL,KELLETT SCHOOL,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,private,coed,Not Applicable,,
+ko-lui-secondary-school,Ko Lui Secondary School,高雷中學,高雷中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,aided,coed,Not Applicable,23890213,http://www.klss.edu.hk
+kwun-tong-government-secondary-school,Kwun Tong Government Secondary School,觀塘官立中學,观塘官立中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,gov,coed,Not Applicable,23436220,http://www.ktgss.edu.hk
+kwun-tong-kung-lok-government-sec-sch,Kwun Tong Kung Lok Government Secondary School,觀塘功樂官立中學,观塘功乐官立中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,gov,boys,Not Applicable,23435059,http://www.ktklgss.edu.hk
+kwun-tong-maryknoll-college,Kwun Tong Maryknoll College,觀塘瑪利諾書院,观塘玛利诺书院,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,KTMC|觀塘瑪利諾,aided,boys,Catholicism,27171485,http://www.ktmc.edu.hk
+leung-shek-chee-college,Leung Shek Chee College,梁式芝書院,梁式芝书院,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,aided,girls,Catholicism,23496626,http://www.lscc.edu.hk
+maryknoll-secondary-school,Maryknoll Secondary School,瑪利諾中學,玛利诺中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,aided,coed,Catholicism,27583102,http://www.maryknoll.edu.hk
+mission-covenant-church-holm-glad-coll,The Mission Covenant Church Holm Glad College,基督教聖約教會堅樂中學,基督教圣约教会坚乐中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,aided,coed,Protestantism / Christianity,27274311,http://www.holmglad.edu.hk
+mu-kuang-english-school,Mu Kuang English School,慕光英文書院,慕光英文书院,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,dss,coed,Not Applicable,23412932,http://www.mukuang.edu.hk
+ning-po-college,Ning Po College,寧波公學,宁波公学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,aided,coed,Not Applicable,23455633,http://www.npc.edu.hk
+ning-po-no-2-college,Ning Po No. 2 College,寧波第二中學,宁波第二中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,aided,coed,Not Applicable,23467465,http://www.np2c.edu.hk
+nlsi-lui-kwok-pat-fong-college,NLSI Lui Kwok Pat Fong College,新生命教育協會呂郭碧鳳中學,新生命教育协会吕郭碧凤中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,aided,coed,Protestantism / Christianity,23480103,http://www.lkpfc.edu.hk
+nord-anglia-international-school-hk,"Nord Anglia International School, Hk","NORD ANGLIA INTERNATIONAL SCHOOL, HK","NORD ANGLIA INTERNATIONAL SCHOOL, HK",Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,private,coed,Not Applicable,,https://www.nordangliaeducation.com/nais-hong-kong
+po-chiu-catholic-secondary-school,Po Chiu Catholic Secondary School,天主教普照中學,天主教普照中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,aided,coed,Catholicism,23479907,http://www.pochiu.edu.hk
+shema-academy,Shema Academy,示昕學校,示昕学校,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,private,coed,Christianity,3586 0107,http://shema.edu.hk
+shun-lee-catholic-secondary-school,Shun Lee Catholic Secondary School,順利天主教中學,顺利天主教中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,SLCSS|順利天主教,aided,coed,Catholicism,23893082,http://www.slcss.edu.hk
+sing-yin-secondary-school,Sing Yin Secondary School,聖言中學,圣言中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,SYSS|聖言,aided,boys,Catholicism,23496281,http://www.singyin.edu.hk
+skh-kei-hau-secondary-school,S.K.H. Kei Hau Secondary School,聖公會基孝中學,圣公会基孝中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,aided,coed,Protestantism / Christianity,23460252,http://www.keihau.edu.hk
+skh-leung-kwai-yee-secondary-school,S.K.H. Leung Kwai Yee Secondary School,聖公會梁季彜中學,圣公会梁季彜中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,aided,coed,Protestantism / Christianity,27274321,http://www.skhlkyss.edu.hk
+st-antonius-girls-college,St. Antonius Girls' College,聖安當女書院,圣安当女书院,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,aided,girls,Catholicism,23481379,http://www.sagc.edu.hk
+st-catharines-sch-for-girls,St. Catharine's School for Girls,聖傑靈女子中學,圣杰灵女子中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,aided,girls,Protestantism / Christianity,23456481,http://www.scsg.edu.hk
+st-josephs-anglo-chinese-school,St. Joseph's Anglo-Chinese School,聖若瑟英文中學,圣若瑟英文中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,SJACS|聖若瑟英文中學,aided,boys,Catholicism,37524500,http://www.sjacs.edu.hk
+st-pauls-school-lam-tin,St. Paul's School (Lam Tin),藍田聖保祿中學,蓝田圣保禄中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,aided,girls,Catholicism,23472991,http://www.spslt.edu.hk
+united-christian-college-kowloon-east,United Christian College (Kowloon East),滙基書院（東九龍）,汇基书院（东九龙）,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,UCCKE|匯基東九,dss,coed,Protestantism / Christianity,23436677,http://www.uccke.edu.hk
+yan-chai-hospital-law-chan-chor-si-coll,Yan Chai Hospital Law Chan Chor Si College,仁濟醫院羅陳楚思中學,仁济医院罗陈楚思中学,Kwun Tong,觀塘區,观塘区,kwun-tong,kowloon,,aided,coed,Not Applicable,26821315,http://www.ychlccsc.edu.hk
+buddhist-sin-tak-college,Buddhist Sin Tak College,佛教善德英文中學,佛教善德英文中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,BSTC|善德,aided,coed,Buddhism,24212580,http://www.bstc.edu.hk
+buddhist-yip-kei-nam-memorial-college,Buddhist Yip Kei Nam Memorial College,佛教葉紀南紀念中學,佛教叶纪南纪念中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,,aided,coed,Buddhism,24953363,http://www.ykn.edu.hk
+caritas-st-joseph-sec-sch,Caritas St. Joseph Secondary School,明愛聖若瑟中學,明爱圣若瑟中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,,aided,coed,Catholicism,24331282,http://www.csjss.edu.hk
+carmel-alison-lam-foundation-sec-sch,Carmel Alison Lam Foundation Secondary School,迦密愛禮信中學,迦密爱礼信中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,,aided,coed,Protestantism / Christianity,27445117,http://www.calfss.edu.hk
+ccc-chuen-yuen-college,CCC Chuen Yuen College,中華基督教會全完中學,中华基督教会全完中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,,aided,coed,Protestantism / Christianity,24205050,http://www.chuenyuen.edu.hk
+ccc-yenching-college,CCC Yenching College,中華基督教會燕京書院,中华基督教会燕京书院,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,,aided,coed,Protestantism / Christianity,23879988,http://www.yenching.edu.hk
+cnec-christian-college,CNEC Christian College,中華傳道會安柱中學,中华传道会安柱中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,,aided,coed,Protestantism / Christianity,24230365,http://www.cneccc.edu.hk
+cnec-lee-i-yao-memorial-secondary-school,CNEC Lee I Yao Memorial Secondary School,中華傳道會李賢堯紀念中學,中华传道会李贤尧纪念中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,,aided,coed,Protestantism / Christianity,24204141,https://liymss.goodschool.hk/
+cotton-spinners-association-sec-school,Cotton Spinners Association Secondary School,棉紡會中學,棉纺会中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,,aided,coed,Not Applicable,24220028,http://www.csa.edu.hk
+dmhc-siu-ming-catholic-sec-sch,Daughters of Mary Help of Christians Siu Ming Catholic Secondary School,天主教母佑會蕭明中學,天主教母佑会萧明中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,,aided,girls,Catholicism,24241796,http://dmhcsm.edu.hk
+hksyc-and-ia-chan-nam-chong-memorial-coll,HKSYC & IA Chan Nam Chong Memorial College,香港四邑商工總會陳南昌紀念中學,香港四邑商工总会陈南昌纪念中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,,aided,coed,Not Applicable,27410326,http://www.cnc.edu.hk
+hkta-the-yuen-yuen-int-no-1-sec-sch,HKTA The Yuen Yuen Institute No. 1 Secondary School,香港道教聯合會圓玄學院第一中學,香港道教联合会圆玄学院第一中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,,aided,coed,Taoism,24271641,http://www.yy1.edu.hk
+ju-ching-chu-sec-sch-kwai-chung,Ju Ching Chu Secondary School (Kwai Chung),裘錦秋中學（葵涌）,裘锦秋中学（葵涌）,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,,aided,coed,Not Applicable,24285858,http://www.jccsskc.edu.hk
+kiangsu-chekiang-college-kwai-chung,Kiangsu - Chekiang College (Kwai Chung),葵涌蘇浙公學,葵涌苏浙公学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,,aided,coed,Not Applicable,24202103,http://www.kcckc.edu.hk
+kwai-chung-methodist-college,Kwai Chung Methodist College,葵涌循道中學,葵涌循道中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,,aided,coed,Protestantism / Christianity,27450010,http://www.kcmc.edu.hk
+lai-king-catholic-secondary-school,Lai King Catholic Secondary School,荔景天主教中學,荔景天主教中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,,aided,coed,Catholicism,27441610,http://www.lkcss.edu.hk
+lingnan-dr-chung-wing-kwong-mem-sec-sch,Lingnan Dr. Chung Wing Kwong Memorial Secondary School,嶺南鍾榮光博士紀念中學,岭南钟荣光博士纪念中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,,aided,coed,Protestantism / Christianity,27439488,http://www.ldcwkmss.edu.hk
+lions-clubs-int-tseung-chui-king-college,Lions Clubs International Tseung Chui King College,獅子會蔣翠琼中學,狮子会蒋翠琼中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,,aided,coed,Not Applicable,26147938,http://www.lcitckc.edu.hk
+lok-sin-tong-ku-chiu-man-sec-sch,Lok Sin Tong Ku Chiu Man Secondary School,樂善堂顧超文中學,乐善堂顾超文中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,,aided,coed,Not Applicable,24295171,http://www.lstkcmss.edu.hk
+lok-sin-tong-leung-chik-wai-memorial-sch,Lok Sin Tong Leung Chik Wai Memorial School,樂善堂梁植偉紀念中學,乐善堂梁植伟纪念中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,,aided,coed,Not Applicable,24955890,https://www.lstlcw.edu.hk
+methodist-lee-wai-lee-college,The Methodist Lee Wai Lee College,李惠利中學,李惠利中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,,aided,coed,Protestantism / Christianity,24279121,http://www.lwlc.edu.hk
+po-leung-kuk-lo-kit-sing-1983-college,Po Leung Kuk Lo Kit Sing (1983) College,保良局羅傑承（一九八三）中學,保良局罗杰承（一九八三）中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,,aided,coed,Not Applicable,24977110,http://www.plk83.edu.hk
+pope-paul-vi-college,Pope Paul VI College,保祿六世書院,保禄六世书院,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,,aided,girls,Catholicism,24208155,http://www.ppaulvi.edu.hk
+queens-coll-old-boys-assn-sec-sch,Queen's College Old Boys' Association Secondary School,皇仁舊生會中學,皇仁旧生会中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,,aided,coed,Not Applicable,24975688,http://www.qcobass.edu.hk
+salesians-of-don-bosco-ng-siu-mui-sec-sc,Salesians of Don Bosco Ng Siu Mui Secondary School,天主教慈幼會伍少梅中學,天主教慈幼会伍少梅中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,,aided,boys,Catholicism,24258223,http://www.sdbnsm.edu.hk
+shek-lei-catholic-secondary-school,Shek Lei Catholic Secondary School,石籬天主教中學,石篱天主教中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,,aided,coed,Catholicism,24291221,http://www.slc.edu.hk
+skh-lam-woo-memorial-secondary-school,S.K.H. Lam Woo Memorial Secondary School,聖公會林護紀念中學,圣公会林护纪念中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,LWSS|林護,aided,coed,Protestantism / Christianity,24208893,http://www.lamwoo.edu.hk
+stfa-lee-shau-kee-college,Shun Tak Fraternal Association Lee Shau Kee College,順德聯誼總會李兆基中學,顺德联谊总会李兆基中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,,aided,coed,Not Applicable,24294051,https://www.lskc.edu.hk
+twgh-chen-zao-men-college,TWGHs Chen Zao Men College,東華三院陳兆民中學,东华三院陈兆民中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,CZMC|陳兆民,aided,coed,Not Applicable,24245318,http://www.twghczm.edu.hk
+twgh-mrs-wu-york-yu-memorial-college,Tung Wah Group of Hospitals Mrs. Wu York Yu Memorial College,東華三院伍若瑜夫人紀念中學,东华三院伍若瑜夫人纪念中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,,aided,coed,Not Applicable,24285129,http://www.twghwyyms.edu.hk
+twgh-sc-gaw-memorial-college,TWGHs S. C. Gaw Memorial College,東華三院吳祥川紀念中學,东华三院吴祥川纪念中学,Kwai Tsing,葵青區,葵青区,kwai-tsing,new-territories,,aided,coed,Not Applicable,24950226,http://www.twghscgms.edu.hk
+ad-and-fdpohl-leung-sing-tak-college,AD&FD POHL Leung Sing Tak College,博愛醫院歷屆總理聯誼會梁省德中學,博爱医院历届总理联谊会梁省德中学,Tsuen Wan,荃灣區,荃湾区,tsuen-wan,new-territories,,aided,coed,Not Applicable,24145151,http://www.lstc.edu.hk
+ho-fung-coll-sponsored-by-sik-sik-yuen,Ho Fung College (Sponsored by Sik Sik Yuen),可風中學（嗇色園主辦）,可风中学（啬色园主办）,Tsuen Wan,荃灣區,荃湾区,tsuen-wan,new-territories,HFC|可風,aided,coed,Others,24253563,http://www.hofung.edu.hk
+ho-koon-nature-edu-cum-astronomical-ctr,Ho Koon Nature Edu Cum Astronomical Ctr,可觀自然教育中心暨天文館,可观自然教育中心暨天文馆,Tsuen Wan,荃灣區,荃湾区,tsuen-wan,new-territories,,aided,coed,"Confucianism, Buddhism & Taoism",2413 7122,http://www.hokoon.edu.hk
+liu-po-shan-memorial-college,Liu Po Shan Memorial College,廖寶珊紀念書院,廖宝珊纪念书院,Tsuen Wan,荃灣區,荃湾区,tsuen-wan,new-territories,,aided,coed,Not Applicable,24996711,http://www.lpsmc.edu.hk
+lui-ming-choi-lutheran-college,Lui Ming Choi Lutheran College,路德會呂明才中學,路德会吕明才中学,Tsuen Wan,荃灣區,荃湾区,tsuen-wan,new-territories,,aided,coed,Protestantism / Christianity,24920195,http://www.llc.edu.hk
+plk-lee-shing-pik-college,Po Leung Kuk Lee Shing Pik College,保良局李城璧中學,保良局李城璧中学,Tsuen Wan,荃灣區,荃湾区,tsuen-wan,new-territories,,aided,coed,Not Applicable,24983393,http://www.plklsp.edu.hk
+plk-yao-ling-sun-college,Po Leung Kuk Yao Ling Sun College,保良局姚連生中學,保良局姚连生中学,Tsuen Wan,荃灣區,荃湾区,tsuen-wan,new-territories,,aided,coed,Not Applicable,24983331,http://www.plkylsc.edu.hk
+po-on-comm-assn-wong-siu-ching-sec-sch,Po On Commercial Association Wong Siu Ching Secondary School,寶安商會王少清中學,宝安商会王少清中学,Tsuen Wan,荃灣區,荃湾区,tsuen-wan,new-territories,,aided,coed,Not Applicable,24140157,http://www.pocawsc.edu.hk/
+sear-rogers-international-sch,Sear Rogers International Sch,弘爵國際學校,弘爵国际学校,Tsuen Wan,荃灣區,荃湾区,tsuen-wan,new-territories,,private,coed,Christianity,2547 5479,https://sris.edu.hk
+skh-li-ping-secondary-school,S.K.H. Li Ping Secondary School,聖公會李炳中學,圣公会李炳中学,Tsuen Wan,荃灣區,荃湾区,tsuen-wan,new-territories,,aided,coed,Protestantism / Christianity,24238806,https://liping.edu.hk/
+st-francis-xaviers-school-tsuen-wan,St. Francis Xavier's School Tsuen Wan,荃灣聖芳濟中學,荃湾圣芳济中学,Tsuen Wan,荃灣區,荃湾区,tsuen-wan,new-territories,,aided,boys,Catholicism,24920226,http://www.sfxs.edu.hk
+textile-int-acc-woo-hon-fai-sec-sch,TIACC Woo Hon Fai Secondary School,紡織學會美國商會胡漢輝中學,纺织学会美国商会胡汉辉中学,Tsuen Wan,荃灣區,荃湾区,tsuen-wan,new-territories,,aided,coed,Not Applicable,24908773,https://tiaccwhf.edu.hk/
+tsuen-wan-government-secondary-school,Tsuen Wan Government Secondary School,荃灣官立中學,荃湾官立中学,Tsuen Wan,荃灣區,荃湾区,tsuen-wan,new-territories,TWGSS|荃官,gov,coed,Not Applicable,24903307,http://www.twgss.edu.hk
+tsuen-wan-pub-ho-chuen-yiu-memorial-coll,Tsuen Wan Public Ho Chuen Yiu Memorial College,荃灣公立何傳耀紀念中學,荃湾公立何传耀纪念中学,Tsuen Wan,荃灣區,荃湾区,tsuen-wan,new-territories,TWPHCYMC|何傳耀,aided,coed,Not Applicable,24966000,http://www.twphcymc.edu.hk
+ych-lim-por-yen-secondary-school,YCH Lim Por Yen Secondary School,仁濟醫院林百欣中學,仁济医院林百欣中学,Tsuen Wan,荃灣區,荃湾区,tsuen-wan,new-territories,,aided,coed,Not Applicable,24937258,https://www.ychlpyss.edu.hk/
+baptist-wing-lung-secondary-school,Baptist Wing Lung Secondary School,浸信會永隆中學,浸信会永隆中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,aided,coed,Protestantism / Christianity,24643638,http://www.bwlss.edu.hk
+buddhist-sum-heung-lam-memorial-college,Buddhist Sum Heung Lam Memorial College,佛教沈香林紀念中學,佛教沈香林纪念中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,aided,coed,Buddhism,24377000,http://www.bsc.edu.hk
+caritas-tuen-mun-marden-fdn-sec-sch,Caritas Tuen Mun Marden Foundation Secondary School,明愛屯門馬登基金中學,明爱屯门马登基金中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,aided,coed,Catholicism,24610304,https://www.tmmarden.edu.hk
+carmel-bunnan-tong-memorial-sec-sch,Carmel Bunnan Tong Memorial Secondary School,迦密唐賓南紀念中學,迦密唐宾南纪念中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,aided,coed,Protestantism / Christianity,24651585,http://www.cbtmss.edu.hk
+ccc-hoh-fuk-tong-college,CCC Hoh Fuk Tong College,中華基督教會何福堂書院,中华基督教会何福堂书院,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,aided,coed,Protestantism / Christianity,24596354,http://www.hftc.edu.hk
+ccc-tam-lee-lai-fun-memorial-sec-sch,CCC Tam Lee Lai Fun Memorial Secondary School,中華基督教會譚李麗芬紀念中學,中华基督教会谭李丽芬纪念中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,aided,coed,Protestantism / Christianity,24522422,http://www.tllf.edu.hk
+ching-chung-hau-po-woon-sec-sch,Ching Chung Hau Po Woon Secondary School,青松侯寶垣中學,青松侯宝垣中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,aided,coed,Taoism,24577154,http://www.cchpwss.edu.hk
+christian-alliance-college,Christian Alliance College,宣道中學,宣道中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,aided,coed,Protestantism / Christianity,24692080,http://cactm.edu.hk
+christian-alliance-s-c-chan-mem-coll,Christian Alliance S. C. Chan Memorial College,香港九龍塘基督教中華宣道會陳瑞芝紀念中學,香港九龙塘基督教中华宣道会陈瑞芝纪念中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,CASC|宣道會陳瑞芝,aided,coed,Protestantism / Christianity,24591166,http://www.scc.edu.hk
+cma-choi-cheung-kok-secondary-school,CMA Choi Cheung Kok Secondary School,廠商會蔡章閣中學,厂商会蔡章阁中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,aided,coed,Not Applicable,24520681,http://www.cmacck.edu.hk
+csbs-mrs-aw-boon-haw-sec-sch,Chung Sing Benevolent Society Mrs. Aw Boon Haw Secondary School,鐘聲慈善社胡陳金枝中學,钟声慈善社胡陈金枝中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,aided,coed,Not Applicable,24524688,http://www.csbs.edu.hk
+harrow-international-school-hong-kong,Harrow International School Hong Kong,哈羅香港國際學校,哈罗香港国际学校,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,private,coed,Not Applicable,2824 9099,http://www.harrowschool.hk
+hhckla-buddhist-leung-chik-wai-college,HHCKLA Buddhist Leung Chik Wai College,香海正覺蓮社佛教梁植偉中學,香海正觉莲社佛教梁植伟中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,aided,coed,Buddhism,24676672,http://www.blcwc.edu.hk
+ho-ngai-coll-sponsored-by-sik-sik-yuen,Ho Ngai College (Sponsored by Sik Sik Yuen),嗇色園主辦可藝中學,啬色园主办可艺中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,aided,coed,Others,24417100,http://www.hongai.edu.hk
+ju-ching-chu-secondary-school-tuen-mun,Ju Ching Chu Secondary School (Tuen Mun),裘錦秋中學（屯門）,裘锦秋中学﹝屯门﹞,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,aided,coed,Not Applicable,24611555,http://www.jcctm.edu.hk
+lui-cheung-kwong-lutheran-college,Lui Cheung Kwong Lutheran College,路德會呂祥光中學,路德会吕祥光中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,aided,coed,Protestantism / Christianity,24503618,http://www.lck.edu.hk
+madam-lau-kam-lung-sec-sch-of-mfbm,Madam Lau Kam Lung Secondary School of Miu Fat Buddhist Monastery,妙法寺劉金龍中學,妙法寺刘金龙中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,aided,girls,Buddhism,24619566,https://www.lkl.edu.hk
+nlsi-peace-evangelical-secondary-school,NLSI Peace Evangelical Secondary School,新生命教育協會平安福音中學,新生命教育协会平安福音中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,aided,coed,Protestantism / Christianity,24401828,http://www.nlsipess.edu.hk
+paoc-ka-chi-secondary-school,PAOC Ka Chi Secondary School,加拿大神召會嘉智中學,加拿大神召会嘉智中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,aided,coed,Protestantism / Christianity,24413818,http://www.kachi.edu.hk
+plk-centenary-li-shiu-chung-mem-coll,Po Leung Kuk Centenary Li Shiu Chung Memorial College,保良局百周年李兆忠紀念中學,保良局百周年李兆忠纪念中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,PLKCLSCMC|百周年,aided,coed,Not Applicable,24623945,http://www.plkc.edu.hk
+plk-tang-yuk-tien-college,Po Leung Kuk Tang Yuk Tien College,保良局董玉娣中學,保良局董玉娣中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,TYT|董玉娣,aided,coed,Not Applicable,24631766,http://www.plktytc.edu.hk
+san-wui-commercial-society-sec-sch,San Wui Commercial Society Secondary School,新會商會中學,新会商会中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,aided,coed,Not Applicable,24632660,http://www.swcs.edu.hk
+semple-memorial-secondary-school,Semple Memorial Secondary School,深培中學,深培中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,aided,coed,Protestantism / Christianity,24524702,http://www.semple.edu.hk
+skh-st-simons-lui-ming-choi-sec-sch,S.K.H. St. Simon's Lui Ming Choi Secondary School,聖公會聖西門呂明才中學,圣公会圣西门吕明才中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,aided,coed,Protestantism / Christianity,24598236,https://www.skhsslmc.edu.hk
+smkmcf-ma-ko-pan-mem-college,Stewards MKMCF Ma Ko Pan Memorial College,馬錦明慈善基金馬可賓紀念中學,马锦明慈善基金马可宾纪念中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,aided,coed,Protestantism / Christianity,24077440,http://www.makopan.edu.hk
+south-tuen-mun-government-sec-sch,South Tuen Mun Government Secondary School,南屯門官立中學,南屯门官立中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,gov,coed,Not Applicable,24045506,http://www.stmgss.edu.hk
+stfa-leung-kau-kui-college,Shun Tak Fraternal Association Leung Kau Kui College,順德聯誼總會梁銶琚中學,顺德联谊总会梁𨱇琚中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,STFALKKC|LKK|梁銶琚,aided,coed,Not Applicable,24580766,http://www.lkkc.edu.hk
+stfa-tam-pak-yu-college,Shun Tak Fraternal Association Tam Pak Yu College,順德聯誼總會譚伯羽中學,顺德联谊总会谭伯羽中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,aided,coed,Not Applicable,24501402,http://www.tpyc.edu.hk
+tsung-tsin-college,Tsung Tsin College,崇真書院,崇真书院,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,aided,coed,Protestantism / Christianity,35076400,http://www.ttc.edu.hk/
+tuen-mun-catholic-secondary-school,Tuen Mun Catholic Secondary School,屯門天主教中學,屯门天主教中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,aided,coed,Catholicism,24632082,http://www.tmcss.edu.hk
+tuen-mun-government-secondary-school,Tuen Mun Government Secondary School,屯門官立中學,屯门官立中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,gov,coed,Not Applicable,24580459,http://www.tmgss.edu.hk
+twgh-sun-hoi-directors-college,TWGHs Sun Hoi Directors' College,東華三院辛亥年總理中學,东华三院辛亥年总理中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,aided,coed,Not Applicable,24645220,http://www.shd.edu.hk
+twgh-yau-tze-tin-mem-college,TWGHs Yau Tze Tin Memorial College,東華三院邱子田紀念中學,东华三院邱子田纪念中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,aided,coed,Not Applicable,24652205,http://www.ytt.edu.hk
+twghs-mr-and-mrs-kwong-sik-kwan-college,TWGHs Mr & Mrs Kwong Sik Kwan College,東華三院鄺錫坤伉儷中學,东华三院邝锡坤伉俪中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,aided,coed,Not Applicable,24699010,http://www.twghsksk.edu.hk
+yan-chai-hospital-no-2-secondary-school,Yan Chai Hospital No. 2 Secondary School,仁濟醫院第二中學,仁济医院第二中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,aided,coed,Not Applicable,24673736,http://www.ych2ss.edu.hk
+yan-oi-tong-tin-ka-ping-secondary-school,Yan Oi Tong Tin Ka Ping Secondary School,仁愛堂田家炳中學,仁爱堂田家炳中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,aided,coed,Not Applicable,24665270,http://www.yottkp.edu.hk
+yot-chan-wong-suk-fong-mem-sec-sch,Yan Oi Tong Chan Wong Suk Fong Memorial Secondary School,仁愛堂陳黃淑芳紀念中學,仁爱堂陈黄淑芳纪念中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,aided,coed,Not Applicable,24666802,http://yotcwsf.edu.hk
+ypi-and-ca-lee-lim-ming-college,YPI & CA Lee Lim Ming College,恩平工商會李琳明中學,恩平工商会李琳明中学,Tuen Mun,屯門區,屯门区,tuen-mun,new-territories,,aided,coed,Not Applicable,24670652,http://www.ypicallmc.edu.hk
+beacon-college,Beacon College,遵理學校,遵理学校,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,private,coed,Not Applicable,2476 6808,http://www.beacon.com.hk
+bethel-high-school,Bethel High School,伯特利中學,伯特利中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,aided,coed,Protestantism / Christianity,24712622,http://www.bethel.edu.hk
+buddhist-mau-fung-memorial-college,Buddhist Mau Fung Memorial College,佛教茂峰法師紀念中學,佛教茂峰法师纪念中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,aided,coed,Buddhism,24457171,http://www.bmf.edu.hk
+caritas-yl-chan-chun-ha-sec-sch,Caritas Yuen Long Chan Chun Ha Secondary School,明愛元朗陳震夏中學,明爱元朗陈震夏中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,aided,coed,Catholicism,24755432,http://www.cys.edu.hk
+ccc-fong-yun-wah-secondary-school,CCC Fong Yun Wah Secondary School,中華基督教會方潤華中學,中华基督教会方润华中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,aided,coed,Protestantism / Christianity,24455833,http://www.fywss.edu.hk
+ccc-kei-long-college,CCC Kei Long College,中華基督教會基朗中學,中华基督教会基朗中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,aided,coed,Protestantism / Christianity,24754781,http://www.keilong.edu.hk
+ccc-kei-yuen-college,CCC Kei Yuen College,中華基督教會基元中學,中华基督教会基元中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,aided,coed,Protestantism / Christianity,24750331,http://ccckyc.edu.hk
+chinese-ymca-secondary-school,Chinese Y.M.C.A. Secondary School,中華基督教青年會中學,中华基督教青年会中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,dss,coed,Protestantism / Christianity,25408650,http://www.cymcass.edu.hk
+chiu-lut-sau-memorial-secondary-school,Chiu Lut Sau Memorial Secondary School,趙聿修紀念中學,赵聿修纪念中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,CLSMSS|趙聿修,gov,coed,Not Applicable,24778237,http://www.clsmss.edu.hk
+cuhkfaa-thomas-cheung-secondary-school,CUHK FAA Thomas Cheung Secondary School,香港中文大學校友會聯會張煊昌中學,香港中文大学校友会联会张煊昌中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,aided,coed,Not Applicable,24483111,https://www.tcss.edu.hk
+cumberland-presbytn-ch-yao-dao-sec-sch,Cumberland Presbyterian Church Yao Dao Secondary School,金巴崙長老會耀道中學,金巴仑长老会耀道中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,aided,coed,Protestantism / Christianity,24730777,http://www.cpcydss.edu.hk/
+elchk-lutheran-academy,ELCHK Lutheran Academy,基督教香港信義會宏信書院,基督教香港信义会宏信书院,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,dss,coed,Protestantism / Christianity,82082092,http://www.luac.edu.hk
+elchk-yl-lutheran-secondary-school,The ELCHK Yuen Long Lutheran Secondary School,基督教香港信義會元朗信義中學,基督教香港信义会元朗信义中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,aided,coed,Protestantism / Christianity,24480622,http://www.yll.edu.hk
+gertrude-simon-lutheran-college,Gertrude Simon Lutheran College,路德會西門英才中學,路德会西门英才中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,aided,coed,Protestantism / Christianity,24782424,http://www.gslc.edu.hk
+gertrude-simon-lutheran-evening-college,Gertrude Simon Lutheran Evening College,路德會西門英才夜校,路德会西门英才夜校,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,private,coed,Not Applicable,2415 7666,https://www.evening-college.edu.hk
+heung-to-middle-school-tin-shui-wai,Heung To Middle School (Tin Shui Wai),天水圍香島中學,天水围香岛中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,dss,coed,Not Applicable,26500016,http://www.heungto.net
+hkfyg-lee-shau-kee-college,HKFYG Lee Shau Kee College,香港青年協會李兆基書院,香港青年协会李兆基书院,Yuen Long,元朗區,元朗区,yuen-long,new-territories,HKFYGLSKC|HLC|李兆基書院,dss,coed,Not Applicable,21461128,http://www.hlc.edu.hk
+hkma-k-s-lo-college,The Hong Kong Management Association K. S. Lo College,香港管理專業協會羅桂祥中學,香港管理专业协会罗桂祥中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,aided,coed,Not Applicable,24703363,http://www.hkmakslo.edu.hk
+ho-dao-coll-sponsored-by-sik-sik-yuen,Ho Dao College (Sponsored by Sik Sik Yuen),可道中學（嗇色園主辦）,可道中学（啬色园主办）,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,aided,coed,Others,24799885,http://www.hodao.edu.hk
+jockey-club-man-kwan-eduyoung-college,Jockey Club Man Kwan EduYoung College,賽馬會萬鈞毅智書院,赛马会万钧毅智书院,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,aided,coed,Not Applicable,24472322,http://www.jcmkec.edu.hk
+ju-ching-chu-sec-sch-yuen-long,Ju Ching Chu Secondary School (Yuen Long),裘錦秋中學（元朗）,裘锦秋中学（元朗）,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,aided,coed,Not Applicable,24450228,http://www.jccssyl.edu.hk
+man-kwan-pak-kau-college,Man Kwan Pak Kau College,萬鈞伯裘書院,万钧伯裘书院,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,dss,coed,Not Applicable,24482960,http://www.mkpc.edu.hk
+nthyk-yuen-long-district-secondary-sch,N.T. Heung Yee Kuk Yuen Long District Secondary School,新界鄉議局元朗區中學,新界乡议局元朗区中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,NTHYKYLDSS|鄉中,gov,coed,Not Applicable,24766226,https://www.nthykyldss.edu.hk/
+poh-tang-pui-king-memorial-college,Pok Oi Hospital Tang Pui King Memorial College,博愛醫院鄧佩瓊紀念中學,博爱医院邓佩琼纪念中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,aided,coed,Not Applicable,24741576,http://www.tpk.edu.hk
+pui-shing-catholic-secondary-school,Pui Shing Catholic Secondary School,天主教培聖中學,天主教培圣中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,aided,coed,Catholicism,24450800,http://www.puishing.hk
+qes-old-students-association-sec-sch,Queen Elizabeth School Old Students' Association Secondary School,伊利沙伯中學舊生會中學,伊利沙伯中学旧生会中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,aided,coed,Not Applicable,23386122,http://www.qos.edu.hk
+qesosa-tong-kwok-wah-secondary-school,Queen Elizabeth School Old Students' Association Tong Kwok Wah Sec. Sch.,伊利沙伯中學舊生會湯國華中學,伊利沙伯中学旧生会汤国华中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,aided,coed,Not Applicable,26175000,http://www.qts.edu.hk
+shung-tak-catholic-english-college,Shung Tak Catholic English College,天主教崇德英文書院,天主教崇德英文书院,Yuen Long,元朗區,元朗区,yuen-long,new-territories,STCEC|天主教崇德,aided,coed,Catholicism,24764263,https://www.stc.edu.hk
+skh-bishop-baker-secondary-school,S.K.H. Bishop Baker Secondary School,聖公會白約翰會督中學,圣公会白约翰会督中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,aided,coed,Protestantism / Christianity,24754778,http://www.skhbbss.edu.hk
+sphrc-kung-yik-she-secondary-school,SPHRC Kung Yik She Secondary School,十八鄉鄉事委員會公益社中學,十八乡乡事委员会公益社中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,aided,coed,Not Applicable,24478123,http://www.sphrc.edu.hk
+stfa-yung-yau-college,Shun Tak Fraternal Association Yung Yau College,順德聯誼總會翁祐中學,顺德联谊总会翁祐中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,aided,coed,Not Applicable,31570632,http://www.stfa-yyc.edu.hk
+tin-shui-wai-government-secondary-school,Tin Shui Wai Government Secondary School,天水圍官立中學,天水围官立中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,gov,coed,Not Applicable,24450967,http://www.tswgss.edu.hk
+tin-shui-wai-methodist-college,Tin Shui Wai Methodist College,天水圍循道衞理中學,天水围循道衞理中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,aided,coed,Protestantism / Christianity,31562500,http://www.tswmc.edu.hk
+twgh-cy-ma-memorial-college,TWGHs C.Y. Ma Memorial College,東華三院馬振玉紀念中學,东华三院马振玉纪念中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,aided,coed,Not Applicable,24439833,http://www.cyma.edu.hk
+twgh-kwok-yat-wai-college,TWGHs Kwok Yat Wai College,東華三院郭一葦中學,东华三院郭一苇中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,aided,coed,Not Applicable,24471258,http://www.twghkywc.edu.hk
+twgh-lo-kon-ting-memorial-college,Tung Wah Group of Hospitals Lo Kon Ting Memorial College,東華三院盧幹庭紀念中學,东华三院卢干庭纪念中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,aided,coed,Not Applicable,24742678,http://www.lktmc.edu.hk
+tyyi-mfbm-nei-ming-chan-lct-mem-college,The Yuen Yuen Institute MFBM Nei Ming Chan Lui Chung Tak Mem. College,圓玄學院妙法寺內明陳呂重德紀念中學,圆玄学院妙法寺内明陈吕重德纪念中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,aided,coed,Buddhism,24458899,http://www.clctmc.edu.hk
+ylpmsaa-tang-siu-tong-secondary-school,YLPMSAA Tang Siu Tong Secondary School,元朗公立中學校友會鄧兆棠中學,元朗公立中学校友会邓兆棠中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,aided,coed,Not Applicable,24461661,http://www.tstss.edu.hk
+yuen-long-catholic-secondary-school,Yuen Long Catholic Secondary School,元朗天主教中學,元朗天主教中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,aided,coed,Catholicism,24431363,https://www.ylcss.edu.hk
+yuen-long-merchants-association-sec-sch,Yuen Long Merchants Association Secondary School,元朗商會中學,元朗商会中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,aided,coed,Not Applicable,24787348,http://www.ylmass.edu.hk
+yuen-long-public-secondary-school,Yuen Long Public Secondary School,元朗公立中學,元朗公立中学,Yuen Long,元朗區,元朗区,yuen-long,new-territories,,gov,coed,Not Applicable,24762357,http://www.ylpss.edu.hk
+caritas-fanling-chan-chun-ha-sec-sch,Caritas Fanling Chan Chun Ha Secondary School,明愛粉嶺陳震夏中學,明爱粉岭陈震夏中学,North,北區,北区,north,new-territories,,aided,coed,Catholicism,26699966,https://cfs.edu.hk/
+ccc-kei-san-secondary-school,CCC Kei San Secondary School,中華基督教會基新中學,中华基督教会基新中学,North,北區,北区,north,new-territories,,aided,coed,Protestantism / Christianity,26693906,http://www.ks.edu.hk
+christian-alliance-s-w-chan-mem-coll,Christian Alliance S W Chan Memorial College,宣道會陳朱素華紀念中學,宣道会陈朱素华纪念中学,North,北區,北区,north,new-territories,CASW|宣道會鄭榮之,aided,coed,Protestantism / Christianity,26709229,https://www.caswcmc.edu.hk
+de-la-salle-secondary-school-n-t,De La Salle Secondary School NT,新界喇沙中學,新界喇沙中学,North,北區,北区,north,new-territories,,aided,coed,Catholicism,26700443,https://www.delasalle.edu.hk/
+elegantia-college-sponsored-by-ed-conv,Elegantia College (Sponsored by Education Convergence),風采中學（教育評議會主辦）,风采中学（教育评议会主办）,North,北區,北区,north,new-territories,,aided,coed,Not Applicable,24683680,http://www.elegantia.edu.hk
+fanling-government-secondary-school,Fanling Government Secondary School,粉嶺官立中學,粉岭官立中学,North,北區,北区,north,new-territories,,gov,coed,Not Applicable,26776778,http://www.fgss.edu.hk
+fanling-kau-yan-college,Fanling Kau Yan College,粉嶺救恩書院,粉岭救恩书院,North,北區,北区,north,new-territories,,aided,coed,Protestantism / Christianity,26608405,http://www.fkyc.edu.hk
+fanling-lutheran-secondary-school,Fanling Lutheran Secondary School,基督教香港信義會心誠中學,基督教香港信义会心诚中学,North,北區,北区,north,new-territories,,dss,coed,Protestantism / Christianity,26700541,http://www.flss.edu.hk/
+fanling-rhenish-church-secondary-school,Fanling Rhenish Church Secondary School,粉嶺禮賢會中學,粉岭礼贤会中学,North,北區,北区,north,new-territories,FLRCSS|粉嶺禮賢會,aided,coed,Protestantism / Christianity,29473698,https://www.frcss.edu.hk/
+fung-kai-liu-man-shek-tong-sec-sch,Fung Kai Liu Man Shek Tong Secondary School,鳳溪廖萬石堂中學,凤溪廖万石堂中学,North,北區,北区,north,new-territories,,aided,coed,Not Applicable,26736106,http://www.fklmstss.edu.hk
+fung-kai-no-1-secondary-school,Fung Kai No. 1 Secondary School,鳳溪第一中學,凤溪第一中学,North,北區,北区,north,new-territories,,aided,coed,Not Applicable,26700366,http://www.fk1ss.edu.hk
+hhckla-buddhist-ma-kam-chan-mem-eng-se-s,HHCKLA Buddhist Ma Kam Chan Memorial English Secondary School,香海正覺蓮社佛教馬錦燦紀念英文中學,香海正觉莲社佛教马锦灿纪念英文中学,North,北區,北区,north,new-territories,,aided,coed,Buddhism,26699208,http://www.bmkc.edu.hk
+hkta-tang-hin-memorial-secondary-school,Hong Kong Taoist Association Tang Hin Memorial Secondary School,香港道教聯合會鄧顯紀念中學,香港道教联合会邓显纪念中学,North,北區,北区,north,new-territories,THMSS|鄧顯,aided,coed,Taoism,26726820,http://www.tanghin.edu.hk
+international-college-hong-kong-nt,International College Hong Kong (Nt),國際書院,国际书院,North,北區,北区,north,new-territories,,private,coed,Not Applicable,2655 9018,http://www.ichk.edu.hk
+plk-ma-kam-ming-college,Po Leung Kuk Ma Kam Ming College,保良局馬錦明中學,保良局马锦明中学,North,北區,北区,north,new-territories,,aided,coed,Not Applicable,26794545,http://www.plkmkmc.edu.hk
+sheung-shui-government-secondary-school,Sheung Shui Government Secondary School,上水官立中學,上水官立中学,North,北區,北区,north,new-territories,,gov,coed,Not Applicable,26680628,http://www.ssgss.edu.hk
+skh-chan-young-secondary-school,S.K.H. Chan Young Secondary School,聖公會陳融中學,圣公会陈融中学,North,北區,北区,north,new-territories,,aided,coed,Protestantism / Christianity,26718989,http://www.skhcyss.edu.hk
+st-francis-of-assisis-college,St. Francis of Assisi's College,聖芳濟各書院,圣芳济各书院,North,北區,北区,north,new-territories,,aided,coed,Catholicism,26779702,http://www.sfac.edu.hk
+tin-ka-ping-secondary-school,Tin Ka Ping Secondary School,田家炳中學,田家炳中学,North,北區,北区,north,new-territories,TKPS|田家炳,aided,coed,Not Applicable,26731778,http://web.tkpss.edu.hk/
+twgh-kap-yan-directors-college,TWGHs Kap Yan Directors' College,東華三院甲寅年總理中學,东华三院甲寅年总理中学,North,北區,北区,north,new-territories,,aided,coed,Not Applicable,26727395,https://www.twghkyds.edu.hk
+twgh-li-ka-shing-college,TWGHs Li Ka Shing College,東華三院李嘉誠中學,东华三院李嘉诚中学,North,北區,北区,north,new-territories,,aided,coed,Not Applicable,26697455,https://www.twghlkss.edu.hk
+american-school-hong-kong,American School Hong Kong,美國學校,美国学校,Tai Po,大埔區,大埔区,tai-po,new-territories,,private,coed,Not Applicable,3919 4100,http://ashk.edu.hk
+aog-hebron-evening-school,Aog Hebron Evening School,神召會康樂夜中學,神召会康乐夜中学,Tai Po,大埔區,大埔区,tai-po,new-territories,,private,coed,Not Applicable,2652 0698,http://www.hebron.edu.hk
+aog-hebron-secondary-school,Assembly of God Hebron Secondary School,神召會康樂中學,神召会康乐中学,Tai Po,大埔區,大埔区,tai-po,new-territories,,aided,coed,Protestantism / Christianity,26520698,https://www.hebron.edu.hk
+buddhist-tai-kwong-chi-hong-college,Buddhist Tai Kwong Chi Hong College,佛教大光慈航中學,佛教大光慈航中学,Tai Po,大埔區,大埔区,tai-po,new-territories,,aided,coed,Buddhism,26640833,http://www.btkchc.edu.hk
+carmel-holy-word-secondary-school,Carmel Holy Word Secondary School,迦密聖道中學,迦密圣道中学,Tai Po,大埔區,大埔区,tai-po,new-territories,,aided,coed,Protestantism / Christianity,26539786,http://www.chw.edu.hk
+carmel-pak-u-secondary-school,Carmel Pak U Secondary School,迦密柏雨中學,迦密柏雨中学,Tai Po,大埔區,大埔区,tai-po,new-territories,CPU|迦密柏雨,aided,coed,Protestantism / Christianity,26650078,http://www.cpu.edu.hk
+ccc-fung-leung-kit-memorial-sec-sch,CCC Fung Leung Kit Memorial Secondary School,中華基督教會馮梁結紀念中學,中华基督教会冯梁结纪念中学,Tai Po,大埔區,大埔区,tai-po,new-territories,,aided,coed,Protestantism / Christianity,26516033,http://www.flk.edu.hk
+china-holiness-church-living-spirit-coll,China Holiness Church Living Spirit College,中華聖潔會靈風中學,中华圣洁会灵风中学,Tai Po,大埔區,大埔区,tai-po,new-territories,,aided,coed,Protestantism / Christianity,29589694,http://www.lsc.edu.hk
+confucian-tai-shing-ho-kwok-pui-chun-col,Confucian Tai Shing Ho Kwok Pui Chun College,孔教學院大成何郭佩珍中學,孔教学院大成何郭佩珍中学,Tai Po,大埔區,大埔区,tai-po,new-territories,,aided,coed,Confucianism,26665926,http://www.ctshkpcc.edu.hk
+hk-and-kln-kfwa-sun-fong-chung-college,HK & KLN Kaifong Women's Association Sun Fong Chung College,港九街坊婦女會孫方中書院,港九街坊妇女会孙方中书院,Tai Po,大埔區,大埔区,tai-po,new-territories,,aided,coed,Not Applicable,26567123,http://sunfc.edu.hk
+hk-teacher-association-evening-sec-sch,HK Teacher Association Evening Sec Sch,香港教師會夜中學,香港教师会夜中学,Tai Po,大埔區,大埔区,tai-po,new-territories,,private,coed,Not Applicable,2653 7059,http://www.hktalhk.edu.hk
+hk-teachers-assn-lee-heng-kwei-sec-sch,Hong Kong Teachers' Association Lee Heng Kwei Secondary School,香港教師會李興貴中學,香港教师会李兴贵中学,Tai Po,大埔區,大埔区,tai-po,new-territories,,aided,coed,Not Applicable,26317556,http://www.hktalhk.edu.hk
+hkrss-tai-po-secondary-school,Hong Kong Red Swastika Society Tai Po Secondary School,香港紅卍字會大埔卍慈中學,香港红卍字会大埔卍慈中学,Tai Po,大埔區,大埔区,tai-po,new-territories,,aided,coed,Not Applicable,26666821,http://www.hkrsstpss.edu.hk
+hkta-the-yuen-yuen-int-no-2-sec-sch,Hong Kong Taoist Association The Yuen Yuen Institute No. 2 Secondary Sch.,香港道教聯合會圓玄學院第二中學,香港道教联合会圆玄学院第二中学,Tai Po,大埔區,大埔区,tai-po,new-territories,,aided,coed,Taoism,26616038,http://www.yy2.edu.hk
+kau-yan-college,Kau Yan College,救恩書院,救恩书院,Tai Po,大埔區,大埔区,tai-po,new-territories,KYC|救恩書院,aided,coed,Protestantism / Christianity,26608308,https://www.kyc.edu.hk
+law-ting-pong-secondary-school,Law Ting Pong Secondary School,羅定邦中學,罗定邦中学,Tai Po,大埔區,大埔区,tai-po,new-territories,,dss,coed,Not Applicable,26851210,http://www.ltpss.edu.hk
+ling-liang-church-m-h-lau-secondary-sch,Ling Liang Church M H Lau Secondary School,靈糧堂劉梅軒中學,灵粮堂刘梅轩中学,Tai Po,大埔區,大埔区,tai-po,new-territories,,aided,coed,Protestantism / Christianity,26531234,http://www.llcmhlau.edu.hk
+malvern-college-hong-kong,Malvern College Hong Kong,香港墨爾文國際學校,香港墨尔文国际学校,Tai Po,大埔區,大埔区,tai-po,new-territories,,private,coed,Not Applicable,3763 0111,http://www.malverncollege.org.hk
+nthyk-tai-po-district-secondary-school,N.T. Heung Yee Kuk Tai Po District Secondary School,新界鄉議局大埔區中學,新界乡议局大埔区中学,Tai Po,大埔區,大埔区,tai-po,new-territories,,gov,coed,Not Applicable,26643032,http://www.nthyktpdss.edu.hk
+salem-immanuel-lutheran-college,SALEM-Immanuel Lutheran College,南亞路德會沐恩中學,南亚路德会沐恩中学,Tai Po,大埔區,大埔区,tai-po,new-territories,,aided,coed,Protestantism / Christianity,26673129,http://www.ilc.edu.hk
+skh-bishop-mok-sau-tseng-sec-sch,SKH Bishop Mok Sau Tseng Secondary School,聖公會莫壽增會督中學,圣公会莫寿增会督中学,Tai Po,大埔區,大埔区,tai-po,new-territories,MST|莫壽增,aided,coed,Protestantism / Christianity,26567804,http://www.mst.edu.hk
+spanish-school-of-hong-kong,Spanish School Of Hong Kong,香港西班牙學校,香港西班牙学校,Tai Po,大埔區,大埔区,tai-po,new-territories,,private,coed,Not Applicable,,
+tai-kwong-hilary-college,Tai Kwong Hilary College,大光德萃書院,大光德萃书院,Tai Po,大埔區,大埔区,tai-po,new-territories,,private,coed,Not Applicable,2338 9186,https://www.tkhc.edu.hk
+tai-po-sam-yuk-secondary-school,Tai Po Sam Yuk Secondary School,大埔三育中學,大埔三育中学,Tai Po,大埔區,大埔区,tai-po,new-territories,,dss,coed,Protestantism / Christianity,26653459,http://www.tpsy.edu.hk
+valtorta-college,Valtorta College,恩主教書院,恩主教书院,Tai Po,大埔區,大埔区,tai-po,new-territories,,aided,coed,Catholicism,26560017,https://www.valtorta.edu.hk
+wong-shiu-chi-secondary-school,Wong Shiu Chi Secondary School,王肇枝中學,王肇枝中学,Tai Po,大埔區,大埔区,tai-po,new-territories,WSC|王肇枝,aided,coed,Protestantism / Christianity,26561270,http://www.wscss.edu.hk
+baptist-lui-ming-choi-secondary-school,Baptist Lui Ming Choi Secondary School,浸信會呂明才中學,浸信会吕明才中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,BLMCSS|浸信會呂明才,aided,coed,Protestantism / Christianity,26922161,http://www.blmcss.edu.hk
+buddhist-kok-kwong-secondary-school,Buddhist Kok Kwong Secondary School,佛教覺光法師中學,佛教觉光法师中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,aided,coed,Buddhism,26473737,http://www.bkkss.edu.hk
+buddhist-wong-wan-tin-college,Buddhist Wong Wan Tin College,佛教黃允畋中學,佛教黄允畋中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,aided,coed,Buddhism,26058369,http://bwwtc.edu.hk
+caritas-ma-on-shan-secondary-school,Caritas Ma On Shan Secondary School,明愛馬鞍山中學,明爱马鞍山中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,aided,coed,Catholicism,26419733,http://www.cmos.edu.hk
+chinese-ymca-college,Chinese Y.M.C.A. College,青年會書院,青年会书院,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,aided,coed,Protestantism / Christianity,26419588,https://www.cymcac.edu.hk
+chiu-chow-association-secondary-school,Chiu Chow Association Secondary School,潮州會館中學,潮州会馆中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,aided,coed,Not Applicable,26428383,http://www.ccass.edu.hk
+christ-college,Christ College,基督書院,基督书院,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,aided,coed,Protestantism / Christianity,26353330,http://www.christcollege.edu.hk
+christian-alliance-cheng-wing-gee-coll,Christian Alliance Cheng Wing Gee College,香港九龍塘基督教中華宣道會鄭榮之中學,香港九龙塘基督教中华宣道会郑荣之中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,aided,coed,Protestantism / Christianity,26049762,http://www.cwgc.edu.hk
+cuhkfaa-chan-chun-ha-secondary-school,CUHKFAA Chan Chun Ha Secondary School,香港中文大學校友會聯會陳震夏中學,香港中文大学校友会联会陈震夏中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,aided,coed,Not Applicable,26305006,http://www.cch.edu.hk
+gcc-and-itkd-lau-pak-lok-sec-sch,GCC&ITKD Lau Pak Lok Secondary School,東莞工商總會劉百樂中學,东莞工商总会刘百乐中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,aided,coed,Not Applicable,26951158,http://lplss.edu.hk
+helen-liang-memorial-sec-sch-shatin,Helen Liang Memorial Secondary School (Shatin),梁文燕紀念中學（沙田）,梁文燕纪念中学（沙田）,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,gov,coed,Not Applicable,26941414,https://www.hlmssst.edu.hk/rIndex
+hkbuas-wong-kam-fai-sec-and-pri-sch,HKBU Affiliated School Wong Kam Fai Secondary & Primary School,香港浸會大學附屬學校王錦輝中小學,香港浸会大学附属学校王锦辉中小学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,HKBUAS|王錦輝,dss,coed,Protestantism / Christianity,26372270,http://www.hkbuas.edu.hk/
+hkcwc-fung-yiu-king-mem-sec-sch,HKCWC Fung Yiu King Memorial Secondary School,香港中國婦女會馮堯敬紀念中學,香港中国妇女会冯尧敬纪念中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,aided,coed,Not Applicable,26404968,http://www.fyk.edu.hk
+immaculate-heart-of-mary-college,Immaculate Heart of Mary College,聖母無玷聖心書院,圣母无玷圣心书院,Sha Tin,沙田區,沙田区,sha-tin,new-territories,IHMC|聖母無玷聖心,aided,coed,Catholicism,26471358,https://www.ihmc.edu.hk
+international-christian-school,International Christian School,基督教國際學校,基督教国际学校,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,private,coed,Christianity,3920 0000,http://www.ics.edu.hk
+jockey-club-ti-i-college,Jockey Club Ti-I College,賽馬會體藝中學,赛马会体艺中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,aided,coed,Not Applicable,26917150,https://www.tic.edu.hk
+kiangsu-chekiang-college-shatin,Kiangsu-Chekiang College (Shatin),沙田蘇浙公學,沙田苏浙公学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,aided,coed,Not Applicable,26972179,http://kccshatin.edu.hk
+kwok-tak-seng-catholic-secondary-school,Kwok Tak Seng Catholic Secondary School,天主教郭得勝中學,天主教郭得胜中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,aided,coed,Catholicism,26059033,https://www.ktscss.edu.hk
+lam-tai-fai-college,Lam Tai Fai College,林大輝中學,林大辉中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,dss,coed,Not Applicable,27861990,http://www.ltfc.edu.hk
+li-po-chun-united-world-college-of-hk,Li Po Chun United World College Of Hk,李寶椿聯合世界書院,李宝椿联合世界书院,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,dss,coed,Not Applicable,2640 0441,http://www.lpcuwc.edu.hk
+lock-tao-secondary-school,Lock Tao Secondary School,樂道中學,乐道中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,aided,coed,Protestantism / Christianity,26021000,http://www.locktao.edu.hk
+lok-sin-tong-young-ko-hsiao-lin-sec-sch,Lok Sin Tong Young Ko Hsiao Lin Secondary School,樂善堂楊葛小琳中學,乐善堂杨葛小琳中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,aided,coed,Not Applicable,26056632,http://www.lstyoungkhl.edu.hk
+ma-on-shan-st-josephs-secondary-school,Ma On Shan St. Joseph's Secondary School,馬鞍山聖若瑟中學,马鞍山圣若瑟中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,aided,coed,Catholicism,26339913,http://www.mossjss.edu.hk
+ma-on-shan-tsung-tsin-secondary-school,Ma On Shan Tsung Tsin Secondary School,馬鞍山崇真中學,马鞍山崇真中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,aided,coed,Protestantism / Christianity,26404938,http://www.mosttss.edu.hk
+ng-yuk-secondary-school,Ng Yuk Secondary School,五育中學,五育中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,aided,coed,Not Applicable,26921870,http://www.nyss.edu.hk
+pentecostal-lam-hon-kwong-school,Pentecostal Lam Hon Kwong School,五旬節林漢光中學,五旬节林汉光中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,aided,coed,Protestantism / Christianity,26488291,http://www.plhks.edu.hk
+plk-c-w-chu-college,Po Leung Kuk C. W. Chu College,保良局朱敬文中學,保良局朱敬文中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,aided,coed,Not Applicable,26991031,https://www.plkcwc.edu.hk/
+plk-wu-chung-college,Po Leung Kuk Wu Chung College,保良局胡忠中學,保良局胡忠中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,aided,coed,Not Applicable,26415866,http://plkwcc.edu.hk
+plk-and-sprouts-foundation-sec-ed-serv-ctr,Plk&Sprouts Foundation Sec Ed Serv Ctr,保良局思培基金中學教育服務中心,保良局思培基金中学教育服务中心,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,private,coed,Not Applicable,2617 4611,https://www.sproutsfoundation.org
+pok-oi-hospital-chan-kai-memorial-coll,POH Chan Kai Memorial College,博愛醫院陳楷紀念中學,博爱医院陈楷纪念中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,aided,coed,Not Applicable,26044118,http://www.pohck.edu.hk
+pui-kiu-college,Pui Kiu College,培僑書院,培侨书院,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,dss,coed,Not Applicable,26023166,http://www.puikiucollege.edu.hk
+renaissance-college,Renaissance College,啓新書院,启新书院,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,private,coed,Not Applicable,3556 3556,https://www.rchk.edu.hk
+sha-tin-government-secondary-school,Sha Tin Government Secondary School,沙田官立中學,沙田官立中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,STGSS|沙田官立,gov,coed,Not Applicable,26914744,http://www.stgss.edu.hk
+sha-tin-methodist-college,Sha Tin Methodist College,沙田循道衞理中學,沙田循道衞理中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,STMC|沙田循道衛理,aided,coed,Protestantism / Christianity,26021300,http://www.stmc.edu.hk
+shatin-lutheran-evening-school,Shatin Lutheran Evening School,路德會沙田夜校,路德会沙田夜校,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,private,coed,Christianity,2686 1617,https://www.evening-college.edu.hk/loc.html
+shatin-pui-ying-college,Shatin Pui Ying College,沙田培英中學,沙田培英中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,STPYC|沙田培英,aided,coed,Protestantism / Christianity,26917217,http://www.pyc.edu.hk
+shatin-tsung-tsin-secondary-school,Shatin Tsung Tsin Secondary School,沙田崇真中學,沙田崇真中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,STTSS|沙田崇真,aided,coed,Protestantism / Christianity,26073881,http://www.sttss.edu.hk
+skh-lam-kau-mow-secondary-school,S.K.H. Lam Kau Mow Secondary School,聖公會林裘謀中學,圣公会林裘谋中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,aided,coed,Protestantism / Christianity,26488222,http://www.skhlkmss.edu.hk/
+skh-tsang-shiu-tim-secondary-school,S.K.H. Tsang Shiu Tim Secondary School,聖公會曾肇添中學,圣公会曾肇添中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,TST|SKHTST|曾肇添,aided,coed,Protestantism / Christianity,26975566,https://www.skhtst.edu.hk
+st-rose-of-limas-college,St. Rose of Lima's College,聖羅撒書院,圣罗撒书院,Sha Tin,沙田區,沙田区,sha-tin,new-territories,SRL|聖羅撒,aided,girls,Catholicism,23371867,http://www.hksrl.edu.hk
+stewards-pooi-kei-college,Stewards Pooi Kei College,香港神託會培基書院,香港神托会培基书院,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,dss,coed,Protestantism / Christianity,23454567,https://www.spkc.edu.hk
+tak-sun-secondary-school,Tak Sun Secondary School,德信中學,德信中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,dss,boys,Catholicism,23174339,http://www.tsss.edu.hk
+toi-shan-association-college,Toi Shan Association College,台山商會中學,台山商会中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,aided,coed,Not Applicable,26487871,http://www.tsac.edu.hk
+tsang-pik-shan-sung-lan-secondary-scho,Tsang Pik Shan (Sung Lan) Secondary School,曾璧山（崇蘭）中學,曾璧山（崇兰）中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,aided,coed,Not Applicable,26404933,https://www.tpsslss.edu.hk
+twgh-mrs-fung-wong-fung-ting-college,TWGHs Mrs. Fung Wong Fung Ting College,東華三院馮黃鳳亭中學,东华三院冯黄凤亭中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,aided,coed,Not Applicable,26913738,http://www.twghfwfts.edu.hk
+twgh-wong-fung-ling-college,TWGHs Wong Fung Ling College,東華三院黃鳳翎中學,东华三院黄凤翎中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,aided,coed,Not Applicable,26416238,http://www.twghwflc.edu.hk
+twgh-yow-kam-yuen-college,TWGHs Yow Kam Yuen College,東華三院邱金元中學,东华三院邱金元中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,aided,coed,Not Applicable,26497385,https://www.twyky.edu.hk
+ych-tung-chi-ying-mem-sec-school,Yan Chai Hospital Tung Chi Ying Memorial Secondary School,仁濟醫院董之英紀念中學,仁济医院董之英纪念中学,Sha Tin,沙田區,沙田区,sha-tin,new-territories,,aided,coed,Not Applicable,26409822,http://www.ychtcy.edu.hk
+c-and-ma-sun-kei-secondary-school,Christian & Missionary Alliance Sun Kei Secondary School,基督教宣道會宣基中學,基督教宣道会宣基中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,,aided,coed,Protestantism / Christianity,21916022,http://www.skss.edu.hk
+carmel-divine-grace-foundation-sec-sch,Carmel Divine Grace Foundation Secondary School,迦密主恩中學,迦密主恩中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,CDGFSS|迦密主恩,aided,coed,Protestantism / Christianity,27010908,https://www.cdgfss.edu.hk
+catholic-ming-yuen-secondary-school,Catholic Ming Yuen Secondary School,天主教鳴遠中學,天主教鸣远中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,,aided,coed,Catholicism,27027102,http://www.mingyuen.edu.hk
+cheng-chek-chee-sec-sch-of-sk-and-hh-dist-nt,Cheng Chek Chee Secondary School of SK & HH District N.T.,新界西貢坑口區鄭植之中學,新界西贡坑口区郑植之中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,,aided,coed,Not Applicable,27198598,http://www.cccss.edu.hk
+creative-secondary-school,Creative Secondary School,啓思中學,启思中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,,dss,coed,Not Applicable,23360233,http://www.css.edu.hk
+evangel-college,Evangel College,播道書院,播道书院,Sai Kung,西貢區,西贡区,sai-kung,new-territories,,dss,coed,Protestantism / Christianity,23661802,https://www.evangel.edu.hk
+forest-house-waldorf-school,Forest House Waldorf School,樹宏學校,树宏学校,Sai Kung,西貢區,西贡区,sai-kung,new-territories,,private,coed,Not Applicable,2792 6055,https://foresthouse.edu.hk
+g-t-ellen-yeung-college,G.T. (Ellen Yeung) College,優才（楊殷有娣）書院,优才（杨殷有娣）书院,Sai Kung,西貢區,西贡区,sai-kung,new-territories,GT|優才,dss,coed,Not Applicable,25356867,http://www.gtcollege.edu.hk
+heung-to-sec-school-tseung-kwan-o,Heung To Secondary School (Tseung Kwan O),將軍澳香島中學,将军澳香岛中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,,dss,coed,Not Applicable,26233039,http://www.tko.heungto.net
+hhckla-buddhist-ching-kok-sec-sch,HHCKLA Buddhist Ching Kok Secondary School,香海正覺蓮社佛教正覺中學,香海正觉莲社佛教正觉中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,,aided,coed,Buddhism,22463383,http://www.bckss.edu.hk
+hk-and-macau-lu-ch-queen-maud-sec-sch,HKMLC Queen Maud Secondary School,港澳信義會慕德中學,港澳信义会慕德中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,,aided,coed,Protestantism / Christianity,27026509,http://www.qmss.edu.hk
+hkccc-union-logos-academy,HKCCCU Logos Academy,香港華人基督教聯會真道書院,香港华人基督教联会真道书院,Sai Kung,西貢區,西贡区,sai-kung,new-territories,,dss,coed,Protestantism / Christianity,23372123,https://www.logos.edu.hk/
+hkta-the-yuen-yuen-int-no-3-sec-sch,Hong Kong Taoist Association The Yuen Yuen Institute No. 3 Secondary Sch.,香港道教聯合會圓玄學院第三中學,香港道教联合会圆玄学院第三中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,,aided,coed,Taoism,21783223,http://www.hktayy3.edu.hk
+hong-kong-academy,Hong Kong Academy,香港學堂國際學校,香港学堂国际学校,Sai Kung,西貢區,西贡区,sai-kung,new-territories,,private,coed,Not Applicable,2655 1111,http://www.hkacademy.edu.hk
+hong-kong-adventist-academy,Hong Kong Adventist Academy,香港復臨學校,香港复临学校,Sai Kung,西貢區,西贡区,sai-kung,new-territories,,private,coed,Christianity,2623 0034,http://www.hkaa.edu.hk
+king-ling-college,King Ling College,景嶺書院,景岭书院,Sai Kung,西貢區,西贡区,sai-kung,new-territories,,aided,coed,Not Applicable,27029602,http://www.kingling.edu.hk
+man-kwan-qualied-college,Man Kwan QualiEd College,萬鈞匯知中學,万钧汇知中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,,dss,coed,Not Applicable,27066969,https://www.mkqc.edu.hk/
+mkmcf-ma-chan-duen-hey-mem-college,MKMCF Ma Chan Duen Hey Memorial College,馬錦明慈善基金馬陳端喜紀念中學,马锦明慈善基金马陈端喜纪念中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,,aided,coed,Protestantism / Christianity,27067477,http://www.mcdhmc.edu.hk/
+mkmcf-ma-chan-duen-hey-mem-ev-college,Mkmcf Ma Chan Duen Hey Mem Ev College,馬錦明慈善基金馬陳端喜紀念夜校,马锦明慈善基金马陈端喜纪念夜校,Sai Kung,西貢區,西贡区,sai-kung,new-territories,,private,coed,Christianity,2246 3240,http://www.evening-college.edu.hk
+plk-ho-yuk-ching-1984-college,Po Leung Kuk Ho Yuk Ching (1984) College,保良局甲子何玉清中學,保良局甲子何玉清中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,,aided,coed,Not Applicable,27037363,http://www.plk1984.edu.hk
+po-kok-secondary-school,Po Kok Secondary School,寶覺中學,宝觉中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,,aided,coed,Buddhism,27022863,http://www.pokok.edu.hk
+po-leung-kuk-laws-foundation-college,PLK Laws Foundation College,保良局羅氏基金中學,保良局罗氏基金中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,PLKLFC|羅氏基金,dss,coed,Not Applicable,27018778,http://www.plklfc.edu.hk
+poh-80th-anniversary-tang-ying-hei-coll,POH 80th Anniversary Tang Ying Hei College,博愛醫院八十週年鄧英喜中學,博爱医院八十周年邓英喜中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,,aided,coed,Not Applicable,22463221,http://www.pohtyh.edu.hk
+sai-kung-sung-tsun-cath-sch-sec-sect,Sai Kung Sung Tsun Catholic School (Secondary Section),西貢崇真天主教學校（中學部）,西贡崇真天主教学校（中学部）,Sai Kung,西貢區,西贡区,sai-kung,new-territories,,aided,coed,Catholicism,27926712,https://www.sts.edu.hk
+stfa-cheng-yu-tung-secondary-school,Shun Tak Fraternal Association Cheng Yu Tung Secondary School,順德聯誼總會鄭裕彤中學,顺德联谊总会郑裕彤中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,,aided,coed,Not Applicable,21910291,http://www.cyt.edu.hk
+tseung-kwan-o-government-sec-school,Tseung Kwan O Government Secondary School,將軍澳官立中學,将军澳官立中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,,gov,coed,Not Applicable,27040051,http://www.tkogss.edu.hk
+twgh-lui-yun-choy-memorial-college,TWGHs Lui Yun Choy Memorial College,東華三院呂潤財紀念中學,东华三院吕润财纪念中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,,aided,coed,Not Applicable,27060743,http://www.lycmc.edu.hk
+wellington-ed-org-chang-pui-chung-mem-sc,WEO Chang Pui Chung Memorial School,威靈頓教育機構張沛松紀念中學,威灵顿教育机构张沛松纪念中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,,aided,coed,Not Applicable,27047002,http://www.cpc.edu.hk
+ych-lan-chi-pat-memorial-secondary-sch,Yan Chai Hospital Lan Chi Pat Memorial Secondary School,仁濟醫院靚次伯紀念中學,仁济医院靓次伯纪念中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,,aided,coed,Not Applicable,27029033,http://www.lcp.edu.hk
+ych-wong-wha-san-secondary-school,Yan Chai Hospital Wong Wha San Secondary School,仁濟醫院王華湘中學,仁济医院王华湘中学,Sai Kung,西貢區,西贡区,sai-kung,new-territories,,aided,coed,Not Applicable,27060477,https://www.ychwwsss.edu.hk
+buddhist-fat-ho-memorial-college,Buddhist Fat Ho Memorial College,佛教筏可紀念中學,佛教筏可纪念中学,Islands,離島區,离岛区,islands,new-territories,,dss,coed,Buddhism,29855365,http://www.bfhmc.edu.hk
+caritas-chan-chun-ha-field-studies-ctr,Caritas Chan Chun Ha Field Studies Ctr,明愛陳震夏郊野學園,明爱陈震夏郊野学园,Islands,離島區,离岛区,islands,new-territories,,aided,coed,Catholicism,2981 1899,http://www.caritasfsc.edu.hk
+caritas-wu-cheng-chung-college,Caritas Wu Cheng-Chung College,明愛胡振中書院,明爱胡振中书院,Islands,離島區,离岛区,islands,new-territories,,aided,coed,Catholicism,28172318,http://www.cwcc.edu.hk
+cheung-chau-government-secondary-school,Cheung Chau Government Secondary School,長洲官立中學,长洲官立中学,Islands,離島區,离岛区,islands,new-territories,,gov,coed,Not Applicable,29810514,https://ccgss.edu.hk
+discovery-bay-international-school,Discovery Bay International School,DISCOVERY BAY INTERNATIONAL SCHOOL,DISCOVERY BAY INTERNATIONAL SCHOOL,Islands,離島區,离岛区,islands,new-territories,,private,coed,Not Applicable,2987 7331,
+discovery-college,Discovery College,智新書院,智新书院,Islands,離島區,离岛区,islands,new-territories,,private,coed,Not Applicable,3969 1000,http://www.discovery.edu.hk
+hkfew-wong-cho-bau-secondary-school,HKFEW Wong Cho Bau Secondary School,香港教育工作者聯會黃楚標中學,香港教育工作者联会黄楚标中学,Islands,離島區,离岛区,islands,new-territories,,aided,coed,Not Applicable,21094005,http://www.wcbss.edu.hk
+ho-yu-coll-and-pri-spon-by-sik-sik-yuen,Ho Yu College and Primary School (Sponsored by Sik Sik Yuen),嗇色園主辦可譽中學暨可譽小學,啬色园主办可誉中学暨可誉小学,Islands,離島區,离岛区,islands,new-territories,,aided,coed,Others,21091001,https://ss.hoyu.edu.hk/
+ling-liang-church-e-wun-sec-sch,Ling Liang Church E Wun Secondary School,靈糧堂怡文中學,灵粮堂怡文中学,Islands,離島區,离岛区,islands,new-territories,,aided,coed,Protestantism / Christianity,21094000,http://www.llcew.edu.hk
+plk-mrs-ma-kam-ming-cheung-fook-sien-col,PLK Mrs. Ma Kam Ming-Cheung Fook Sien College,保良局馬錦明夫人章馥仙中學,保良局马锦明夫人章馥仙中学,Islands,離島區,离岛区,islands,new-territories,,aided,coed,Not Applicable,21091133,https://www.plkcfs.edu.hk/
+tung-chung-catholic-school,Tung Chung Catholic School,東涌天主教學校,东涌天主教学校,Islands,離島區,离岛区,islands,new-territories,,aided,coed,Catholicism,21210884,http://www.tccs.edu.hk
+ymca-of-hong-kong-christian-college,YMCA of Hong Kong Christian College,港青基信書院,港青基信书院,Islands,離島區,离岛区,islands,new-territories,YHKCC,dss,coed,Protestantism / Christianity,29888123,http://www.yhkcc.edu.hk
