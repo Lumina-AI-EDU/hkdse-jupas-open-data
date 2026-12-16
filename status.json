@@ -1,5 +1,5 @@
 {
-  "checkedAtUtc": "2026-12-15T15:54:14.916Z",
+  "checkedAtUtc": "2026-12-16T09:41:26.493Z",
   "luminaAllHealthy": true,
   "changedSources": [],
   "luminaHealth": [
@@ -47,7 +47,7 @@
       "status": 200,
       "ok": true,
       "etag": null,
-      "lastModified": null,
+      "lastModified": "Thu, 28 Nov 2024 11:02:43 GMT",
       "changed": null
     },
     {
