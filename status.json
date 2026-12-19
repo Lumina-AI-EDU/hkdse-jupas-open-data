@@ -1,9 +1,7 @@
 {
-  "checkedAtUtc": "2026-12-18T01:10:22.940Z",
+  "checkedAtUtc": "2026-12-19T00:59:12.204Z",
   "luminaAllHealthy": true,
-  "changedSources": [
-    "hkeaa-exam-stats"
-  ],
+  "changedSources": [],
   "luminaHealth": [
     {
       "id": "thelumina-en",
@@ -50,7 +48,7 @@
       "ok": true,
       "etag": null,
       "lastModified": "Thu, 17 Dec 2026 04:07:29 GMT",
-      "changed": true
+      "changed": false
     },
     {
       "id": "hkeaa-timetable",
